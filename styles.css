@@ -1106,8 +1106,9 @@ button:hover {
 }
 
 .deck-section .deck-list {
-  max-height: 300px;
-  margin-top: 26px;
+  max-height: 290px;
+  /* Espaco para o bloco de acoes (3 botoes) quando ele fica ao lado do titulo. */
+  margin-top: 38px;
 }
 
 .deck-actions {
@@ -1123,13 +1124,14 @@ button:hover {
 .deck-action-stack {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
 }
 
+/* Tres botoes (Gerar, Salvar, Limpar) cabendo na altura do bloco de energias e QR. */
 .deck-action-btn {
   width: 72px;
-  min-height: 30px;
-  padding: 6px 10px;
+  min-height: 25px;
+  padding: 3px 8px;
   border-radius: 10px;
   font-size: 0.78rem;
 }
@@ -1283,6 +1285,12 @@ button:hover {
   border-radius: 999px;
   padding: 0;
   font-size: 0.72rem;
+}
+
+/* Sobre a carta, sem a sombra em relevo dos botoes comuns. */
+.deck-controls .deck-add,
+.deck-controls .deck-remove {
+  box-shadow: none;
 }
 
 .deck-item-main > .deck-add {
@@ -1761,6 +1769,413 @@ body.meta-modal-open {
 
 .deck-qr-modal-dialog {
   width: min(420px, 100%);
+}
+
+/* ---------- Gerador de deck ---------- */
+.deck-gen-dialog {
+  width: min(680px, 100%);
+}
+
+.deck-gen-form {
+  display: grid;
+  gap: 14px;
+}
+
+.deck-gen-group {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-inline-size: 0;
+}
+
+.deck-gen-group legend,
+.deck-gen-field > span,
+.deck-gen-field > label,
+.deck-gen-field-head > label {
+  margin-bottom: 6px;
+  padding: 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.deck-gen-field {
+  display: grid;
+  gap: 6px;
+}
+
+.deck-gen-types {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.deck-energy-chip.deck-gen-type-chip {
+  width: 32px;
+  height: 32px;
+}
+
+.deck-gen-type-chip > img {
+  width: 26px;
+  height: 26px;
+}
+
+.energy-dragon { --energy-color: #b0912e; }
+.energy-colorless { --energy-color: #9aa3ad; }
+
+.deck-gen-trainers {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: start;
+  align-items: center;
+  gap: 8px 16px;
+  font-size: 0.82rem;
+}
+
+/* Botoes de opcao: trilho afundado como os campos, a escolha sobe como pilula. */
+.deck-gen-toggle {
+  display: inline-grid;
+  grid-auto-columns: minmax(64px, 1fr);
+  grid-auto-flow: column;
+  gap: 2px;
+  width: fit-content;
+  padding: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 999px;
+  background: var(--bg-soft);
+  box-shadow: inset 2px 2px 5px #d0dbe8, inset -2px -2px 5px #f9fcff;
+}
+
+.deck-gen-toggle label {
+  user-select: none;
+  -webkit-user-select: none;
+  padding: 5px 14px;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+.deck-gen-toggle label:hover {
+  color: var(--text);
+}
+
+.deck-gen-toggle input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.deck-gen-toggle label:has(input:checked) {
+  background: linear-gradient(180deg, var(--accent), var(--accent-2));
+  color: #fff;
+  font-weight: 700;
+  box-shadow: 0 2px 5px rgba(64, 79, 95, 0.22);
+}
+
+.deck-gen-toggle label:has(input[value="nao"]:checked) {
+  background: linear-gradient(180deg, #ee8796, var(--danger));
+}
+
+.deck-gen-toggle label:has(input:focus-visible) {
+  outline: 2px solid #3b82f6;
+  outline-offset: 1px;
+}
+
+.deck-gen-combo {
+  position: relative;
+}
+
+.deck-gen-combo input {
+  width: 100%;
+  padding-left: 34px;
+  padding-right: 34px;
+}
+
+.deck-gen-combo-icon {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  font-size: 0.8rem;
+  pointer-events: none;
+}
+
+.deck-gen-combo-clear {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.deck-gen-combo-clear:hover {
+  transform: translateY(-50%);
+  color: var(--text);
+}
+
+.deck-gen-options {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  max-height: 300px;
+  margin: 0;
+  padding: 4px;
+  overflow-y: auto;
+  list-style: none;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 12px;
+  background: #f4f7fb;
+  box-shadow: 0 10px 24px rgba(62, 75, 91, 0.18);
+}
+
+.deck-gen-options.up {
+  top: auto;
+  bottom: calc(100% + 4px);
+}
+
+.deck-gen-option,
+.deck-gen-required-item {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 10px;
+  align-items: center;
+  padding: 5px 8px;
+  border-radius: 8px;
+}
+
+.deck-gen-option {
+  cursor: pointer;
+}
+
+.deck-gen-option:hover,
+.deck-gen-option.active {
+  background: rgba(92, 200, 230, 0.2);
+}
+
+.deck-gen-option img,
+.deck-gen-required-item img {
+  grid-row: span 2;
+  width: 30px;
+  aspect-ratio: 367 / 512;
+  border-radius: 3px;
+}
+
+.deck-gen-option-title {
+  overflow: hidden;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.deck-gen-option-detail {
+  overflow: hidden;
+  font-size: 0.72rem;
+  color: var(--muted);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.deck-gen-option-empty {
+  padding: 8px 10px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.deck-gen-required-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.deck-gen-required-list:empty {
+  display: none;
+}
+
+.deck-gen-required-item {
+  grid-template-columns: 30px 1fr auto;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(255, 255, 255, 0.45);
+}
+
+.deck-gen-required-item button {
+  grid-row: 1 / span 2;
+  grid-column: 3;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  box-shadow: none;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.deck-gen-required-item button:hover {
+  transform: none;
+  color: var(--danger);
+}
+
+.deck-gen-field-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+
+.deck-gen-field-head > label {
+  margin-bottom: 0;
+}
+
+/* O campo fica no fim do modal: a lista abre para cima e rola. */
+.single-dd[data-for="deckGenExpansion"] .single-dd-panel {
+  top: auto;
+  bottom: calc(100% + 6px);
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.single-dd[data-for="deckGenExpansion"] .single-dd-trigger span {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* A direita do titulo do campo; se a linha quebrar no celular, continua alinhado a direita. */
+.deck-gen-stepper {
+  flex: 0 0 auto;
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.deck-gen-stepper button {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border-radius: 999px;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.deck-gen-stepper input {
+  width: 46px;
+  padding: 8px 4px;
+  text-align: center;
+  font-weight: 700;
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.deck-gen-stepper input::-webkit-outer-spin-button,
+.deck-gen-stepper input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.deck-gen-secondary,
+.deck-gen-stepper button,
+.deck-energy-chip {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.deck-gen-secondary {
+  min-height: 36px;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+}
+
+.deck-gen-submit {
+  min-height: 42px;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.deck-gen-result {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.75);
+}
+
+.deck-gen-summary {
+  margin: 0 0 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.deck-gen-warnings {
+  margin: 0 0 10px;
+  padding-left: 18px;
+  color: #b45309;
+  font-size: 0.8rem;
+}
+
+.deck-gen-warnings:empty {
+  display: none;
+}
+
+.deck-gen-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 6px 14px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.deck-gen-card {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 10px;
+  align-items: center;
+}
+
+.deck-gen-card img {
+  grid-row: span 2;
+  width: 34px;
+  aspect-ratio: 367 / 512;
+  border-radius: 4px;
+}
+
+.deck-gen-card-name {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.deck-gen-card-reason {
+  font-size: 0.72rem;
+  color: var(--muted);
 }
 
 .deck-qr-modal-body {
@@ -2721,8 +3136,8 @@ body.meta-modal-open {
 
   .deck-actions .deck-action-btn {
     width: 62px;
-    min-height: 26px;
-    padding: 5px 7px;
+    min-height: 24px;
+    padding: 3px 7px;
     font-size: 0.72rem;
   }
 

@@ -67,6 +67,7 @@
               <span class="deck-qr-fab-icon" aria-hidden="true"></span>
             </button>
             <div class="deck-action-stack">
+              <button type="button" id="deckGenOpenBtn" class="deck-action-btn" title="Montar um deck a partir das suas escolhas">Gerar</button>
               <button type="button" id="saveDeckBtn" class="deck-action-btn" disabled>Salvar</button>
               <button type="button" id="clearDeckBtn" class="deck-action-btn deck-action-secondary deck-clear-btn" disabled>Limpar</button>
             </div>
@@ -319,10 +320,109 @@
       </div>
     </div>
 
+    <div id="deckGenModal" class="meta-deck-modal" aria-hidden="true">
+      <div class="meta-deck-modal-backdrop" data-deck-gen-close tabindex="-1"></div>
+      <div
+        class="meta-deck-modal-dialog panel deck-gen-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="deckGenTitle"
+      >
+        <button type="button" class="meta-deck-modal-close" data-deck-gen-close aria-label="Fechar">
+          ×
+        </button>
+        <h2 id="deckGenTitle" class="meta-deck-modal-title">Gerar deck</h2>
+        <form id="deckGenForm" class="deck-gen-form">
+          <fieldset class="deck-gen-group">
+            <legend>Tipo do Pokémon</legend>
+            <div id="deckGenTypes" class="deck-gen-types"></div>
+          </fieldset>
+          <fieldset class="deck-gen-group">
+            <legend>Formato</legend>
+            <div class="deck-gen-toggle" data-deck-gen-single aria-label="Formato">
+              <label><input type="checkbox" name="deckGenFormat" value="noex" /> Sem ex</label>
+              <label><input type="checkbox" name="deckGenFormat" value="ex" /> ex</label>
+              <label><input type="checkbox" name="deckGenFormat" value="mega" /> Mega</label>
+            </div>
+          </fieldset>
+          <div class="deck-gen-field">
+            <label for="deckGenMain">Pokémon principal</label>
+            <div class="deck-gen-combo">
+              <i class="fa-solid fa-magnifying-glass deck-gen-combo-icon" aria-hidden="true"></i>
+              <input id="deckGenMain" type="text" placeholder="Digite o nome, ex.: Greninja" autocomplete="off"
+                role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="deckGenMainOptions" />
+              <button type="button" class="deck-gen-combo-clear" data-deck-gen-clear="deckGenMain" aria-label="Limpar Pokémon principal" hidden>×</button>
+              <ul id="deckGenMainOptions" class="deck-gen-options" role="listbox" hidden></ul>
+            </div>
+          </div>
+          <fieldset class="deck-gen-group">
+            <legend>Treinadores</legend>
+            <div class="deck-gen-trainers">
+              <span>Apoiador</span>
+              <div class="deck-gen-toggle" data-deck-gen-single aria-label="Apoiador">
+                <label><input type="checkbox" name="deckGen-apoiador" value="sim" /> Sim</label>
+                <label><input type="checkbox" name="deckGen-apoiador" value="nao" /> Não</label>
+              </div>
+              <span>Item</span>
+              <div class="deck-gen-toggle" data-deck-gen-single aria-label="Item">
+                <label><input type="checkbox" name="deckGen-item" value="sim" /> Sim</label>
+                <label><input type="checkbox" name="deckGen-item" value="nao" /> Não</label>
+              </div>
+              <span>Ferramenta</span>
+              <div class="deck-gen-toggle" data-deck-gen-single aria-label="Ferramenta">
+                <label><input type="checkbox" name="deckGen-ferramenta" value="sim" /> Sim</label>
+                <label><input type="checkbox" name="deckGen-ferramenta" value="nao" /> Não</label>
+              </div>
+              <span>Estádio</span>
+              <div class="deck-gen-toggle" data-deck-gen-single aria-label="Estádio">
+                <label><input type="checkbox" name="deckGen-estadio" value="sim" /> Sim</label>
+                <label><input type="checkbox" name="deckGen-estadio" value="nao" /> Não</label>
+              </div>
+            </div>
+          </fieldset>
+          <div class="deck-gen-field">
+            <label for="deckGenRequired">Cartas obrigatórias</label>
+            <div class="deck-gen-combo">
+              <i class="fa-solid fa-magnifying-glass deck-gen-combo-icon" aria-hidden="true"></i>
+              <input id="deckGenRequired" type="text" placeholder="Nome ou código da carta, ex.: c1-042" autocomplete="off"
+                role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="deckGenRequiredOptions" />
+              <ul id="deckGenRequiredOptions" class="deck-gen-options" role="listbox" hidden></ul>
+            </div>
+            <ul id="deckGenRequiredList" class="deck-gen-required-list"></ul>
+          </div>
+          <div class="deck-gen-field">
+            <div class="deck-gen-field-head">
+              <label>Cartas de uma expansão</label>
+              <div class="deck-gen-stepper" role="group" aria-label="Quantidade mínima de cartas da expansão">
+                <label for="deckGenExpansionMin">Cartas no mínimo</label>
+                <button type="button" data-deck-gen-step="-1" aria-label="Diminuir">−</button>
+                <input id="deckGenExpansionMin" type="number" min="1" max="20" value="5" inputmode="numeric" />
+                <button type="button" data-deck-gen-step="1" aria-label="Aumentar">+</button>
+              </div>
+            </div>
+            <select id="deckGenExpansion" title="Expansão">
+              <option value="">Nenhuma</option>
+            </select>
+          </div>
+          <button type="submit" class="deck-gen-submit">Gerar deck</button>
+        </form>
+        <div id="deckGenResult" class="deck-gen-result" hidden>
+          <h3 class="deck-gen-summary">Sugestão de deck</h3>
+          <ul id="deckGenWarnings" class="deck-gen-warnings"></ul>
+          <ul id="deckGenCards" class="deck-gen-cards"></ul>
+          <div class="meta-deck-modal-actions">
+            <button type="button" id="deckGenVariationBtn" class="deck-gen-secondary">Outra variação</button>
+            <button type="button" id="deckGenApplyBtn" class="deck-gen-secondary">Usar este deck</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/nouislider@15.8.1/dist/nouislider.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
     <script src="./workspace.js"></script>
     <script src="./suggestions.js"></script>
+    <script src="./deck-generator.js"></script>
     <script src="./app.js"></script>
   </body>
 </html>

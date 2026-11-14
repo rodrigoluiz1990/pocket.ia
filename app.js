@@ -64,6 +64,22 @@ const el = {
   deckCardModalFavorite: document.getElementById("deckCardModalFavorite"),
   deckCardModalWanted: document.getElementById("deckCardModalWanted"),
   deckCardModalAvailable: document.getElementById("deckCardModalAvailable"),
+  deckGenOpenBtn: document.getElementById("deckGenOpenBtn"),
+  deckGenModal: document.getElementById("deckGenModal"),
+  deckGenForm: document.getElementById("deckGenForm"),
+  deckGenTypes: document.getElementById("deckGenTypes"),
+  deckGenMain: document.getElementById("deckGenMain"),
+  deckGenMainOptions: document.getElementById("deckGenMainOptions"),
+  deckGenRequired: document.getElementById("deckGenRequired"),
+  deckGenRequiredOptions: document.getElementById("deckGenRequiredOptions"),
+  deckGenRequiredList: document.getElementById("deckGenRequiredList"),
+  deckGenExpansion: document.getElementById("deckGenExpansion"),
+  deckGenExpansionMin: document.getElementById("deckGenExpansionMin"),
+  deckGenResult: document.getElementById("deckGenResult"),
+  deckGenWarnings: document.getElementById("deckGenWarnings"),
+  deckGenCards: document.getElementById("deckGenCards"),
+  deckGenVariationBtn: document.getElementById("deckGenVariationBtn"),
+  deckGenApplyBtn: document.getElementById("deckGenApplyBtn"),
   simResults: document.getElementById("simResults"),
   loadStatus: document.getElementById("loadStatus"),
   suggestionsList: document.getElementById("suggestionsList"),
@@ -614,6 +630,315 @@ function closeDeckCardModal() {
   el.deckCardModal.classList.remove("open");
   el.deckCardModal.setAttribute("aria-hidden", "true");
   document.body.classList.remove("meta-modal-open");
+}
+
+// ---------- Gerador de deck ----------
+// Tipos com o mesmo visual das energias do deck.
+const DECK_GEN_TYPE_STYLE = {
+  planta: { label: "Planta", className: "energy-grass", image: "grass" },
+  fogo: { label: "Fogo", className: "energy-fire", image: "fire" },
+  agua: { label: "Água", className: "energy-water", image: "water" },
+  raio: { label: "Raio", className: "energy-lightning", image: "lightning" },
+  psiquico: { label: "Psíquico", className: "energy-psychic", image: "psychic" },
+  luta: { label: "Luta", className: "energy-fighting", image: "fighting" },
+  escuridao: { label: "Escuridão", className: "energy-darkness", image: "darkness" },
+  metal: { label: "Metal", className: "energy-metal", image: "metal" },
+  dragao: { label: "Dragão", className: "energy-dragon", image: "dragon" },
+  incolor: { label: "Incolor", className: "energy-colorless", image: "colorless" }
+};
+const DECK_GEN_MAX_OPTIONS = 8;
+let deckGenOpen = false;
+let deckGenListsReady = false;
+let deckGenSeed = 0;
+// Decks ja mostrados desde o ultimo "Gerar", para "Outra variacao" nao repetir.
+const deckGenSeen = new Set();
+let deckGenLastResult = null;
+let deckGenPokemonIndex = [];
+const deckGenRequiredIds = [];
+
+function deckGenThumb(card) {
+  return card?.thumbLocal || (card ? getCardImageSrc(card) : FALLBACK_IMAGE_SRC);
+}
+
+// Listas do formulario montadas so na primeira abertura (o catalogo tem milhares de cartas).
+function prepareDeckGenLists() {
+  if (deckGenListsReady) return;
+  deckGenListsReady = true;
+  el.deckGenTypes.innerHTML = tipoDisplayOrder
+    .map((type) => {
+      const style = DECK_GEN_TYPE_STYLE[normalizeKey(type)];
+      if (!style) return "";
+      return `<label class="deck-energy-chip deck-gen-type-chip ${style.className}" title="${escapeHtml(style.label)}">
+        <input type="checkbox" name="deckGenType" value="${escapeHtml(type)}" aria-label="Tipo ${escapeHtml(style.label)}" /><img src="./assets/energy/${style.image}.webp" alt="" /></label>`;
+    })
+    .join("");
+
+  // Um item por nome de Pokemon; "uses" conta os decks meta em que ele e o Pokemon principal.
+  const metaUse = new Map();
+  metaDecks.forEach((metaDeck) => {
+    const id = String(metaDeck?.principal?.id || "");
+    if (id) metaUse.set(id, (metaUse.get(id) || 0) + 1);
+  });
+  const byName = new Map();
+  for (const card of cards) {
+    if (card.categoria !== "Pokemon") continue;
+    const uses = metaUse.get(String(card.id)) || 0;
+    const current = byName.get(card.nome);
+    if (!current) {
+      byName.set(card.nome, { name: card.nome, key: normalizeKey(card.nome), card, uses });
+      continue;
+    }
+    current.uses += uses;
+    if ((metaUse.get(String(current.card.id)) || 0) < uses) current.card = card;
+  }
+  deckGenPokemonIndex = [...byName.values()].sort((a, b) => textCollator.compare(a.name, b.name));
+
+}
+
+function openDeckGenModal() {
+  if (!el.deckGenModal || !window.PocketiaDeckGenerator) return;
+  prepareDeckGenLists();
+  deckGenOpen = true;
+  el.deckGenModal.classList.add("open");
+  el.deckGenModal.setAttribute("aria-hidden", "false");
+  document.body.classList.add("meta-modal-open");
+}
+
+function closeDeckGenModal() {
+  if (!el.deckGenModal) return;
+  deckGenOpen = false;
+  el.deckGenModal.classList.remove("open");
+  el.deckGenModal.setAttribute("aria-hidden", "true");
+  document.body.classList.remove("meta-modal-open");
+}
+
+// "Comeca com" antes de "contem", limitado a poucas opcoes.
+function rankDeckGenMatches(list, query, keysOf) {
+  const starts = [];
+  const contains = [];
+  for (const item of list) {
+    const keys = keysOf(item);
+    if (keys.some((key) => key.startsWith(query))) starts.push(item);
+    else if (keys.some((key) => key.includes(query))) contains.push(item);
+    if (starts.length >= DECK_GEN_MAX_OPTIONS) break;
+  }
+  return [...starts, ...contains].slice(0, DECK_GEN_MAX_OPTIONS);
+}
+
+function deckGenTypeLabels(card) {
+  const list = Array.isArray(card?.tipos) && card.tipos.length ? card.tipos : [card?.tipo];
+  return list.filter(Boolean).map((type) => DECK_GEN_TYPE_STYLE[normalizeKey(type)]?.label || type).join(" / ");
+}
+
+function searchDeckGenPokemon(text) {
+  const query = normalizeKey(text);
+  if (!query) {
+    // Sem texto: os Pokemon mais usados nos decks meta como atalho.
+    return deckGenPokemonIndex.filter((item) => item.uses > 0).sort((a, b) => b.uses - a.uses).slice(0, DECK_GEN_MAX_OPTIONS)
+      .map((item) => ({ value: item.name, title: item.name, detail: `${deckGenTypeLabels(item.card)} · principal de ${item.uses} deck(s) meta`, card: item.card }));
+  }
+  return rankDeckGenMatches(deckGenPokemonIndex, query, (item) => [item.key])
+    .map((item) => ({
+      value: item.name,
+      title: item.name,
+      detail: [deckGenTypeLabels(item.card), item.uses ? `principal de ${item.uses} deck(s) meta` : ""].filter(Boolean).join(" · "),
+      card: item.card
+    }));
+}
+
+function searchDeckGenCards(text) {
+  const query = normalizeKey(text);
+  if (!query) return [];
+  // Expansoes mais recentes primeiro.
+  const exportable = getSortedCards("expansao", "desc").filter((card) => card.deckBuilderNr > 0 && !deckGenRequiredIds.includes(String(card.id)));
+  return rankDeckGenMatches(exportable, query, (card) => [normalizeKey(card.nome), normalizeKey(card.id)])
+    .map((card) => ({
+      value: String(card.id),
+      title: card.nome,
+      detail: [String(card.id).toUpperCase(), card.raridade, card.metalizada ? "Metalizada" : ""].filter(Boolean).join(" · "),
+      card
+    }));
+}
+
+// Campo com lista de sugestoes (miniatura, nome e detalhe), navegavel pelo teclado.
+function setupDeckGenCombo(input, list, { search, onPick, onEnterWithoutPick }) {
+  if (!input || !list) return;
+  let items = [];
+  let active = -1;
+
+  const close = () => {
+    list.hidden = true;
+    input.setAttribute("aria-expanded", "false");
+    input.removeAttribute("aria-activedescendant");
+    active = -1;
+  };
+  const highlight = (index) => {
+    active = index;
+    list.querySelectorAll("[role=option]").forEach((option, i) => option.classList.toggle("active", i === index));
+    const current = list.querySelector(`[data-index="${index}"]`);
+    if (!current) return;
+    input.setAttribute("aria-activedescendant", current.id);
+    current.scrollIntoView({ block: "nearest" });
+  };
+  const render = () => {
+    items = search(input.value);
+    if (!items.length) {
+      if (!input.value.trim()) return close();
+      list.innerHTML = `<li class="deck-gen-option-empty">Nada encontrado</li>`;
+    } else {
+      list.innerHTML = items
+        .map((item, index) => `<li id="${list.id}-${index}" role="option" data-index="${index}" class="deck-gen-option">
+          <img src="${escapeHtml(deckGenThumb(item.card))}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='${FALLBACK_IMAGE_SRC}'" />
+          <span class="deck-gen-option-title">${escapeHtml(item.title)}</span>
+          <span class="deck-gen-option-detail">${escapeHtml(item.detail)}</span>
+        </li>`)
+        .join("");
+    }
+    list.hidden = false;
+    input.setAttribute("aria-expanded", "true");
+    active = -1;
+    // Perto do fim do modal a lista abre para cima, para nao ficar cortada.
+    list.classList.remove("up");
+    const box = (list.closest(".meta-deck-modal-dialog") || document.body).getBoundingClientRect();
+    const field = input.getBoundingClientRect();
+    if (field.bottom + list.offsetHeight + 8 > box.bottom && field.top - box.top > box.bottom - field.bottom) list.classList.add("up");
+  };
+  const pick = (index) => {
+    const item = items[index];
+    if (!item) return;
+    close();
+    onPick(item);
+  };
+
+  input.addEventListener("input", render);
+  input.addEventListener("focus", render);
+  input.addEventListener("blur", close);
+  // preventDefault no pointerdown mantem o foco no campo ate o clique escolher a opcao.
+  list.addEventListener("pointerdown", (event) => event.preventDefault());
+  list.addEventListener("click", (event) => {
+    const option = event.target.closest("[data-index]");
+    if (option) pick(Number(option.dataset.index));
+  });
+  input.addEventListener("keydown", (event) => {
+    const open = !list.hidden;
+    if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+      event.preventDefault();
+      if (!open) return render();
+      if (!items.length) return;
+      const step = event.key === "ArrowDown" ? 1 : -1;
+      highlight((active + step + items.length) % items.length);
+    } else if (event.key === "Enter") {
+      event.preventDefault();
+      if (open && active >= 0) pick(active);
+      else if (open && items.length === 1) pick(0);
+      else onEnterWithoutPick?.();
+    } else if (event.key === "Escape" && open) {
+      // Fecha so a lista, sem fechar o modal.
+      event.stopPropagation();
+      close();
+    }
+  });
+}
+
+function setDeckGenMain(name) {
+  el.deckGenMain.value = name;
+  el.deckGenModal.querySelector('[data-deck-gen-clear="deckGenMain"]').hidden = !name;
+}
+
+// Aceita o codigo da carta ou o nome exato.
+function resolveDeckGenCardInput(value) {
+  const text = String(value || "").trim();
+  if (!text) return null;
+  const byId = findCardById(text.toLowerCase());
+  if (byId) return byId;
+  const nameKey = normalizeKey(text);
+  return cards.find((card) => card.deckBuilderNr > 0 && normalizeKey(card.nome) === nameKey) || null;
+}
+
+function renderDeckGenRequired() {
+  el.deckGenRequiredList.innerHTML = deckGenRequiredIds
+    .map((id) => {
+      const card = findCardById(id);
+      const name = card?.nome || id;
+      return `<li class="deck-gen-required-item">
+        <img src="${escapeHtml(deckGenThumb(card))}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='${FALLBACK_IMAGE_SRC}'" />
+        <span class="deck-gen-option-title">${escapeHtml(name)}</span>
+        <span class="deck-gen-option-detail">${escapeHtml(String(id).toUpperCase())}</span>
+        <button type="button" data-deck-gen-remove="${escapeHtml(id)}" aria-label="Remover ${escapeHtml(name)}" title="Remover">×</button>
+      </li>`;
+    })
+    .join("");
+}
+
+function addDeckGenRequired(id) {
+  const card = findCardById(id);
+  if (!card) return;
+  if (!deckGenRequiredIds.includes(String(card.id))) deckGenRequiredIds.push(String(card.id));
+  el.deckGenRequired.value = "";
+  renderDeckGenRequired();
+}
+
+function readDeckGenOptions() {
+  const form = el.deckGenForm;
+  const checked = (name) => [...form.querySelectorAll(`input[name="${name}"]:checked`)].map((input) => input.value);
+  const trainers = {};
+  for (const category of ["apoiador", "item", "ferramenta", "estadio"]) {
+    trainers[category] = form.querySelector(`input[name="deckGen-${category}"]:checked`)?.value || "tantofaz";
+  }
+  const expansionCode = el.deckGenExpansion.value;
+  return {
+    types: checked("deckGenType"),
+    formats: checked("deckGenFormat"),
+    mainPokemon: el.deckGenMain.value.trim(),
+    trainers,
+    requiredCardIds: [...deckGenRequiredIds],
+    expansion: expansionCode
+      ? {
+        code: expansionCode,
+        name: el.deckGenExpansion.selectedOptions[0]?.dataset.name || expansionCode,
+        min: Math.max(1, Math.min(maxDeck, Number(el.deckGenExpansionMin.value) || 1))
+      }
+      : null,
+    seed: deckGenSeed
+  };
+}
+
+function runDeckGenerator() {
+  const options = readDeckGenOptions();
+  const generate = () => window.PocketiaDeckGenerator.generateDeck(cards, { ...options, seed: deckGenSeed }, { metaDecks, evolutionFamilies, suggestionRules });
+  const signature = (deckResult) => [...deckResult.ids].sort().join(",");
+  let result = generate();
+  for (let attempt = 0; deckGenSeen.has(signature(result)) && attempt < 15; attempt++) {
+    deckGenSeed++;
+    result = generate();
+  }
+  const repeated = deckGenSeen.has(signature(result));
+  deckGenSeen.add(signature(result));
+  if (repeated) result.warnings.push("Não encontrei outra variação diferente para essas escolhas.");
+  deckGenLastResult = result;
+
+  el.deckGenWarnings.innerHTML = result.warnings.map((warning) => `<li>${escapeHtml(warning)}</li>`).join("");
+  el.deckGenCards.innerHTML = result.cards
+    .map((item) => {
+      const card = findCardById(item.id);
+      return `<li class="deck-gen-card">
+        <img src="${escapeHtml(deckGenThumb(card))}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='${FALLBACK_IMAGE_SRC}'" />
+        <span class="deck-gen-card-name">${item.count}x ${escapeHtml(item.name)}</span>
+        <span class="deck-gen-card-reason">${escapeHtml(item.reason)}</span>
+      </li>`;
+    })
+    .join("");
+  el.deckGenResult.hidden = false;
+  el.deckGenApplyBtn.disabled = !result.ids.length;
+  el.deckGenResult.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function applyGeneratedDeck() {
+  if (!deckGenLastResult?.ids.length) return;
+  if (deck.length && !confirm("Substituir o deck atual pelo deck gerado?")) return;
+  if (!applyDeckState(deckGenLastResult.ids, deckGenLastResult.energies)) return;
+  closeDeckGenModal();
+  renderDeck();
 }
 
 function clearDeck() {
@@ -1561,8 +1886,8 @@ function renderDeck() {
           <i class="fa-solid fa-expand deck-preview-icon" aria-hidden="true"></i>
         </button>
         <div class="deck-controls">
-          <button class="deck-add" data-add="${card.id}" title="Adicionar uma copia">+</button>
           <button class="deck-remove" data-remove="${card.id}" title="Remover uma copia">-</button>
+          <button class="deck-add" data-add="${card.id}" title="Adicionar uma copia">+</button>
         </div>
       </div>
     `;
@@ -1766,7 +2091,7 @@ function bindCustomMultiSelects() {
 }
 
 function bindCustomSingleSelects() {
-  const singleSelects = [el.habilidadeFilter, el.sortField, el.sortDir].filter(Boolean);
+  const singleSelects = [el.habilidadeFilter, el.sortField, el.sortDir, el.deckGenExpansion].filter(Boolean);
 
   const closeAllSingles = () => {
     document.querySelectorAll(".single-dd-panel.open, .multi-dd-panel.open").forEach((panel) => panel.classList.remove("open"));
@@ -1863,6 +2188,15 @@ function init() {
   }
   populateFilter(el.fraquezaFilter, tipoDisplayOrder);
   populateFilter(el.attackEnergyFilter, tipoDisplayOrder);
+  // Gerador de deck: mesmas expansoes do filtro, das mais novas para as mais antigas, so as que geram QR Code.
+  const exportableSets = new Set(cards.filter((card) => card.deckBuilderNr > 0).map((card) => card.expansao));
+  for (const exp of [...expansionValues].reverse().filter((value) => exportableSets.has(value))) {
+    const option = document.createElement("option");
+    option.value = extractSetCodeFromExpansion(exp);
+    option.textContent = canonicalExpansionName(exp);
+    option.dataset.name = canonicalExpansionName(exp).replace(/\s*\([^()]*\)$/, "");
+    el.deckGenExpansion?.appendChild(option);
+  }
 
   [
     el.searchInput, el.tipoFilter, el.elementoFilter, el.raridadeFilter, el.estagioFilter, el.tagFilter, el.expansaoFilter, el.fraquezaFilter, el.attackEnergyFilter,
@@ -2032,7 +2366,69 @@ function init() {
       refreshGridAfterFavoriteToggle(favoriteButton.dataset.favorite);
     }
   });
+  el.deckGenOpenBtn?.addEventListener("click", openDeckGenModal);
+  el.deckGenModal?.addEventListener("click", (event) => {
+    if (event.target.closest("[data-deck-gen-close]")) {
+      closeDeckGenModal();
+      return;
+    }
+    const removeId = event.target.closest("[data-deck-gen-remove]")?.dataset.deckGenRemove;
+    if (removeId) {
+      deckGenRequiredIds.splice(deckGenRequiredIds.indexOf(removeId), 1);
+      renderDeckGenRequired();
+    }
+    if (event.target.closest("[data-deck-gen-clear]")) {
+      setDeckGenMain("");
+      el.deckGenMain.focus();
+    }
+    const step = Number(event.target.closest("[data-deck-gen-step]")?.dataset.deckGenStep || 0);
+    if (step) {
+      const input = el.deckGenExpansionMin;
+      input.value = Math.max(1, Math.min(maxDeck, (Number(input.value) || 0) + step));
+    }
+  });
+  // Grupos de opcao unica que podem ficar sem nada marcado ("qualquer"/"tanto faz").
+  el.deckGenForm?.addEventListener("change", (event) => {
+    const group = event.target.closest("[data-deck-gen-single]");
+    if (!group || !event.target.checked) return;
+    group.querySelectorAll("input").forEach((input) => {
+      if (input !== event.target) input.checked = false;
+    });
+  });
+  el.deckGenExpansionMin?.addEventListener("change", () => {
+    el.deckGenExpansionMin.value = Math.max(1, Math.min(maxDeck, Number(el.deckGenExpansionMin.value) || 1));
+  });
+  setupDeckGenCombo(el.deckGenMain, el.deckGenMainOptions, {
+    search: searchDeckGenPokemon,
+    onPick: (item) => setDeckGenMain(item.value)
+  });
+  el.deckGenMain?.addEventListener("input", () => setDeckGenMain(el.deckGenMain.value));
+  setupDeckGenCombo(el.deckGenRequired, el.deckGenRequiredOptions, {
+    search: searchDeckGenCards,
+    onPick: (item) => addDeckGenRequired(item.value),
+    onEnterWithoutPick: () => {
+      const card = resolveDeckGenCardInput(el.deckGenRequired.value);
+      if (card) addDeckGenRequired(card.id);
+    }
+  });
+  // No maximo 2 tipos, como na zona de energia do jogo.
+  el.deckGenTypes?.addEventListener("change", (event) => {
+    if (el.deckGenTypes.querySelectorAll("input:checked").length > 2) event.target.checked = false;
+  });
+  el.deckGenForm?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    deckGenSeed = 0;
+    deckGenSeen.clear();
+    runDeckGenerator();
+  });
+  el.deckGenVariationBtn?.addEventListener("click", () => {
+    deckGenSeed++;
+    runDeckGenerator();
+  });
+  el.deckGenApplyBtn?.addEventListener("click", applyGeneratedDeck);
+
   document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && deckGenOpen) closeDeckGenModal();
     if (event.key === "Escape" && el.metaDeckModal?.classList.contains("open")) closeMetaDeckModal();
     if (event.key === "Escape" && deckQrOpen) closeDeckQrModal();
     if (event.key === "Escape" && deckCardModalOpen) closeDeckCardModal();
