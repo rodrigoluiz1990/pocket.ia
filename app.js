@@ -242,6 +242,19 @@ function canonicalExpansionName(expansao) {
   return String(expansao || "").trim();
 }
 
+// Sigla curta para a coluna fixa dos combos: "B4A" -> "B4a" (como no jogo), "PROMO-A" -> "P-A".
+function expansionDisplayCode(expansao) {
+  const code = extractSetCodeFromExpansion(expansao);
+  const promo = code.match(/^PROMO-([A-Z])$/);
+  if (promo) return `P-${promo[1]}`;
+  return code.replace(/^([A-Z]\d+)([A-Z])$/, (_, base, sub) => `${base}${sub.toLowerCase()}`);
+}
+
+// Nome sem a sigla entre parenteses: a sigla vai na coluna propria do combo.
+function expansionNameWithoutCode(expansao) {
+  return canonicalExpansionName(expansao).replace(/\s*\([^()]*\)$/, "");
+}
+
 function extractSetCodeFromExpansion(expansao) {
   const text = String(expansao || "").trim();
   if (!text) return "";
@@ -2052,14 +2065,21 @@ function bindCustomMultiSelects() {
 
     const renderItems = () => {
       panel.innerHTML = "";
+      const hasCodes = [...select.options].some((opt) => opt.dataset.code);
       [...select.options].forEach((opt, i) => {
         const id = `${select.id}-opt-${i}`;
         const label = document.createElement("label");
         label.className = "multi-dd-item";
         label.setAttribute("for", id);
+        // Texto completo no title: no combo ele encolhe com reticencias quando nao cabe.
+        label.title = opt.textContent;
+        // Coluna padrao: icones do jogo na raridade, sigla na expansao (option data-code), como na tela de missoes.
+        const icons = select === el.raridadeFilter
+          ? `<span class="dd-icon-col">${PocketiaWorkspace.rarityIconsHtml(opt.value)}</span>`
+          : hasCodes ? `<span class="dd-icon-col expansion-code">${escapeHtml(opt.dataset.code || "")}</span>` : "";
         label.innerHTML = `
           <input id="${id}" type="checkbox" ${opt.selected ? "checked" : ""} />
-          <span>${opt.textContent}</span>
+          ${icons}<span>${opt.textContent}</span>
         `;
         const checkbox = label.querySelector("input");
         checkbox.addEventListener("change", () => {
@@ -2116,18 +2136,28 @@ function bindCustomSingleSelects() {
 
     const updateLabel = () => {
       const selected = [...select.options].find((o) => o.value === select.value);
-      trigger.querySelector("span").textContent = selected ? selected.textContent : "";
+      const code = selected?.dataset.code;
+      trigger.querySelector("span").textContent = selected ? (code ? `${code} · ${selected.textContent}` : selected.textContent) : "";
     };
 
     const renderItems = () => {
       panel.innerHTML = "";
+      // Opcoes com data-code (expansoes) ganham a sigla na coluna fixa antes do nome.
+      const hasCodes = [...select.options].some((opt) => opt.dataset.code);
       [...select.options].forEach((opt, i) => {
         const id = `${select.id}-single-${i}`;
         const item = document.createElement("button");
         item.type = "button";
         item.className = `single-dd-item ${opt.value === select.value ? "active" : ""}`;
         item.id = id;
-        item.textContent = opt.textContent;
+        if (hasCodes) {
+          item.classList.add("with-icon-col");
+          item.innerHTML = `<span class="dd-icon-col expansion-code">${escapeHtml(opt.dataset.code || "")}</span><span>${escapeHtml(opt.textContent)}</span>`;
+        } else {
+          item.textContent = opt.textContent;
+        }
+        // Texto completo no title: a opcao encolhe com reticencias quando nao cabe.
+        item.title = opt.textContent;
         item.addEventListener("click", () => {
           select.value = opt.value;
           panel.querySelectorAll(".single-dd-item").forEach((x) => x.classList.remove("active"));
@@ -2179,22 +2209,26 @@ function init() {
   });
   populateFilter(el.raridadeFilter, rarityValues);
   populateFilter(el.estagioFilter, stageOrder);
-  const expansionValues = uniqueValues("expansao").sort((a, b) => expansionRank(a) - expansionRank(b));
+  // Os dois combos de expansao (filtro e gerador) usam a mesma ordem: mais recente primeiro, promos incluidas
+  // na posicao em que sairam (data/expansions.json).
+  const expansionValues = uniqueValues("expansao").sort((a, b) => expansionRank(b) - expansionRank(a));
   for (const exp of expansionValues) {
     const option = document.createElement("option");
     option.value = exp;
-    option.textContent = canonicalExpansionName(exp);
+    option.textContent = expansionNameWithoutCode(exp);
+    option.dataset.code = expansionDisplayCode(exp);
     el.expansaoFilter.appendChild(option);
   }
   populateFilter(el.fraquezaFilter, tipoDisplayOrder);
   populateFilter(el.attackEnergyFilter, tipoDisplayOrder);
-  // Gerador de deck: mesmas expansoes do filtro, das mais novas para as mais antigas, so as que geram QR Code.
+  // Gerador de deck: mesma lista e ordem do filtro, so as expansoes que geram QR Code (hoje todas, promos inclusive).
   const exportableSets = new Set(cards.filter((card) => card.deckBuilderNr > 0).map((card) => card.expansao));
-  for (const exp of [...expansionValues].reverse().filter((value) => exportableSets.has(value))) {
+  for (const exp of expansionValues.filter((value) => exportableSets.has(value))) {
     const option = document.createElement("option");
     option.value = extractSetCodeFromExpansion(exp);
-    option.textContent = canonicalExpansionName(exp);
-    option.dataset.name = canonicalExpansionName(exp).replace(/\s*\([^()]*\)$/, "");
+    option.textContent = expansionNameWithoutCode(exp);
+    option.dataset.name = expansionNameWithoutCode(exp);
+    option.dataset.code = expansionDisplayCode(exp);
     el.deckGenExpansion?.appendChild(option);
   }
 

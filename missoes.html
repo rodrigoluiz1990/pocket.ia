@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pocket.ia | Missões</title>
+    <link rel="icon" type="image/png" href="./assets/logo/logo_pocketia.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero page-hero">
+      <div class="hero-content">
+        <div class="hero-topline">
+          <a class="site-brand" href="./index.html" aria-label="Voltar para a tela inicial">
+            <img class="site-logo" src="./assets/logo/logo_pocketia.png" alt="" />
+            <h1>Pocket.ia</h1>
+          </a>
+          <nav class="app-nav" aria-label="Navegacao principal">
+            <a href="./index.html">Criar Deck</a>
+            <a href="./meus-decks.html">Meus Decks</a>
+            <a href="./decks-meta.html">Decks Meta</a>
+            <a href="./trocas.html">Trocas</a>
+            <a class="active" href="./missoes.html">Missões</a>
+          </nav>
+        </div>
+        <p class="subtitle">Acompanhe as missões temáticas e secretas com as cartas da sua coleção.</p>
+      </div>
+    </header>
+    <main class="workspace-layout">
+      <section class="panel workspace-panel">
+        <div class="panel-header">
+          <h2>Missões</h2>
+          <p id="missionSummary">Carregando missões...</p>
+        </div>
+        <div class="mission-filters">
+          <select id="missionExpansion" class="multi-filter" multiple title="Expansão"></select>
+          <select id="missionStatus" class="multi-filter" multiple title="Status">
+            <option value="andamento">Em andamento</option>
+            <option value="nao-iniciada">Não iniciadas</option>
+            <option value="completa">Completas</option>
+          </select>
+          <select id="missionReward" class="multi-filter" multiple title="Recompensa"></select>
+          <select id="missionRarity" class="multi-filter" multiple title="Raridade"></select>
+        </div>
+        <div class="mission-filters mission-filters-row">
+          <div class="trade-layout-switch mission-type-switch" role="group" aria-label="Tipo de missão">
+            <button type="button" class="active" data-mission-type="todas" aria-pressed="true">Todas</button>
+            <button type="button" data-mission-type="tematica" aria-pressed="false">Temáticas</button>
+            <button type="button" data-mission-type="secreta" aria-pressed="false">Secretas</button>
+          </div>
+          <input id="missionSearch" class="workspace-search mission-search" type="search" placeholder="Buscar missão, recompensa ou carta..." />
+          <label class="mission-missing-toggle">
+            <input id="missionOnlyMissing" type="checkbox" role="switch" />
+            <span class="mission-switch" aria-hidden="true"></span>
+            Só cartas faltantes
+          </label>
+        </div>
+        <p class="mission-hint">Toque em uma carta para marcar ou desmarcar que você a possui. A coleção fica salva neste navegador e entra no backup.</p>
+      </section>
+      <section id="missionList" class="mission-list" aria-live="polite"></section>
+    </main>
+    <script src="./workspace.js"></script>
+    <script src="./missions.js"></script>
+    <script src="./missoes.js"></script>
+  </body>
+</html>

@@ -4,7 +4,8 @@
     savedDecks: "pocketia_saved_decks_v1",
     importedMetaDecks: "pocketia_imported_meta_decks_v1",
     trades: "pocketia_trades_v1",
-    deckDraft: "pocketia_deck_draft_v1"
+    deckDraft: "pocketia_deck_draft_v1",
+    collection: "pocketia_collection_v1"
   };
 
   function migrateSessionStorage() {
@@ -76,6 +77,16 @@
     return write(KEYS.favorites, [...new Set((favorites || []).map(String))]);
   }
 
+  // Cartas que o jogador possui, por id de impressao (ex.: "a1-001").
+  function getCollection() {
+    const collection = read(KEYS.collection, []);
+    return Array.isArray(collection) ? collection.map(String) : [];
+  }
+
+  function saveCollection(cardIds) {
+    return write(KEYS.collection, [...new Set((cardIds || []).map(String))]);
+  }
+
   function getSavedDecks() {
     const decks = read(KEYS.savedDecks, []);
     return Array.isArray(decks) ? decks : [];
@@ -143,7 +154,8 @@
         savedDecks: getSavedDecks(),
         importedMetaDecks: getImportedMetaDecks(),
         trades: getTradeState(),
-        deckDraft: getDeckDraft()
+        deckDraft: getDeckDraft(),
+        collection: getCollection()
       }
     };
   }
@@ -163,13 +175,18 @@
     if (!data.deckDraft || !Array.isArray(data.deckDraft.cards) || !Array.isArray(data.deckDraft.energies)) {
       throw new Error("O backup nao possui um rascunho de deck valido.");
     }
+    if (data.collection !== undefined && !Array.isArray(data.collection)) {
+      throw new Error("O backup nao possui uma colecao valida.");
+    }
 
     const results = [
       saveFavorites(data.favorites),
       saveSavedDecks(data.savedDecks),
       saveImportedMetaDecks(data.importedMetaDecks),
       saveTradeState(data.trades),
-      saveDeckDraft(data.deckDraft.cards, data.deckDraft.energies)
+      saveDeckDraft(data.deckDraft.cards, data.deckDraft.energies),
+      // Backups anteriores a colecao nao trazem o campo: a colecao atual e mantida.
+      ...(Array.isArray(data.collection) ? [saveCollection(data.collection)] : [])
     ];
     if (results.some((saved) => !saved)) {
       throw new Error("O navegador nao permitiu salvar todos os dados do backup.");
@@ -249,6 +266,29 @@
     return btoa(String.fromCharCode(...bytes));
   }
 
+  // Icones de raridade do jogo (assets/rarities, do Bulbagarden): [icone, quantidade].
+  const RARITY_ICONS = {
+    "Comum": ["Diamond", 1],
+    "Incomum": ["Diamond", 2],
+    "Rara": ["Diamond", 3],
+    "Duplamente Raro": ["Diamond", 4],
+    "Ilustração Rara": ["Star", 1],
+    "Arte Especial Raro": ["Star", 2],
+    "Super Raro": ["Star", 2],
+    "Raro Imersivo": ["Star", 3],
+    "Raro Brilhante": ["Shiny", 1],
+    "Duplo Brilhante Raro": ["Shiny", 2],
+    "Coroa Rara": ["Crown", 1]
+  };
+
+  // Raridades sem icone (Promo, Metalizada) devolvem uma coluna vazia para o texto continuar alinhado.
+  function rarityIconsHtml(rarity) {
+    const [icon, count] = RARITY_ICONS[String(rarity || "").trim()] || [];
+    if (!icon) return '<span class="rarity-icons" aria-hidden="true"></span>';
+    const img = `<img src="./assets/rarities/TCG_Pocket_Rarity_${icon}.png" alt="" />`;
+    return `<span class="rarity-icons rarity-icons-${icon.toLowerCase()}" aria-hidden="true">${img.repeat(count)}</span>`;
+  }
+
   function buildDeckQrDataUrl(payload) {
     if (typeof window.qrcode !== "function") throw new Error("O gerador de QR Code nao foi carregado.");
     const qr = window.qrcode(0, "M");
@@ -262,6 +302,8 @@
     loadCards,
     getFavorites,
     saveFavorites,
+    getCollection,
+    saveCollection,
     getSavedDecks,
     saveSavedDecks,
     getImportedMetaDecks,
@@ -275,6 +317,7 @@
     restoreBackup,
     inferDeckEnergyCodes,
     encodeGameDeckPayload,
-    buildDeckQrDataUrl
+    buildDeckQrDataUrl,
+    rarityIconsHtml
   };
 })();

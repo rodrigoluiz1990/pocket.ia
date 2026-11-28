@@ -86,6 +86,27 @@ function testBackupRoundTrip() {
   assert.throws(() => api.restoreBackup({ app: "Outro", version: 1, data: {} }), /invalido/i);
 }
 
+function testCollectionBackup() {
+  const api = boot(new Map());
+  api.saveCollection(["a1-001", "a1-001", "a1-033"]);
+  assert.deepEqual([...api.getCollection()], ["a1-001", "a1-033"]);
+  const backup = JSON.parse(JSON.stringify(api.createBackup()));
+  assert.deepEqual(backup.data.collection, ["a1-001", "a1-033"]);
+
+  api.saveCollection([]);
+  api.restoreBackup(backup);
+  assert.deepEqual([...api.getCollection()], ["a1-001", "a1-033"]);
+
+  // Backup antigo, sem colecao, mantem a colecao atual.
+  delete backup.data.collection;
+  api.saveCollection(["b1-001"]);
+  api.restoreBackup(backup);
+  assert.deepEqual([...api.getCollection()], ["b1-001"]);
+
+  backup.data.collection = "a1-001";
+  assert.throws(() => api.restoreBackup(backup), /colecao/i);
+}
+
 function testLegacyFallback() {
   const session = new Map([
     ["pocketia_saved_decks_v1", JSON.stringify([{ id: "fallback-deck" }])]
@@ -97,5 +118,6 @@ function testLegacyFallback() {
 testMigration();
 testPersistenceAcrossReloads();
 testBackupRoundTrip();
+testCollectionBackup();
 testLegacyFallback();
 console.log("Persistencia e backup: testes concluidos com sucesso.");

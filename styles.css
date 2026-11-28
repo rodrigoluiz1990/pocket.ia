@@ -10,6 +10,11 @@
   --ok: #3faf7f;
   --light-shadow: #f9fcff;
   --dark-shadow: #b9c7d8;
+  /* Padrao das opcoes de combobox (multi-dd) em todo o site; ver CLAUDE.md. */
+  --dd-item-gap: 6px;
+  --dd-item-padding: 4px 6px;
+  --dd-check-size: 15px;
+  --dd-icon-col: 32px;
 }
 
 * {
@@ -179,11 +184,12 @@ select.multi-filter {
   display: block;
 }
 
+/* Opcao de combobox: checkbox fixo | coluna de icone/sigla fixa (opcional) | texto que encolhe. */
 .multi-dd-item {
   display: flex;
   align-items: center;
-  gap: 8px;
-  padding: 6px 4px;
+  gap: var(--dd-item-gap);
+  padding: var(--dd-item-padding);
   border-radius: 8px;
   color: #4f6175;
   cursor: pointer;
@@ -193,9 +199,39 @@ select.multi-filter {
   background: rgba(114, 210, 234, 0.15);
 }
 
+/* Tamanho fixo: sem o flex o checkbox encolhe em textos longos. O visual continua o original. */
 .multi-dd-item input[type="checkbox"] {
-  width: 15px;
-  height: 15px;
+  flex: 0 0 var(--dd-check-size);
+  width: var(--dd-check-size);
+  height: var(--dd-check-size);
+  padding: 0;
+}
+
+/* Coluna de icone ou sigla: mesma largura em todos os combos para o texto comecar no mesmo ponto. */
+.multi-dd-item .dd-icon-col,
+.single-dd-item .dd-icon-col {
+  display: flex;
+  align-items: center;
+  flex: 0 0 var(--dd-icon-col);
+  width: var(--dd-icon-col);
+  overflow: hidden;
+}
+
+/* Opcao de escolha unica com coluna de icone/sigla: mesma linha flex das opcoes com checkbox. */
+.single-dd-item.with-icon-col {
+  display: flex;
+  align-items: center;
+  gap: var(--dd-item-gap);
+}
+
+/* Texto encolhe com reticencias quando nao cabe; o texto completo fica no title da opcao. */
+.multi-dd-item > span:last-child,
+.single-dd-item.with-icon-col > span:last-child {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .single-dd {
@@ -245,14 +281,21 @@ select.multi-filter {
   gap: 4px;
 }
 
+/* Opcao de escolha unica: mesmo padrao das opcoes com checkbox (tokens --dd-*), so sem checkbox e sem coluna de icone. */
 .single-dd-item {
   text-align: left;
   border: none;
-  border-radius: 10px;
+  border-radius: 8px;
   background: transparent;
   color: #4f6175;
-  padding: 8px 10px;
+  padding: var(--dd-item-padding);
+  font-size: inherit;
+  font-weight: 400;
   box-shadow: none;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .single-dd-item:hover,
@@ -3144,4 +3187,455 @@ body.meta-modal-open {
   .workspace-layout {
     width: min(100% - 24px, 1180px);
   }
+}
+
+/* ---------- Missoes ---------- */
+.mission-filters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.mission-filters-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: 12px;
+}
+
+.mission-filters-row .mission-search {
+  flex: 1 1 240px;
+  width: auto;
+}
+
+.mission-filters .multi-dd-trigger {
+  min-height: 42px;
+  font-weight: 700;
+}
+
+.mission-filters .multi-dd-trigger > span {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Expansoes e raridades sao listas longas: o painel rola. */
+.mission-filters .multi-dd-panel {
+  max-height: 320px;
+}
+
+/* Icones de raridade do jogo; no combo ocupam a coluna .dd-icon-col (4 diamantes cabem em 32px). */
+.rarity-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+}
+
+.rarity-icons img {
+  height: 10px;
+  width: auto;
+}
+
+.rarity-icons-crown img {
+  height: 8px;
+}
+
+.mission-search {
+  width: 100%;
+  min-height: 42px;
+  margin-top: 0;
+  padding-left: 14px;
+}
+
+.mission-missing-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #526980;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  user-select: none;
+}
+
+.mission-missing-toggle input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.mission-switch {
+  position: relative;
+  flex: 0 0 auto;
+  width: 44px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--bg-soft);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: inset 2px 2px 5px #d0dbe8, inset -2px -2px 5px #f9fcff;
+  transition: background 0.18s ease;
+}
+
+.mission-switch::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 1px 1px 4px rgba(69, 126, 153, 0.3);
+  transition: transform 0.18s ease;
+}
+
+.mission-missing-toggle input:checked + .mission-switch {
+  background: linear-gradient(180deg, var(--accent), var(--accent-2));
+}
+
+.mission-missing-toggle input:checked + .mission-switch::after {
+  transform: translateX(20px);
+}
+
+.mission-missing-toggle input:focus-visible + .mission-switch {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 2px;
+}
+
+.mission-hint {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.mission-list {
+  display: grid;
+  gap: 14px;
+}
+
+.mission > summary {
+  display: grid;
+  gap: 8px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.mission > summary::-webkit-details-marker {
+  display: none;
+}
+
+.mission-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mission-heading h3 {
+  margin: 0;
+  font-family: "Sora", sans-serif;
+  font-size: 1rem;
+}
+
+.mission-heading h3::before {
+  content: "▸";
+  display: inline-block;
+  margin-right: 8px;
+  color: var(--muted);
+  transition: transform 0.15s ease;
+}
+
+.mission[open] .mission-heading h3::before {
+  transform: rotate(90deg);
+}
+
+.mission-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.mission-badge {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(247, 252, 255, 0.7);
+  color: #526980;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.mission-badge.tematica {
+  background: rgba(114, 210, 234, 0.28);
+  color: #27637a;
+}
+
+.mission-badge.secreta {
+  background: rgba(150, 120, 220, 0.2);
+  color: #5a4392;
+}
+
+.mission-description {
+  margin: 0;
+  color: #5f7389;
+  font-size: 0.85rem;
+}
+
+.mission-reward {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.mission-field-label {
+  color: #526980;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.reward-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px 3px 5px;
+  border-radius: 999px;
+  background: rgba(247, 252, 255, 0.7);
+  color: #3e5368;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.reward-icon {
+  height: 20px;
+  width: auto;
+}
+
+/* Emblemas, icones de perfil, capas e cartas com imagem propria do jogo. */
+.reward-chip-image {
+  padding: 2px;
+  background: transparent;
+}
+
+.reward-chip-image img {
+  display: block;
+  height: 34px;
+  width: auto;
+}
+
+.reward-chip-image.reward-icone img {
+  border-radius: 50%;
+}
+
+.reward-chip-image.reward-capa img,
+.reward-chip-image.reward-carta img {
+  border-radius: 4px;
+}
+
+.reward-icon-icone {
+  border-radius: 50%;
+}
+
+.reward-icon-capa,
+.reward-icon-carta,
+.reward-icon-cosmeticos {
+  border-radius: 2px;
+}
+
+/* Icones de recompensa tem larguras diferentes (ampulheta estreita, tiquete largo): centralizados na coluna. */
+.multi-dd[data-for="missionReward"] .dd-icon-col {
+  justify-content: center;
+}
+
+/* Icone de recompensa no combo: ate 22x18 dentro da coluna padrao; o icone de perfil e um circulo de 18px. */
+.multi-dd-item .reward-icon {
+  max-width: 22px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.multi-dd-item .reward-icon-icone {
+  width: 18px;
+  object-fit: cover;
+}
+
+.expansion-code {
+  color: #27637a;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.mission-progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mission-progress-bar {
+  flex: 1 1 auto;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--bg-soft);
+  box-shadow: inset 2px 2px 4px #d0dbe8, inset -2px -2px 4px #f9fcff;
+  overflow: hidden;
+}
+
+.mission-progress-bar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+}
+
+.mission.complete .mission-progress-bar span {
+  background: var(--ok);
+}
+
+.mission-progress-text {
+  flex: 0 0 auto;
+  color: #526980;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.mission.complete .mission-progress-text {
+  color: #287c73;
+}
+
+/* Cartas avulsas e grupos "qualquer uma destas" fluem na mesma linha; o grupo ocupa so a largura das suas cartas. */
+.mission-cards,
+.mission-group-cards {
+  --mission-card-width: 92px;
+  display: flex;
+  flex-wrap: wrap;
+  /* Alinhadas pela base: o rotulo do grupo fica acima e as cartas avulsas descem para a mesma linha. */
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.mission-cards {
+  margin-top: 14px;
+}
+
+.mission-cards > .mission-card,
+.mission-group-cards > .mission-card {
+  flex: 0 0 var(--mission-card-width);
+  width: var(--mission-card-width);
+}
+
+.mission-group {
+  display: grid;
+  gap: 6px;
+  max-width: 100%;
+  /* Sem respiro embaixo: a carta do grupo termina na mesma altura das avulsas. */
+  padding: 6px 8px 0;
+  border-radius: 12px;
+  background: rgba(247, 252, 255, 0.45);
+}
+
+.mission-group-cards {
+  gap: 6px;
+}
+
+.mission-group-label {
+  color: #526980;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.mission-group.done .mission-group-label {
+  color: #287c73;
+}
+
+.mission-card {
+  position: relative;
+  display: grid;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text);
+  font-weight: 500;
+  box-shadow: none;
+  border: 1px solid transparent;
+}
+
+.mission-card img {
+  width: 100%;
+  aspect-ratio: 63 / 88;
+  object-fit: cover;
+  border-radius: 6px;
+  filter: grayscale(1);
+  opacity: 0.45;
+  transition: filter 0.15s ease, opacity 0.15s ease;
+}
+
+.mission-card.owned img {
+  filter: none;
+  opacity: 1;
+}
+
+.mission-card.owned::after {
+  content: "✓";
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--ok);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.mission-card:focus-visible {
+  border-color: var(--accent-2);
+}
+
+.mission-card-name {
+  overflow: hidden;
+  font-size: 0.7rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mission-empty {
+  grid-column: 1 / -1;
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--muted);
+}
+
+@media (max-width: 760px) {
+  .mission-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mission-filters-row .mission-search {
+    flex-basis: 100%;
+    order: 3;
+  }
+
+  .mission-cards,
+  .mission-group-cards {
+    --mission-card-width: 72px;
+  }
+}
+
+.mission-note {
+  margin: 12px 0 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(247, 252, 255, 0.55);
+  color: #5f7389;
+  font-size: 0.78rem;
 }
