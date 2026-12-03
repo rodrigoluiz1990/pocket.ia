@@ -77,14 +77,27 @@
     return write(KEYS.favorites, [...new Set((favorites || []).map(String))]);
   }
 
-  // Cartas que o jogador possui, por id de impressao (ex.: "a1-001").
-  function getCollection() {
-    const collection = read(KEYS.collection, []);
-    return Array.isArray(collection) ? collection.map(String) : [];
+  // Cartas que o jogador possui: { "a1-001": copias }. Missoes que contam repetidas usam a quantidade.
+  // Formato antigo (lista de ids) e lido como 1 copia de cada.
+  function normalizeCollection(value) {
+    const counts = {};
+    if (Array.isArray(value)) {
+      value.forEach((id) => { counts[String(id)] = 1; });
+    } else if (value && typeof value === "object") {
+      Object.entries(value).forEach(([id, count]) => {
+        const copies = Math.floor(Number(count));
+        if (copies > 0) counts[String(id)] = Math.min(copies, 999);
+      });
+    }
+    return counts;
   }
 
-  function saveCollection(cardIds) {
-    return write(KEYS.collection, [...new Set((cardIds || []).map(String))]);
+  function getCollection() {
+    return normalizeCollection(read(KEYS.collection, {}));
+  }
+
+  function saveCollection(counts) {
+    return write(KEYS.collection, normalizeCollection(counts));
   }
 
   function getSavedDecks() {
@@ -175,7 +188,8 @@
     if (!data.deckDraft || !Array.isArray(data.deckDraft.cards) || !Array.isArray(data.deckDraft.energies)) {
       throw new Error("O backup nao possui um rascunho de deck valido.");
     }
-    if (data.collection !== undefined && !Array.isArray(data.collection)) {
+    const hasCollection = data.collection !== undefined;
+    if (hasCollection && (data.collection === null || typeof data.collection !== "object")) {
       throw new Error("O backup nao possui uma colecao valida.");
     }
 
@@ -186,7 +200,7 @@
       saveTradeState(data.trades),
       saveDeckDraft(data.deckDraft.cards, data.deckDraft.energies),
       // Backups anteriores a colecao nao trazem o campo: a colecao atual e mantida.
-      ...(Array.isArray(data.collection) ? [saveCollection(data.collection)] : [])
+      ...(hasCollection ? [saveCollection(data.collection)] : [])
     ];
     if (results.some((saved) => !saved)) {
       throw new Error("O navegador nao permitiu salvar todos os dados do backup.");

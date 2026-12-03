@@ -22,14 +22,43 @@ function rewardIconHtml(type) {
   return REWARD_TYPE_IMAGES[type] ? `<img class="reward-icon reward-icon-${type}" src="${REWARD_TYPE_IMAGES[type]}" alt="" />` : "";
 }
 
+// "Colete:" e montado com os nomes de todas as cartas exigidas, numa linha so: o navegador corta
+// com reticencias onde a linha acabar, entao cada tela mostra quantos nomes couberem.
+function collectListText(mission) {
+  return mission.requisitos.map((req) => {
+    const names = [...new Set(req.cartas.map((id) => cardsById.get(id)?.nome || id.toUpperCase()))].join("/");
+    return req.quantidade > 1 && req.cartas.length > 1 ? `${req.quantidade}x ${names}` : names;
+  }).join("; ");
+}
+
+// Observacao da missao (fonte, duvidas): icone "?" no fim da linha "Colete:", com o texto em balao.
+function helpHtml(mission) {
+  if (!mission.observacao) return "";
+  return `
+    <span class="mission-help">
+      <button type="button" class="mission-help-btn" data-mission-help aria-label="Observação: ${escapeHtml(mission.observacao)}">?</button>
+      <span class="mission-help-pop" role="tooltip">${escapeHtml(mission.observacao)}</span>
+    </span>`;
+}
+
 // "Colete: Espeon; Umbreon" -> rotulo em negrito, no mesmo estilo de "Recompensa:".
-function descriptionHtml(text) {
-  if (!text) return "";
+function descriptionHtml(mission) {
+  const text = mission.descricao;
+  const help = helpHtml(mission);
+  if (!text && !help) return "";
   const match = text.match(/^([^:]{1,25}):\s*(.*)$/s);
-  const body = match
-    ? `<span class="mission-field-label">${escapeHtml(match[1])}:</span> ${escapeHtml(match[2])}`
-    : escapeHtml(text);
-  return `<p class="mission-description">${body}</p>`;
+  let body = escapeHtml(text);
+  let title = text;
+  if (match) {
+    const list = /^colete$/i.test(match[1]) && mission.requisitos.length ? collectListText(mission) : match[2];
+    body = `<span class="mission-field-label">${escapeHtml(match[1])}:</span> ${escapeHtml(list)}`;
+    title = list;
+  }
+  return `
+    <div class="mission-description-row">
+      ${text ? `<p class="mission-description mission-description-line" title="${escapeHtml(title)}">${body}</p>` : ""}
+      ${help}
+    </div>`;
 }
 
 function rewardHtml(mission) {
@@ -55,10 +84,16 @@ const rarityIconsHtml = PocketiaWorkspace.rarityIconsHtml;
 
 let cardsById = new Map();
 let missions = [];
+let missionsById = new Map();
+// Ordem exibida: so muda quando a ordenacao e escolhida, nunca ao marcar uma carta.
+let orderedMissions = [];
+let expansionCodes = [];
 let expansionNames = new Map();
-let collection = new Set(PocketiaWorkspace.getCollection());
+// Colecao: { "a1-001": copias }.
+let collection = PocketiaWorkspace.getCollection();
 const openMissionIds = new Set();
 const filters = { tipo: "todas", status: [], expansao: [], recompensa: [], raridade: [], query: "" };
+let sortMode = "recentes";
 
 function escapeHtml(value) {
   return String(value ?? "")
@@ -74,44 +109,106 @@ function expansionLabel(code) {
   return name ? `${name} (${code})` : String(code);
 }
 
-function cardThumbHtml(cardId, owned) {
+// ---------- colecao ----------
+const countOf = (cardId) => collection[cardId] || 0;
+const ownedCount = () => Object.keys(collection).length;
+
+function setCopies(changes) {
+  for (const [cardId, copies] of changes) {
+    if (copies > 0) collection[cardId] = copies;
+    else delete collection[cardId];
+  }
+  if (!PocketiaWorkspace.saveCollection(collection)) {
+    alert("O navegador não permitiu salvar a coleção.");
+  }
+  renderMissions();
+}
+
+// ---------- cartas das missoes ----------
+function cardThumbHtml(cardId, count, copies) {
   const card = cardsById.get(cardId);
   const name = card?.nome || cardId.toUpperCase();
-  const label = `${name} [${cardId.toUpperCase()}] — ${owned ? "você possui" : "faltando"}`;
-  return `
-    <button type="button" class="mission-card${owned ? " owned" : ""}" data-toggle-card="${escapeHtml(cardId)}" aria-pressed="${owned}" title="${escapeHtml(label)}" aria-label="${escapeHtml(label)}">
+  const owned = count > 0;
+  const state = !owned ? "faltando" : copies ? `${count} cópia${count === 1 ? "" : "s"}` : "você possui";
+  const label = `${name} [${cardId.toUpperCase()}] — ${state}`;
+  const button = `
+    <button type="button" class="mission-card${owned ? " owned" : ""}" data-${copies ? "card-inc" : "toggle-card"}="${escapeHtml(cardId)}" aria-pressed="${owned}" title="${escapeHtml(label)}" aria-label="${escapeHtml(label)}">
       <img src="${escapeHtml(card?.thumbLocal || card?.imageLocal || CARD_BACK_SRC)}" alt="" loading="lazy" onerror="this.onerror=null; this.src='${CARD_BACK_SRC}'" />
+      ${count > 1 ? `<span class="mission-card-count">×${count}</span>` : ""}
       <span class="mission-card-name">${escapeHtml(name)}</span>
     </button>`;
+  if (!copies) return button;
+  // Grupos que contam repetidas: tocar na carta soma 1 copia; o − tira uma.
+  return `
+    <div class="mission-card-slot">
+      ${button}
+      <div class="mission-card-stepper">
+        <button type="button" data-card-dec="${escapeHtml(cardId)}" aria-label="Tirar uma cópia de ${escapeHtml(name)}"${owned ? "" : " disabled"}>−</button>
+        <span>${count}</span>
+        <button type="button" data-card-inc="${escapeHtml(cardId)}" aria-label="Somar uma cópia de ${escapeHtml(name)}">+</button>
+      </div>
+    </div>`;
 }
 
 function requirementHtml(req, onlyMissing) {
-  const cards = onlyMissing && req.completo ? [] : req.cartas.filter((card) => !onlyMissing || !card.owned);
+  const cards = onlyMissing && req.completo ? [] : req.cartas.filter((card) => !onlyMissing || !card.owned || req.copias);
   if (!cards.length) return "";
   // Grupos de "qualquer N dentre estas" ganham um titulo proprio; carta unica entra direto na grade.
-  if (req.cartas.length === 1 && !req.copias) return cardThumbHtml(cards[0].id, cards[0].owned);
+  if (req.cartas.length === 1 && !req.copias) return cardThumbHtml(cards[0].id, cards[0].count, false);
   const label = req.copias
-    ? `${req.copias} cópia${req.copias === 1 ? "" : "s"} (repetidas valem; o app conta só se você tem a carta)`
-    : req.quantidade === 1 ? "Qualquer uma destas" : `${req.quantidade} destas`;
+    ? `${req.quantidade} cópia${req.quantidade === 1 ? "" : "s"} (repetidas valem)`
+    : req.quantidade === req.cartas.length ? "Todas estas"
+      : req.quantidade === 1 ? "Qualquer uma destas" : `${req.quantidade} destas`;
   return `
     <div class="mission-group${req.completo ? " done" : ""}">
       <span class="mission-group-label">${label} · ${req.obtidas}/${req.quantidade}</span>
-      <div class="mission-group-cards">${cards.map((card) => cardThumbHtml(card.id, card.owned)).join("")}</div>
+      <div class="mission-group-cards">${cards.map((card) => cardThumbHtml(card.id, card.count, req.copias)).join("")}</div>
     </div>`;
+}
+
+const missionCardIds = (mission) => [...new Set(mission.requisitos.flatMap((req) => req.cartas))];
+
+function missionCardsHtml(mission, progress) {
+  if (!mission.requisitos.length) {
+    // Missoes de abrir pacotes nao dependem de cartas; as demais ainda nao tem lista confirmada.
+    const text = /pacotes/i.test(mission.nome)
+      ? "Esta missão é de abrir pacotes e não depende das cartas da coleção."
+      : "A lista de cartas desta missão ainda não foi confirmada.";
+    return `<p class="mission-empty">${text}</p>`;
+  }
+  const onlyMissing = document.getElementById("missionOnlyMissing").checked;
+  const requirements = progress.requisitos.map((req) => requirementHtml(req, onlyMissing)).join("");
+  return requirements || `<p class="mission-empty">${progress.completa ? "Todas as cartas desta missão já estão na sua coleção." : "Nenhuma carta para mostrar."}</p>`;
+}
+
+// Botao logo abaixo do progresso: marca todas as cartas da missao ou, se ja tem todas, desmarca.
+function missionActionHtml(mission) {
+  if (!mission.requisitos.length) return "";
+  const allOwned = missionCardIds(mission).every((id) => countOf(id) > 0);
+  return `
+    <div class="mission-actions">
+      <button type="button" class="${allOwned ? "danger-button" : ""}" data-${allOwned ? "unmark" : "mark"}-mission="${escapeHtml(mission.id)}">${allOwned ? "Desmarcar todas" : "Marcar todas"}</button>
+    </div>`;
+}
+
+// Recompensa e o botao "Marcar todas" dividem a mesma linha; sem nenhum dos dois, a linha nao existe.
+function rewardRowHtml(mission) {
+  const content = rewardHtml(mission) + missionActionHtml(mission);
+  return content.trim() ? `<div class="mission-reward-row">${content}</div>` : "";
 }
 
 function missionHtml(mission) {
   const progress = PocketiaMissions.missionProgress(mission, collection);
-  const onlyMissing = document.getElementById("missionOnlyMissing").checked;
+  const open = openMissionIds.has(mission.id);
   const percent = progress.total ? Math.round((progress.feitos / progress.total) * 100) : 0;
-  const requirements = progress.requisitos.map((req) => requirementHtml(req, onlyMissing)).join("");
   const statusText = progress.completa
     ? "Completa"
     : progress.total
       ? `Faltam ${progress.total - progress.feitos} carta${progress.total - progress.feitos === 1 ? "" : "s"}`
       : "Sem lista de cartas";
+  // As cartas so sao montadas com a missao aberta: os Cardex tem centenas de cartas cada.
   return `
-    <details class="mission panel${progress.completa ? " complete" : ""}" data-mission-id="${escapeHtml(mission.id)}"${openMissionIds.has(mission.id) ? " open" : ""}>
+    <details class="mission panel${progress.completa ? " complete" : ""}" data-mission-id="${escapeHtml(mission.id)}"${open ? " open" : ""}>
       <summary>
         <div class="mission-heading">
           <h3>${escapeHtml(mission.nome)}</h3>
@@ -124,23 +221,24 @@ function missionHtml(mission) {
           <div class="mission-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${progress.total}" aria-valuenow="${progress.feitos}"><span style="width: ${percent}%"></span></div>
           <span class="mission-progress-text">${progress.feitos}/${progress.total} · ${statusText}</span>
         </div>
-        ${descriptionHtml(mission.descricao)}
-        ${rewardHtml(mission)}
+        ${descriptionHtml(mission)}
+        ${rewardRowHtml(mission)}
       </summary>
-      ${mission.observacao ? `<p class="mission-note">${escapeHtml(mission.observacao)}</p>` : ""}
-      <div class="mission-cards">${requirements || `<p class="mission-empty">${progress.completa ? "Todas as cartas desta missão já estão na sua coleção." : "Nenhuma carta para mostrar."}</p>`}</div>
+      <div class="mission-cards">${open ? missionCardsHtml(mission, progress) : ""}</div>
     </details>`;
 }
 
 function renderSummary(visible) {
   const done = missions.filter((mission) => PocketiaMissions.missionProgress(mission, collection).completa).length;
   const visibleText = visible.length === missions.length ? "" : ` · ${visible.length} exibida${visible.length === 1 ? "" : "s"} com os filtros`;
+  const owned = ownedCount();
   document.getElementById("missionSummary").textContent =
-    `${done} de ${missions.length} missões completas · ${collection.size} carta${collection.size === 1 ? "" : "s"} na coleção${visibleText}`;
+    `${done} de ${missions.length} missões completas · ${owned} carta${owned === 1 ? "" : "s"} na coleção${visibleText}`;
 }
 
 function renderMissions() {
-  const visible = PocketiaMissions.filterMissions(missions, filters, collection, cardsById);
+  // Na ordem padrao a busca prioriza missoes pelo nome; com outra ordenacao escolhida, vale a ordenacao.
+  const visible = PocketiaMissions.filterMissions(orderedMissions, { ...filters, nameFirst: sortMode === "recentes" }, collection, cardsById);
   const list = document.getElementById("missionList");
   list.innerHTML = visible.length
     ? visible.map(missionHtml).join("")
@@ -148,15 +246,12 @@ function renderMissions() {
   renderSummary(visible);
 }
 
-function toggleCard(cardId) {
-  if (collection.has(cardId)) collection.delete(cardId);
-  else collection.add(cardId);
-  if (!PocketiaWorkspace.saveCollection([...collection])) {
-    alert("O navegador não permitiu salvar a coleção.");
-  }
+function applySort() {
+  orderedMissions = PocketiaMissions.orderMissions(missions, sortMode, collection, expansionCodes);
   renderMissions();
 }
 
+// ---------- filtros ----------
 function populateExpansionFilter() {
   const select = document.getElementById("missionExpansion");
   const codes = [...new Set(missions.map((mission) => mission.expansao).filter(Boolean))];
@@ -180,12 +275,11 @@ function populateRewardFilter() {
 }
 
 // Mesma lista de raridades da tela inicial (data/rarities.json), incluindo Promo e Metalizada.
-function populateRarityFilter(rarityOrder) {
+function rarityOptionsHtml(rarityOrder) {
   const catalogRarities = [...new Set([...cardsById.values()].map((card) => String(card.raridade || "").trim()).filter(Boolean))];
-  const ordered = [...new Set([...rarityOrder, ...catalogRarities.sort((a, b) => a.localeCompare(b, "pt-BR"))])];
-  document.getElementById("missionRarity").insertAdjacentHTML("beforeend", ordered
+  return [...new Set([...rarityOrder, ...catalogRarities.sort((a, b) => a.localeCompare(b, "pt-BR"))])]
     .map((rarity) => `<option value="${escapeHtml(rarity)}">${escapeHtml(rarity)}</option>`)
-    .join(""));
+    .join("");
 }
 
 // Mesmo dropdown com checkboxes da tela inicial (classes multi-dd): o <select multiple> fica oculto.
@@ -217,7 +311,7 @@ function bindMultiSelect(select, { iconsFor } = {}) {
     label.setAttribute("for", id);
     // Texto completo no title: no combo ele encolhe com reticencias quando nao cabe.
     label.title = opt.textContent;
-    const icon = iconsFor ? `<span class="dd-icon-col">${iconsFor(opt.value)}</span>` : "";
+    const icon = iconsFor ? `<span class="dd-icon-col">${iconsFor(opt.value, opt)}</span>` : "";
     label.innerHTML = `<input id="${id}" type="checkbox"${opt.selected ? " checked" : ""} />${icon}<span>${escapeHtml(opt.textContent)}</span>`;
     label.querySelector("input").addEventListener("change", (event) => {
       opt.selected = event.currentTarget.checked;
@@ -230,7 +324,7 @@ function bindMultiSelect(select, { iconsFor } = {}) {
   trigger.addEventListener("click", (event) => {
     event.stopPropagation();
     const willOpen = !panel.classList.contains("open");
-    document.querySelectorAll(".multi-dd-panel.open").forEach((open) => open.classList.remove("open"));
+    document.querySelectorAll(".multi-dd-panel.open, .single-dd-panel.open").forEach((open) => open.classList.remove("open"));
     panel.classList.toggle("open", willOpen);
   });
 
@@ -240,18 +334,68 @@ function bindMultiSelect(select, { iconsFor } = {}) {
   updateLabel();
 }
 
+// Combo de escolha unica no padrao do site (classes single-dd, como "Ordenar" na tela inicial).
+function bindSingleSelect(select) {
+  const wrapper = document.createElement("div");
+  wrapper.className = "single-dd";
+  wrapper.dataset.for = select.id;
+
+  const trigger = document.createElement("button");
+  trigger.type = "button";
+  trigger.className = "single-dd-trigger strong-select";
+  trigger.setAttribute("aria-label", select.getAttribute("aria-label") || "");
+  trigger.innerHTML = "<span></span>";
+
+  const panel = document.createElement("div");
+  panel.className = "single-dd-panel";
+
+  const updateLabel = () => {
+    trigger.querySelector("span").textContent = select.options[select.selectedIndex]?.textContent || "";
+  };
+
+  [...select.options].forEach((opt) => {
+    const item = document.createElement("button");
+    item.type = "button";
+    item.className = `single-dd-item${opt.value === select.value ? " active" : ""}`;
+    item.textContent = opt.textContent;
+    item.title = opt.textContent;
+    item.addEventListener("click", () => {
+      select.value = opt.value;
+      panel.querySelectorAll(".single-dd-item").forEach((x) => x.classList.toggle("active", x === item));
+      updateLabel();
+      panel.classList.remove("open");
+      select.dispatchEvent(new Event("change", { bubbles: true }));
+    });
+    panel.appendChild(item);
+  });
+
+  trigger.addEventListener("click", (event) => {
+    event.stopPropagation();
+    const willOpen = !panel.classList.contains("open");
+    document.querySelectorAll(".multi-dd-panel.open, .single-dd-panel.open").forEach((open) => open.classList.remove("open"));
+    panel.classList.toggle("open", willOpen);
+  });
+
+  wrapper.append(trigger, panel);
+  select.insertAdjacentElement("beforebegin", wrapper);
+  select.classList.add("single-source-hidden");
+  updateLabel();
+}
+
+const closeDropdowns = () => document.querySelectorAll(".multi-dd-panel.open, .single-dd-panel.open").forEach((panel) => panel.classList.remove("open"));
+
 document.addEventListener("click", (event) => {
-  if (!event.target.closest(".multi-dd")) {
-    document.querySelectorAll(".multi-dd-panel.open").forEach((panel) => panel.classList.remove("open"));
-  }
+  if (!event.target.closest(".multi-dd, .single-dd")) closeDropdowns();
+  if (!event.target.closest(".mission-help")) document.querySelectorAll(".mission-help.open").forEach((help) => help.classList.remove("open"));
 });
 
 document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape") document.querySelectorAll(".multi-dd-panel.open").forEach((panel) => panel.classList.remove("open"));
+  if (event.key === "Escape") closeDropdowns();
 });
 
 const selectedValues = (select) => [...select.selectedOptions].map((opt) => opt.value);
 
+// ---------- eventos da lista ----------
 document.querySelector(".mission-type-switch").addEventListener("click", (event) => {
   const button = event.target.closest("[data-mission-type]");
   if (!button) return;
@@ -275,6 +419,11 @@ document.querySelector(".mission-type-switch").addEventListener("click", (event)
   });
 });
 
+document.getElementById("missionSort").addEventListener("change", (event) => {
+  sortMode = event.currentTarget.value;
+  applySort();
+});
+
 let searchTimer = 0;
 document.getElementById("missionSearch").addEventListener("input", (event) => {
   clearTimeout(searchTimer);
@@ -288,21 +437,51 @@ document.getElementById("missionSearch").addEventListener("input", (event) => {
 document.getElementById("missionOnlyMissing").addEventListener("change", renderMissions);
 
 document.getElementById("missionList").addEventListener("click", (event) => {
-  const cardButton = event.target.closest("[data-toggle-card]");
-  if (cardButton) toggleCard(cardButton.dataset.toggleCard);
+  const toggle = event.target.closest("[data-toggle-card]")?.dataset.toggleCard;
+  const inc = event.target.closest("[data-card-inc]")?.dataset.cardInc;
+  const dec = event.target.closest("[data-card-dec]")?.dataset.cardDec;
+  const markMission = missionsById.get(event.target.closest("[data-mark-mission]")?.dataset.markMission);
+  const unmarkMission = missionsById.get(event.target.closest("[data-unmark-mission]")?.dataset.unmarkMission);
+  const help = event.target.closest("[data-mission-help]")?.parentElement;
+  // Os botoes ficam dentro do <summary>: sem isso o clique tambem abriria/fecharia a missao.
+  if (markMission || unmarkMission || help) event.preventDefault();
+  // Balao da observacao: toque abre/fecha (no celular nao ha hover).
+  document.querySelectorAll(".mission-help.open").forEach((open) => { if (open !== help) open.classList.remove("open"); });
+  if (help) {
+    help.classList.toggle("open");
+    return;
+  }
+  if (toggle) setCopies([[toggle, countOf(toggle) > 0 ? 0 : 1]]);
+  else if (inc) setCopies([[inc, countOf(inc) + 1]]);
+  else if (dec) setCopies([[dec, countOf(dec) - 1]]);
+  // Marcar nao apaga copias ja informadas: so quem tem 0 passa a ter 1.
+  else if (markMission) setCopies(missionCardIds(markMission).map((id) => [id, Math.max(1, countOf(id))]));
+  else if (unmarkMission) {
+    const ids = missionCardIds(unmarkMission);
+    const message = `Desmarcar as ${ids.length} cartas desta missão? Elas saem da sua coleção, inclusive das outras missões que as usam.`;
+    if (window.confirm(message)) setCopies(ids.map((id) => [id, 0]));
+  }
 });
 
-// Guarda quais missoes estao abertas para o re-render nao fecha-las.
+// Guarda quais missoes estao abertas para o re-render nao fecha-las e monta as cartas ao abrir.
 document.getElementById("missionList").addEventListener("toggle", (event) => {
   const id = event.target.dataset?.missionId;
   if (!id) return;
-  if (event.target.open) openMissionIds.add(id);
-  else openMissionIds.delete(id);
+  if (event.target.open) {
+    openMissionIds.add(id);
+    const mission = missionsById.get(id);
+    const container = event.target.querySelector(".mission-cards");
+    if (mission && container && !container.childElementCount) {
+      container.innerHTML = missionCardsHtml(mission, PocketiaMissions.missionProgress(mission, collection));
+    }
+  } else {
+    openMissionIds.delete(id);
+  }
 }, true);
 
 // Outra aba pode alterar a colecao (ex.: importacao de backup).
 window.addEventListener("storage", () => {
-  collection = new Set(PocketiaWorkspace.getCollection());
+  collection = PocketiaWorkspace.getCollection();
   if (missions.length) renderMissions();
 });
 
@@ -318,19 +497,22 @@ async function loadMissionsPage() {
   missions = PocketiaMissions.normalizeMissions(await missionsResponse.json());
   if (expansionsResponse.ok) {
     const data = await expansionsResponse.json();
+    expansionCodes = (data?.expansions || []).map((item) => String(item.code));
     expansionNames = new Map((data?.expansions || []).map((item) => [String(item.code).toUpperCase(), String(item.name)]));
-    // Mais nova no topo; o filtro de expansao segue a mesma ordem.
-    missions = PocketiaMissions.sortMissions(missions, (data?.expansions || []).map((item) => item.code));
+    // Ordem padrao: mais nova no topo; o filtro de expansao segue a mesma ordem.
+    missions = PocketiaMissions.sortMissions(missions, expansionCodes);
   }
+  missionsById = new Map(missions.map((mission) => [mission.id, mission]));
   const rarityOrder = raritiesResponse.ok ? (await raritiesResponse.json())?.rarities || [] : [];
   populateExpansionFilter();
   populateRewardFilter();
-  populateRarityFilter(rarityOrder);
+  document.getElementById("missionRarity").innerHTML = rarityOptionsHtml(rarityOrder);
   bindMultiSelect(document.getElementById("missionExpansion"), { iconsFor: expansionCodeHtml });
   bindMultiSelect(document.getElementById("missionStatus"));
   bindMultiSelect(document.getElementById("missionReward"), { iconsFor: rewardIconHtml });
   bindMultiSelect(document.getElementById("missionRarity"), { iconsFor: rarityIconsHtml });
-  renderMissions();
+  bindSingleSelect(document.getElementById("missionSort"));
+  applySort();
 }
 
 loadMissionsPage().catch((error) => {

@@ -45,16 +45,15 @@
       .trim();
   }
 
-  // Cada requisito e um grupo: o jogador precisa de `quantidade` cartas distintas dentre `cartas`.
+  // Cada requisito e um grupo: o jogador precisa de `quantidade` cartas distintas dentre `cartas`,
+  // ou, quando repetidas contam (`copias`), de `quantidade` copias somadas entre elas.
   function normalizeMission(raw, index) {
     const requisitos = (Array.isArray(raw?.requisitos) ? raw.requisitos : [])
       .map((req) => {
         const cartas = [...new Set((Array.isArray(req?.cartas) ? req.cartas : []).map(String).filter(Boolean))];
         const pedidas = Math.max(1, Number(req?.quantidade) || 1);
-        // A colecao so sabe se a carta e possuida, nao quantas copias: missoes que contam
-        // repetidas ("colete 3 cartas de Salandit") exigem no maximo as cartas distintas do grupo.
-        const quantidade = Math.min(cartas.length || 1, pedidas);
-        return { quantidade, cartas, copias: req?.permiteRepetidas ? pedidas : 0 };
+        const copias = Boolean(req?.permiteRepetidas);
+        return { quantidade: copias ? pedidas : Math.min(cartas.length || 1, pedidas), cartas, copias };
       })
       .filter((req) => req.cartas.length);
     const tipo = normalizeKey(raw?.tipo);
@@ -94,13 +93,30 @@
       .map(({ mission }) => mission);
   }
 
+  // Colecao em qualquer formato -> quantas copias de uma carta: { id: copias }, Map, Set ou lista de ids.
+  function copyCounter(owned) {
+    if (typeof owned?.get === "function") return (id) => Number(owned.get(id)) || 0;
+    if (typeof owned?.has === "function") return (id) => (owned.has(id) ? 1 : 0);
+    if (Array.isArray(owned)) {
+      const ids = new Set(owned.map(String));
+      return (id) => (ids.has(id) ? 1 : 0);
+    }
+    return (id) => Number(owned?.[id]) || 0;
+  }
+
   function missionProgress(mission, ownedIds) {
-    const owned = typeof ownedIds?.has === "function" ? ownedIds : new Set((ownedIds || []).map(String));
+    const countOf = copyCounter(ownedIds);
     let feitos = 0;
     let total = 0;
     const requisitos = mission.requisitos.map((req) => {
-      const cartas = req.cartas.map((id) => ({ id, owned: owned.has(id) }));
-      const obtidas = Math.min(req.quantidade, cartas.filter((card) => card.owned).length);
+      const cartas = req.cartas.map((id) => {
+        const count = countOf(id);
+        return { id, owned: count > 0, count };
+      });
+      // Repetidas contam: soma as copias do grupo; senao, conta cartas distintas.
+      const obtidas = Math.min(req.quantidade, req.copias
+        ? cartas.reduce((sum, card) => sum + card.count, 0)
+        : cartas.filter((card) => card.owned).length);
       feitos += obtidas;
       total += req.quantidade;
       return { ...req, cartas, obtidas, completo: obtidas >= req.quantidade };
@@ -119,6 +135,29 @@
     };
   }
 
+  // Ordenacoes da tela. `missions` ja vem na ordem padrao (colecao mais recente primeiro).
+  const SORT_MODES = ["recentes", "antigas", "maior-progresso", "menor-progresso", "nome"];
+
+  function orderMissions(missions, mode, ownedIds, expansionCodes) {
+    if (mode === "antigas") return sortMissions(missions, [...(expansionCodes || [])].reverse());
+    if (mode === "nome") return [...missions].sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR"));
+    if (mode === "maior-progresso" || mode === "menor-progresso") {
+      const direction = mode === "maior-progresso" ? -1 : 1;
+      const ratio = new Map(missions.map((mission) => {
+        const progress = missionProgress(mission, ownedIds);
+        return [mission, progress.total ? progress.feitos / progress.total : -1];
+      }));
+      // Empate mantem a ordem padrao; missoes sem lista de cartas vao para o fim.
+      return missions
+        .map((mission, index) => ({ mission, index }))
+        .sort((a, b) => (ratio.get(a.mission) < 0) - (ratio.get(b.mission) < 0)
+          || (ratio.get(a.mission) - ratio.get(b.mission)) * direction
+          || a.index - b.index)
+        .map(({ mission }) => mission);
+    }
+    return [...missions];
+  }
+
   function filterMissions(missions, filters, ownedIds, cardsById) {
     const tipo = normalizeKey(filters?.tipo);
     // Filtros de multipla escolha: lista vazia (ou "todas") nao filtra; varias opcoes valem como "ou".
@@ -127,30 +166,42 @@
     const expansao = selected(filters?.expansao);
     const recompensa = selected(filters?.recompensa);
     const raridade = selected(filters?.raridade);
-    const query = normalizeKey(filters?.query);
+    // Busca por palavras incompletas: "cole ex" acha "Coleção ex". Cada palavra digitada precisa ser
+    // o inicio de alguma palavra da missao, em qualquer ordem.
+    const queryWords = normalizeKey(filters?.query).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
     // Como na tela inicial, "Promo" e "Metalizada" sao marcacoes da carta, nao a raridade dela.
     const cardMatchesRarity = (card) => card && (
       raridade.has(normalizeKey(card.raridade))
       || (raridade.has("promo") && Boolean(card.promo))
       || (raridade.has("metalizada") && Boolean(card.metalizada)));
-    return missions.filter((mission) => {
+    const wordsOf = (texts) => new Set(texts.flatMap((text) => normalizeKey(text).split(/[^\p{L}\p{N}]+/u)).filter(Boolean));
+    const matchesAll = (words) => queryWords.every((query) => [...words].some((word) => word.startsWith(query)));
+    const found = missions.filter((mission) => {
       if (tipo && tipo !== "todas" && mission.tipo !== tipo) return false;
       if (expansao.size && !expansao.has(normalizeKey(mission.expansao))) return false;
       if (recompensa.size && !rewardTypes(mission).some((type) => recompensa.has(type))) return false;
       // Raridade: a missao exige ao menos uma carta de uma das raridades escolhidas.
       if (raridade.size && !mission.requisitos.some((req) => req.cartas.some((id) => cardMatchesRarity(cardsById?.get(id))))) return false;
       if (status.size && !status.has(missionProgress(mission, ownedIds).status)) return false;
-      if (!query) return true;
+      if (!queryWords.length) return true;
       // A busca encontra a missao pelo nome (traduzido ou original), recompensa ou nome de uma carta exigida.
       const cardNames = mission.requisitos.flatMap((req) => req.cartas.map((id) => cardsById?.get(id)?.nome || id));
-      return [mission.nome, mission.nomeOriginal, mission.descricao, mission.recompensa, ...cardNames].some((text) => normalizeKey(text).includes(query));
+      return matchesAll(wordsOf([mission.nome, mission.nomeOriginal, mission.descricao, mission.recompensa, ...cardNames]));
     });
+    // Com uma ordenacao escolhida pelo usuario (nameFirst = false), a ordem dela vale sobre a busca.
+    if (!queryWords.length || filters?.nameFirst === false) return found;
+    // Missoes cujo nome bate com a busca vem primeiro; as que batem so pela descricao, recompensa ou cartas, depois.
+    const byName = found.filter((mission) => matchesAll(wordsOf([mission.nome, mission.nomeOriginal])));
+    const others = found.filter((mission) => !byName.includes(mission));
+    return [...byName, ...others];
   }
 
   window.PocketiaMissions = {
     REWARD_TYPES: REWARD_TYPES.map(({ value, label }) => ({ value, label })),
     normalizeMissions,
     sortMissions,
+    SORT_MODES,
+    orderMissions,
     missionProgress,
     rewardTypes,
     parseReward,

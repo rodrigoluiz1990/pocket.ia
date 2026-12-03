@@ -3314,6 +3314,32 @@ body.meta-modal-open {
   font-size: 0.82rem;
 }
 
+.single-dd[data-for="missionSort"] {
+  flex: 0 0 230px;
+}
+
+/* Recompensa e o botao "Marcar todas" na mesma linha: as recompensas usam o espaco ate o botao. */
+.mission-reward-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mission-reward-row .mission-reward {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.mission-actions {
+  flex: 0 0 auto;
+  margin-left: auto;
+}
+
+.mission-actions button {
+  padding: 6px 14px;
+  font-size: 0.78rem;
+}
+
 .mission-list {
   display: grid;
   gap: 14px;
@@ -3385,6 +3411,14 @@ body.meta-modal-open {
   margin: 0;
   color: #5f7389;
   font-size: 0.85rem;
+}
+
+/* "Colete: ..." em uma linha que usa toda a largura e corta com reticencias; a lista completa fica no title. */
+.mission-description-line {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .mission-reward {
@@ -3524,9 +3558,59 @@ body.meta-modal-open {
 }
 
 .mission-cards > .mission-card,
-.mission-group-cards > .mission-card {
+.mission-group-cards > .mission-card,
+.mission-card-slot {
   flex: 0 0 var(--mission-card-width);
   width: var(--mission-card-width);
+}
+
+/* Carta de grupo que conta repetidas: a carta em cima e o contador − N + embaixo. */
+.mission-card-slot {
+  display: grid;
+  gap: 2px;
+}
+
+.mission-card-stepper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: #3e5368;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.mission-card-stepper span {
+  min-width: 18px;
+  text-align: center;
+}
+
+.mission-card-stepper button {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border-radius: 50%;
+  font-size: 0.85rem;
+  line-height: 1;
+  box-shadow: none;
+}
+
+.mission-card-stepper button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+/* Quantidade de copias quando passa de 1. */
+.mission-card-count {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #3e5368;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
 }
 
 .mission-group {
@@ -3625,17 +3709,72 @@ body.meta-modal-open {
     order: 3;
   }
 
+  .single-dd[data-for="missionSort"] {
+    flex: 1 1 100%;
+    order: 4;
+  }
+
   .mission-cards,
   .mission-group-cards {
     --mission-card-width: 72px;
   }
 }
 
-.mission-note {
-  margin: 12px 0 0;
+/* Linha "Colete:" + icone de ajuda: o texto corta com reticencias e o "?" fica sempre visivel no fim. */
+/* O balao se posiciona pela linha inteira (nao pelo icone) para nunca sair da tela. */
+.mission-description-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.mission-help {
+  flex: 0 0 auto;
+}
+
+.mission-help-btn {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border-radius: 50%;
+  background: rgba(114, 210, 234, 0.28);
+  color: #27637a;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: none;
+}
+
+.mission-help-btn:hover {
+  transform: none;
+}
+
+/* Balao com a observacao: aparece no hover (computador) ou ao tocar no "?" (celular). */
+.mission-help-pop {
+  display: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 15;
+  width: max-content;
+  max-width: min(520px, 100%);
   padding: 8px 10px;
   border-radius: 10px;
-  background: rgba(247, 252, 255, 0.55);
-  color: #5f7389;
+  background: #edf3fa;
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow: -4px -4px 10px var(--light-shadow), 4px 4px 10px var(--dark-shadow);
+  color: #4f6175;
   font-size: 0.78rem;
+  font-weight: 400;
+  line-height: 1.35;
+  white-space: normal;
+}
+
+.mission-help:hover .mission-help-pop,
+.mission-help.open .mission-help-pop {
+  display: block;
 }

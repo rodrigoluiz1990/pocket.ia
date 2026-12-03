@@ -52,13 +52,20 @@
             <button type="button" data-mission-type="secreta" aria-pressed="false">Secretas</button>
           </div>
           <input id="missionSearch" class="workspace-search mission-search" type="search" placeholder="Buscar missão, recompensa ou carta..." />
+          <select id="missionSort" class="strong-select" aria-label="Ordenar missões">
+            <option value="recentes">Coleção: mais recente</option>
+            <option value="antigas">Coleção: mais antiga</option>
+            <option value="maior-progresso">Progresso: maior primeiro</option>
+            <option value="menor-progresso">Progresso: menor primeiro</option>
+            <option value="nome">Nome (A–Z)</option>
+          </select>
           <label class="mission-missing-toggle">
             <input id="missionOnlyMissing" type="checkbox" role="switch" />
             <span class="mission-switch" aria-hidden="true"></span>
             Só cartas faltantes
           </label>
         </div>
-        <p class="mission-hint">Toque em uma carta para marcar ou desmarcar que você a possui. A coleção fica salva neste navegador e entra no backup.</p>
+        <p class="mission-hint">Toque em uma carta para marcar ou desmarcar que você a possui. Em missões que contam repetidas, use − e + para informar as cópias. Cada missão aberta tem um botão para marcar ou desmarcar todas as cartas dela. A coleção fica salva neste navegador e entra no backup.</p>
       </section>
       <section id="missionList" class="mission-list" aria-live="polite"></section>
     </main>

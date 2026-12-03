@@ -87,21 +87,31 @@ function testBackupRoundTrip() {
 }
 
 function testCollectionBackup() {
-  const api = boot(new Map());
-  api.saveCollection(["a1-001", "a1-001", "a1-033"]);
-  assert.deepEqual([...api.getCollection()], ["a1-001", "a1-033"]);
-  const backup = JSON.parse(JSON.stringify(api.createBackup()));
-  assert.deepEqual(backup.data.collection, ["a1-001", "a1-033"]);
+  const plain = (value) => JSON.parse(JSON.stringify(value));
+  const local = new Map();
+  const api = boot(local);
+  // Colecao guarda copias; zero ou negativo sai da colecao.
+  api.saveCollection({ "a1-001": 3, "a1-033": 1, "a1-050": 0 });
+  assert.deepEqual(plain(api.getCollection()), { "a1-001": 3, "a1-033": 1 });
+  const backup = plain(api.createBackup());
+  assert.deepEqual(backup.data.collection, { "a1-001": 3, "a1-033": 1 });
 
-  api.saveCollection([]);
+  api.saveCollection({});
   api.restoreBackup(backup);
-  assert.deepEqual([...api.getCollection()], ["a1-001", "a1-033"]);
+  assert.deepEqual(plain(api.getCollection()), { "a1-001": 3, "a1-033": 1 });
+
+  // Formato antigo (lista de ids), salvo ou em backup, vira 1 copia de cada.
+  local.set("pocketia_collection_v1", JSON.stringify(["a2-001", "a2-001"]));
+  assert.deepEqual(plain(api.getCollection()), { "a2-001": 1 });
+  backup.data.collection = ["c1-001"];
+  api.restoreBackup(backup);
+  assert.deepEqual(plain(api.getCollection()), { "c1-001": 1 });
 
   // Backup antigo, sem colecao, mantem a colecao atual.
   delete backup.data.collection;
-  api.saveCollection(["b1-001"]);
+  api.saveCollection({ "b1-001": 2 });
   api.restoreBackup(backup);
-  assert.deepEqual([...api.getCollection()], ["b1-001"]);
+  assert.deepEqual(plain(api.getCollection()), { "b1-001": 2 });
 
   backup.data.collection = "a1-001";
   assert.throws(() => api.restoreBackup(backup), /colecao/i);
