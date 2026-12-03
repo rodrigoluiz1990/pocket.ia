@@ -6,6 +6,8 @@
     { value: "ampulheta-pacote", label: "Ampulheta de Pacote", pattern: /Ampulheta de Pacote/i },
     { value: "tiquete-loja", label: "Tíquete da Loja", pattern: /Tíquete da Loja/i },
     { value: "tiquete-emblema", label: "Tíquete de Emblema", pattern: /Tíquete de Emblema/i },
+    // Desde abril de 2026 o jogo troca Tiquetes de Emblema por Po Cintilante (1 tiquete = 100).
+    { value: "po-cintilante", label: "Pó Cintilante", pattern: /Pó Cintilante/i },
     { value: "emblema", label: "Emblema", pattern: /(^|,\s*)Emblema/i },
     { value: "icone", label: "Ícone", pattern: /(^|,\s*)Ícone/i },
     { value: "capa", label: "Capa", pattern: /(^|,\s*)Capa/i },
@@ -19,8 +21,8 @@
 
   // "Ampulheta de Pacote x12, Emblema Articuno, Zapdos e Moltres" -> um item por recompensa.
   // So quebra na virgula seguida de um tipo conhecido, porque nomes tambem tem virgula.
-  const REWARD_SPLIT = /,\s*(?=Ampulheta|Tíquete|Emblema|Ícone|Capa|Carta|Tapete|Protetores|Moeda|Fundo)/i;
-  const REWARD_PREFIX = /^(Ampulheta de Escolha Misteriosa|Ampulheta de Pacote|Tíquete da Loja|Tíquete de Emblema|Emblemas?|Ícones?|Capas?|Cartas?)\s*/i;
+  const REWARD_SPLIT = /,\s*(?=Ampulheta|Tíquete|Pó Cintilante|Emblema|Ícone|Capa|Carta|Tapete|Protetores|Moeda|Fundo)/i;
+  const REWARD_PREFIX = /^(Ampulheta de Escolha Misteriosa|Ampulheta de Pacote|Tíquete da Loja|Tíquete de Emblema|Pó Cintilante|Emblemas?|Ícones?|Capas?|Cartas?)\s*/i;
 
   function parseReward(text) {
     return String(text || "").split(REWARD_SPLIT).map((part) => part.trim()).filter(Boolean).map((part) => {

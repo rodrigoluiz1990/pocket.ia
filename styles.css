@@ -3543,18 +3543,21 @@ body.meta-modal-open {
 }
 
 /* Cartas avulsas e grupos "qualquer uma destas" fluem na mesma linha; o grupo ocupa so a largura das suas cartas. */
+/* Alinhamento: os blocos de uma linha ficam com a mesma altura (o mais alto, com contadores − N +, define)
+   e todas as cartas comecam na mesma altura; as avulsas descem o equivalente ao titulo dos grupos. */
 .mission-cards,
 .mission-group-cards {
   --mission-card-width: 92px;
+  --mission-group-head: 28px;
   display: flex;
   flex-wrap: wrap;
-  /* Alinhadas pela base: o rotulo do grupo fica acima e as cartas avulsas descem para a mesma linha. */
-  align-items: flex-end;
+  align-items: flex-start;
   gap: 10px;
 }
 
 .mission-cards {
   margin-top: 14px;
+  align-items: stretch;
 }
 
 .mission-cards > .mission-card,
@@ -3562,6 +3565,16 @@ body.meta-modal-open {
 .mission-card-slot {
   flex: 0 0 var(--mission-card-width);
   width: var(--mission-card-width);
+}
+
+.mission-cards > .mission-card,
+.mission-cards > .mission-card-slot {
+  align-self: flex-start;
+}
+
+.mission-cards:has(> .mission-group) > .mission-card,
+.mission-cards:has(> .mission-group) > .mission-card-slot {
+  margin-top: var(--mission-group-head);
 }
 
 /* Carta de grupo que conta repetidas: a carta em cima e o contador − N + embaixo. */
@@ -3613,24 +3626,28 @@ body.meta-modal-open {
   font-weight: 700;
 }
 
+/* Titulo do grupo com altura fixa: padding 6 + linha 16 + gap 6 = --mission-group-head (28px). */
 .mission-group {
   display: grid;
+  grid-template-rows: auto 1fr;
   gap: 6px;
   max-width: 100%;
-  /* Sem respiro embaixo: a carta do grupo termina na mesma altura das avulsas. */
-  padding: 6px 8px 0;
+  padding: 6px 8px 8px;
   border-radius: 12px;
   background: rgba(247, 252, 255, 0.45);
 }
 
 .mission-group-cards {
   gap: 6px;
+  align-content: flex-start;
 }
 
 .mission-group-label {
   color: #526980;
   font-size: 0.75rem;
   font-weight: 700;
+  line-height: 16px;
+  white-space: nowrap;
 }
 
 .mission-group.done .mission-group-label {

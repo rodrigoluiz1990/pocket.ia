@@ -6,7 +6,8 @@ const REWARD_ICONS = {
   "ampulheta-misteriosa": "wonderhourglass",
   "ampulheta-pacote": "packhourglass",
   "tiquete-loja": "shopticket",
-  "tiquete-emblema": "emblemticket"
+  "tiquete-emblema": "emblemticket",
+  "po-cintilante": "shinedust"
 };
 // Tipos sem icone generico no jogo usam o primeiro item lancado (Pikachu da Dominacao Genetica).
 const REWARD_TYPE_IMAGES = {
@@ -125,6 +126,18 @@ function setCopies(changes) {
 }
 
 // ---------- cartas das missoes ----------
+// Com centenas de imagens de uma vez o servidor pode recusar algumas: tenta de novo antes de mostrar o verso.
+function retryCardImage(img) {
+  if (img.dataset.retried) {
+    img.onerror = null;
+    img.src = CARD_BACK_SRC;
+    return;
+  }
+  img.dataset.retried = "1";
+  const src = img.getAttribute("src");
+  setTimeout(() => { img.src = `${src}${src.includes("?") ? "&" : "?"}retry=1`; }, 500);
+}
+
 function cardThumbHtml(cardId, count, copies) {
   const card = cardsById.get(cardId);
   const name = card?.nome || cardId.toUpperCase();
@@ -133,7 +146,7 @@ function cardThumbHtml(cardId, count, copies) {
   const label = `${name} [${cardId.toUpperCase()}] — ${state}`;
   const button = `
     <button type="button" class="mission-card${owned ? " owned" : ""}" data-${copies ? "card-inc" : "toggle-card"}="${escapeHtml(cardId)}" aria-pressed="${owned}" title="${escapeHtml(label)}" aria-label="${escapeHtml(label)}">
-      <img src="${escapeHtml(card?.thumbLocal || card?.imageLocal || CARD_BACK_SRC)}" alt="" loading="lazy" onerror="this.onerror=null; this.src='${CARD_BACK_SRC}'" />
+      <img src="${escapeHtml(card?.thumbLocal || card?.imageLocal || CARD_BACK_SRC)}" alt="" loading="lazy" onerror="retryCardImage(this)" />
       ${count > 1 ? `<span class="mission-card-count">×${count}</span>` : ""}
       <span class="mission-card-name">${escapeHtml(name)}</span>
     </button>`;
@@ -499,6 +512,12 @@ async function loadMissionsPage() {
     const data = await expansionsResponse.json();
     expansionCodes = (data?.expansions || []).map((item) => String(item.code));
     expansionNames = new Map((data?.expansions || []).map((item) => [String(item.code).toUpperCase(), String(item.name)]));
+    // Missoes da serie inteira (expansao "A", "B", "C") entram logo depois da ultima colecao da serie.
+    for (const serie of ["A", "B", "C"]) {
+      const last = expansionCodes.map((code) => code.toUpperCase()).findLastIndex((code) => code.startsWith(serie) && code !== serie);
+      if (last >= 0 && !expansionCodes.includes(serie)) expansionCodes.splice(last + 1, 0, serie);
+      expansionNames.set(serie, `Série ${serie}`);
+    }
     // Ordem padrao: mais nova no topo; o filtro de expansao segue a mesma ordem.
     missions = PocketiaMissions.sortMissions(missions, expansionCodes);
   }
