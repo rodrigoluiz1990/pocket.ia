@@ -26797,13 +26797,38 @@
       "expansao": "B",
       "nomeOriginal": "",
       "descricao": "Colete: ",
-      "conferidaNoJogo": false,
+      "conferidaNoJogo": true,
       "id": "serie-b-secreta-as-quatro-formas-materializadas",
       "tipo": "secreta",
       "nome": "As Quatro Formas Materializadas",
       "recompensa": "Ampulheta de Escolha Misteriosa x12",
-      "requisitos": [],
-      "observacao": "Cartas ainda não conferidas no jogo."
+      "requisitos": [
+        {
+          "quantidade": 1,
+          "cartas": [
+            "b2-138",
+            "promo-b-030"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "b3b-033"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "b4-059"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "b4a-037"
+          ]
+        }
+      ]
     }
   ]
 }
