@@ -140,6 +140,12 @@
       "count": 217
     },
     {
+      "code": "C2",
+      "series": "c",
+      "path": "./data/raw/pokemongohub/c/c2.json",
+      "count": 132
+    },
+    {
       "code": "PROMO-A",
       "series": "a",
       "path": "./data/raw/pokemongohub/a/promo-a.json",
@@ -155,7 +161,13 @@
       "code": "PROMO-C",
       "series": "c",
       "path": "./data/raw/pokemongohub/c/promo-c.json",
-      "count": 13
+      "count": 27
+    },
+    {
+      "code": "SP1",
+      "series": "sp",
+      "path": "./data/raw/pokemongohub/sp/sp1.json",
+      "count": 30
     }
   ]
 }

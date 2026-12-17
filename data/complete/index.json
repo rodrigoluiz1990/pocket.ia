@@ -162,6 +162,13 @@
       "count": 217
     },
     {
+      "code": "C2",
+      "expansion": "Lenda do Oceano Prateado",
+      "series": "c",
+      "path": "./data/complete/c/c2.json",
+      "count": 132
+    },
+    {
       "code": "PROMO-A",
       "expansion": "PROMO-A",
       "series": "a",
@@ -180,7 +187,14 @@
       "expansion": "PROMO-C",
       "series": "c",
       "path": "./data/complete/c/promo-c.json",
-      "count": 13
+      "count": 27
+    },
+    {
+      "code": "SP1",
+      "expansion": "Parceiros Iniciais",
+      "series": "sp",
+      "path": "./data/complete/sp/sp1.json",
+      "count": 30
     }
   ]
 }

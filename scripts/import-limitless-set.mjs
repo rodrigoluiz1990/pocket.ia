@@ -65,6 +65,8 @@ function normalizeKey(value) {
 
 function seriesFromCode(code) {
   const c = String(code).toUpperCase();
+  // Pacotes especiais (SP1...) nao pertencem a uma serie de colecoes.
+  if (c.startsWith("SP")) return "sp";
   if (c.startsWith("C") || c === "PROMO-C") return "c";
   if (c.startsWith("B") || c === "PROMO-B") return "b";
   return "a";

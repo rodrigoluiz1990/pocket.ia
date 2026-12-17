@@ -54,7 +54,9 @@ const rarityLabelPt = {
   IM: "Raro Imersivo",
   S: "Raro Brilhante",
   SSR: "Duplo Brilhante Raro",
-  UR: "Coroa Rara"
+  UR: "Coroa Rara",
+  // Versoes especiais coloridas (Mew do Special Pack: First Partners).
+  AN: "Especial"
 };
 
 function normalizeKey(value) {
@@ -231,6 +233,7 @@ async function run() {
   const attackDamageCorrections = correctionsPayload?.attackDamage || {};
   const stageCorrections = correctionsPayload?.stage || {};
   const trainerSubtypeCorrections = correctionsPayload?.trainerSubtype || {};
+  const flibustierNumberCorrections = correctionsPayload?.flibustierNumber || {};
   const evolutionStages = evolutionsPayload?.cardStages || {};
 
   const expansionByCode = new Map(
@@ -269,8 +272,11 @@ async function run() {
       .map((rawCard) => {
         const number = parseCardNumber(rawCard.numero);
         const key = number == null ? "" : `${code}#${number}`;
-        const min = minMap.get(key);
-        const extra = extraMap.get(key);
+        // Algumas cartas tem numeracao diferente na Limitless e no flibustier (ex.: Mew especiais da SP1).
+        const flibustierNumber = flibustierNumberCorrections[key];
+        const flibustierKey = flibustierNumber == null ? key : `${code}#${flibustierNumber}`;
+        const min = minMap.get(flibustierKey);
+        const extra = extraMap.get(flibustierKey);
         const packs = Array.isArray(min?.packs) ? min.packs : Array.isArray(setMeta?.packs) ? setMeta.packs : [];
         const damageCorrection = attackDamageCorrections[key] || [];
         const ataqueLista = Array.isArray(rawCard.ataque)

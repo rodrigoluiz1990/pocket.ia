@@ -442,5 +442,484 @@
     "fraqueza": "",
     "recuo": 4,
     "temHabilidade": false
+  },
+  {
+    "id": "promo-c-014",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "14 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_014_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/14",
+    "nome": "Venomoth",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Flap",
+        "dano": "50",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": true
+  },
+  {
+    "id": "promo-c-015",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "15 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_015_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/15",
+    "nome": "Bellsprout",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Trip Over",
+        "dano": "10 +",
+        "custoataque": [
+          "grass"
+        ],
+        "efeito": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "promo-c-016",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "16 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_016_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/16",
+    "nome": "Weepinbell",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Leech Seed",
+        "dano": "30",
+        "custoataque": [
+          "grass",
+          "colorless"
+        ],
+        "efeito": "Heal 10 damage from this Pokémon."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "promo-c-017",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "17 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_017_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/17",
+    "nome": "Mega Victreebel ex",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 230,
+    "ataque": [
+      {
+        "nomeataque": "Noxious Acid",
+        "dano": "80",
+        "custoataque": [
+          "grass",
+          "grass"
+        ],
+        "efeito": "Your opponent's Active Pokémon is now Poisoned. Do 30 damage to this Pokémon instead of the usual amount for this Special Condition."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "promo-c-018",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "18 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_018_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/18",
+    "nome": "Heracross",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 100,
+    "ataque": [
+      {
+        "nomeataque": "Ataque do Céu",
+        "dano": "130",
+        "custoataque": [
+          "grass",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "promo-c-019",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "19 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_019_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/19",
+    "nome": "Volcarona",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Flare Shot",
+        "dano": "180",
+        "custoataque": [
+          "fire",
+          "fire",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "Discard all Energy from this Pokémon."
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "promo-c-020",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "20 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_020_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/20",
+    "nome": "Fennekin",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Scratch",
+        "dano": "20",
+        "custoataque": [
+          "fire"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "promo-c-021",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "21 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_021_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/21",
+    "nome": "Bouffalant",
+    "tipo": "Pokemon",
+    "elemento": "colorless",
+    "elementos": [
+      "colorless"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 100,
+    "ataque": [
+      {
+        "nomeataque": "Vingança",
+        "dano": "40 +",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "Flip a coin. If heads, this attack does 40 more damage."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "promo-c-022",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "22 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_022_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/22",
+    "nome": "Lechonk",
+    "tipo": "Pokemon",
+    "elemento": "colorless",
+    "elementos": [
+      "colorless"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Follow the Scent",
+        "dano": "",
+        "custoataque": [
+          "colorless"
+        ],
+        "efeito": "Flip a coin. If heads, put a random card from your discard pile into your hand."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "promo-c-023",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "23 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_023_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/23",
+    "nome": "Alder",
+    "tipo": "Treinador",
+    "elemento": "Neutro",
+    "elementos": [
+      "Neutro"
+    ],
+    "estagio": "Basico",
+    "subtipo": "Apoiador",
+    "hp": 0,
+    "ataque": [],
+    "fraqueza": "",
+    "recuo": 0,
+    "temHabilidade": false
+  },
+  {
+    "id": "promo-c-024",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "24 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_024_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/24",
+    "nome": "Togepi",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Fairy Wind",
+        "dano": "10",
+        "custoataque": [
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "metal",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "promo-c-025",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "25 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_025_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/25",
+    "nome": "Mareep",
+    "tipo": "Pokemon",
+    "elemento": "Raio",
+    "elementos": [
+      "Raio"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Chute Traseiro",
+        "dano": "10",
+        "custoataque": [
+          "Raio"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "Luta",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "promo-c-026",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "26 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_026_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/26",
+    "nome": "Flaaffy",
+    "tipo": "Pokemon",
+    "elemento": "Raio",
+    "elementos": [
+      "Raio"
+    ],
+    "estagio": "1",
+    "subtipo": "",
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Murro Elétrico",
+        "dano": "40",
+        "custoataque": [
+          "Raio",
+          "Incolor"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "Luta",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "promo-c-027",
+    "raridade": "Promo",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "PROMO-C",
+    "numero": "27 / 27",
+    "evolucao": "",
+    "pacote": "Promo",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_027_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/27",
+    "nome": "Ampharos",
+    "tipo": "Pokemon",
+    "elemento": "Raio",
+    "elementos": [
+      "Raio"
+    ],
+    "estagio": "2",
+    "subtipo": "",
+    "hp": 140,
+    "ataque": [
+      {
+        "nomeataque": "Projétil Eletrizante",
+        "dano": "90",
+        "custoataque": [
+          "Raio",
+          "Raio",
+          "Incolor"
+        ],
+        "efeito": "1 of your opponent's Benched pokémon is chosen at random. This attack does 20 damage to it"
+      }
+    ],
+    "fraqueza": "Luta",
+    "recuo": 1,
+    "temHabilidade": false
   }
 ]

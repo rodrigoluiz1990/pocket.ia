@@ -5773,7 +5773,7 @@
     {
       "id": "b3-tematica-mega-sceptile-s-evolution-journey",
       "expansao": "B3",
-      "tipo": "tematica",
+      "tipo": "secreta",
       "nome": "A Jornada Evolutiva de Mega Sceptile",
       "nomeOriginal": "Mega Sceptile's Evolution Journey",
       "descricao": "Colete: Mega Sceptile ex; Grovyle; Treecko",
@@ -6996,7 +6996,7 @@
     {
       "id": "b2a-tematica-coin-collecting",
       "expansao": "B2a",
-      "tipo": "tematica",
+      "tipo": "secreta",
       "nome": "Coleção de Moedas",
       "nomeOriginal": "Coin Collecting",
       "descricao": "Colete: Gholdengo ex; Gimmighoul",
@@ -7109,7 +7109,7 @@
     {
       "id": "b2a-tematica-trainers-of-paldea",
       "expansao": "B2a",
-      "tipo": "tematica",
+      "tipo": "secreta",
       "nome": "Treinadores de Paldea",
       "nomeOriginal": "Trainers of Paldea",
       "descricao": "Colete: Arven; Arven; Arven; Nemona; Nemona; Penny; Penny; Iono; Iono; Team Star Grunt; Team Star Grunt",
@@ -8070,7 +8070,7 @@
     {
       "id": "b2-tematica-pokemon-and-the-town-festival",
       "expansao": "B2",
-      "tipo": "tematica",
+      "tipo": "secreta",
       "nome": "Pokémon e o Festival da Cidade",
       "nomeOriginal": "Pokémon and the Town Festival",
       "descricao": "Colete: Meowth; Teal Mask Ogerpon ex; Buzzwole; Falinks; Ledian; Shuckle; Alolan Marowak; Oricorio; Delibird; Vanillite; Snubbull; Litwick; Pumpkaboo; Smeargle; Slakoth; Spinda; Maushold",
@@ -10139,7 +10139,7 @@
     {
       "id": "b1-tematica-a-swarm-of-bug-pokemon",
       "expansao": "B1",
-      "tipo": "tematica",
+      "tipo": "secreta",
       "nome": "Um Enxame de Pokémon Inseto!",
       "nomeOriginal": "A Swarm of Bug Pokémon!",
       "descricao": "Colete: Mega Pinsir ex; Mega Pinsir ex; Mega Pinsir ex; Pinsir; Wurmple; Silcoon; Beautifly; Beautifly; Cascoon; Dustox; Joltik; Galvantula; Skorupi; Durant",
@@ -21913,6 +21913,7 @@
             "a4b-002",
             "b4b-001",
             "b4b-237",
+            "sp1-001",
             "promo-a-023"
           ]
         },
@@ -21964,6 +21965,7 @@
             "a4b-056",
             "b4b-029",
             "b4b-258",
+            "sp1-002",
             "promo-a-032",
             "promo-b-101"
           ]
@@ -22030,6 +22032,7 @@
             "a4b-084",
             "b4b-052",
             "b4b-273",
+            "sp1-003",
             "promo-a-033"
           ]
         },
@@ -22134,6 +22137,7 @@
             "a1-186",
             "c1-102",
             "a1a-057",
+            "c2-076",
             "b1-180",
             "a4b-272",
             "a4b-273",
@@ -22147,6 +22151,7 @@
             "a1-187",
             "c1-103",
             "a1a-058",
+            "c2-077",
             "b1-181",
             "a4b-274",
             "a4b-275"
@@ -22162,6 +22167,7 @@
             "c1-104",
             "a1a-059",
             "a1a-079",
+            "c2-078",
             "b1-182",
             "a4b-276",
             "promo-b-006"
@@ -22250,6 +22256,7 @@
             "c1-183",
             "a3-057",
             "a1a-025",
+            "c2-029",
             "a2a-025",
             "b1-321",
             "b2b-022",
@@ -22283,6 +22290,8 @@
             "a3-185",
             "a3-203",
             "a1a-026",
+            "c2-030",
+            "c2-115",
             "a2a-026",
             "b2b-023",
             "b2b-097",
@@ -22482,6 +22491,7 @@
             "b1a-088",
             "a1-011",
             "a2-001",
+            "c2-001",
             "a4-001"
           ]
         },
@@ -22492,6 +22502,7 @@
             "a1-012",
             "a1-228",
             "a2-002",
+            "c2-002",
             "a4-002"
           ]
         },
@@ -22517,13 +22528,18 @@
         {
           "quantidade": 1,
           "cartas": [
-            "a1-016"
+            "a1-016",
+            "c2-004",
+            "c2-117"
           ]
         },
         {
           "quantidade": 1,
           "cartas": [
-            "a1-017"
+            "a1-017",
+            "c2-005",
+            "c2-118",
+            "promo-c-014"
           ]
         },
         {
@@ -22571,6 +22587,7 @@
             "a1-196",
             "a1-246",
             "a3-108",
+            "c2-069",
             "b1-312",
             "b4-218",
             "b4b-153",
@@ -22731,6 +22748,7 @@
             "a1-145",
             "a2b-037",
             "a3-223",
+            "c2-050",
             "a4b-189",
             "a4b-190"
           ]
@@ -22742,6 +22760,7 @@
             "a1-144",
             "a2b-038",
             "a3-224",
+            "c2-051",
             "a4b-191",
             "a4b-192"
           ]
@@ -22756,6 +22775,8 @@
             "a2b-039",
             "a3-225",
             "a3-235",
+            "c2-052",
+            "c2-095",
             "a4b-193",
             "promo-a-055",
             "promo-a-114"
@@ -22765,21 +22786,24 @@
           "quantidade": 1,
           "cartas": [
             "a1-018",
-            "b1-287"
+            "b1-287",
+            "promo-c-015"
           ]
         },
         {
           "quantidade": 1,
           "cartas": [
             "a1-019",
-            "b1-288"
+            "b1-288",
+            "promo-c-016"
           ]
         },
         {
           "quantidade": 1,
           "cartas": [
             "a1-020",
-            "b1-289"
+            "b1-289",
+            "promo-c-017"
           ]
         },
         {
@@ -23167,6 +23191,7 @@
             "a3-231",
             "a1a-002",
             "a1a-069",
+            "c2-127",
             "a4b-013",
             "promo-a-069"
           ]
@@ -23312,6 +23337,7 @@
             "b2-208",
             "a1-070",
             "a1-071",
+            "c2-017",
             "a4b-088",
             "a4b-089",
             "promo-a-094",
@@ -23322,6 +23348,7 @@
           "quantidade": 1,
           "cartas": [
             "b2-209",
+            "c2-018",
             "a4b-090",
             "a4b-091",
             "a4-042"
@@ -23348,6 +23375,7 @@
           "cartas": [
             "a1-074",
             "a3-218",
+            "c2-020",
             "b4-032",
             "a4b-093",
             "a4b-094"
@@ -23361,6 +23389,9 @@
             "a1-257",
             "a3-219",
             "a3-233",
+            "c2-021",
+            "c2-101",
+            "c2-110",
             "b4-033",
             "a4b-095"
           ]
@@ -23501,6 +23532,7 @@
             "a1-234",
             "c1-037",
             "a3-044",
+            "c2-022",
             "b2b-017",
             "b2b-070",
             "promo-a-014",
@@ -28285,6 +28317,1956 @@
           "quantidade": 1,
           "cartas": [
             "b4a-037"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-c2-special-mission-1-collect-5-legend-of-the-silver-ocean-cards",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Missão Especial 1: Obtenha 5 cartas de Lenda do Oceano Prateado",
+      "nomeOriginal": "C2 Special Mission 1: Collect 5 Legend of the Silver Ocean cards",
+      "descricao": "Colete: 5x qualquer carta da coleção",
+      "recompensa": "Ampulheta de Escolha Misteriosa x12, Tíquete da Loja x2",
+      "observacao": "Lista exclui c2-099 e c2-116 (cartas de recompensa), conforme o grupo equivalente no ptcgphub.",
+      "requisitos": [
+        {
+          "quantidade": 5,
+          "cartas": [
+            "c2-001",
+            "c2-002",
+            "c2-003",
+            "c2-004",
+            "c2-005",
+            "c2-006",
+            "c2-007",
+            "c2-008",
+            "c2-009",
+            "c2-010",
+            "c2-011",
+            "c2-012",
+            "c2-013",
+            "c2-014",
+            "c2-015",
+            "c2-016",
+            "c2-017",
+            "c2-018",
+            "c2-019",
+            "c2-020",
+            "c2-021",
+            "c2-022",
+            "c2-023",
+            "c2-024",
+            "c2-025",
+            "c2-026",
+            "c2-027",
+            "c2-028",
+            "c2-029",
+            "c2-030",
+            "c2-031",
+            "c2-032",
+            "c2-033",
+            "c2-034",
+            "c2-035",
+            "c2-036",
+            "c2-037",
+            "c2-038",
+            "c2-039",
+            "c2-040",
+            "c2-041",
+            "c2-042",
+            "c2-043",
+            "c2-044",
+            "c2-045",
+            "c2-046",
+            "c2-047",
+            "c2-048",
+            "c2-049",
+            "c2-050",
+            "c2-051",
+            "c2-052",
+            "c2-053",
+            "c2-054",
+            "c2-055",
+            "c2-056",
+            "c2-057",
+            "c2-058",
+            "c2-059",
+            "c2-060",
+            "c2-061",
+            "c2-062",
+            "c2-063",
+            "c2-064",
+            "c2-065",
+            "c2-066",
+            "c2-067",
+            "c2-068",
+            "c2-069",
+            "c2-070",
+            "c2-071",
+            "c2-072",
+            "c2-073",
+            "c2-074",
+            "c2-075",
+            "c2-076",
+            "c2-077",
+            "c2-078",
+            "c2-079",
+            "c2-080",
+            "c2-081",
+            "c2-082",
+            "c2-083",
+            "c2-084",
+            "c2-085",
+            "c2-086",
+            "c2-087",
+            "c2-088",
+            "c2-089",
+            "c2-090",
+            "c2-091",
+            "c2-092",
+            "c2-093",
+            "c2-094",
+            "c2-095",
+            "c2-096",
+            "c2-097",
+            "c2-098",
+            "c2-100",
+            "c2-101",
+            "c2-102",
+            "c2-103",
+            "c2-104",
+            "c2-105",
+            "c2-106",
+            "c2-107",
+            "c2-108",
+            "c2-109",
+            "c2-110",
+            "c2-111",
+            "c2-112",
+            "c2-113",
+            "c2-114",
+            "c2-115",
+            "c2-117",
+            "c2-118",
+            "c2-119",
+            "c2-120",
+            "c2-121",
+            "c2-122",
+            "c2-123",
+            "c2-124",
+            "c2-125",
+            "c2-126",
+            "c2-127",
+            "c2-128",
+            "c2-129",
+            "c2-130",
+            "c2-131",
+            "c2-132"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-an-adventure-awaits",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Uma Aventura Espera por Você",
+      "nomeOriginal": "An Adventure Awaits",
+      "descricao": "Colete: ",
+      "recompensa": "Ampulheta de Escolha Misteriosa x12, Tíquete da Loja x2",
+      "observacao": "Serebii lista só \"qualquer carta da coleção\", sem quantidade, com a mesma recompensa da Missão Especial 1; pode ser o título do capítulo da Missão Especial 1 (possível duplicata). Não confirmado.",
+      "requisitos": []
+    },
+    {
+      "id": "c2-tematica-c2-special-mission-2-the-beach-of-beginnings",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Missão Especial 2: A Praia dos Começos",
+      "nomeOriginal": "C2 Special Mission 2: The Beach of Beginnings",
+      "descricao": "Colete: 7x Bellossom/Shuckle/Wimpod/Pikachu/...",
+      "recompensa": "Ampulheta de Escolha Misteriosa x12, Tíquete da Loja x2",
+      "observacao": "Quantidade 7 (cópias somadas) tirada do grupo equivalente nas coleções cumulativas do ptcgphub; Serebii só diz \"qualquer uma das 9 cartas\".",
+      "requisitos": [
+        {
+          "quantidade": 7,
+          "cartas": [
+            "c2-003",
+            "c2-006",
+            "c2-007",
+            "c2-029",
+            "c2-030",
+            "c2-050",
+            "c2-058",
+            "c2-089",
+            "c2-115"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-c2-special-mission-3-hop-on-lapras-and-set-off",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Missão Especial 3: Suba no Lapras e Zarpe!",
+      "nomeOriginal": "C2 Special Mission 3: Hop On Lapras and Set Off!",
+      "descricao": "Colete: Lapras; Young Expeditioner",
+      "recompensa": "Ampulheta de Escolha Misteriosa x12, Tíquete da Loja x2",
+      "requisitos": [
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-022"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-087",
+            "c2-108"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-vibrant-beach",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Praia Vibrante",
+      "nomeOriginal": "Vibrant Beach",
+      "descricao": "Colete: 5x qualquer carta da coleção; 7x Bellossom/Shuckle/Wimpod/Pikachu/...; Lapras; Young Expeditioner",
+      "recompensa": "Capa Praia Vibrante",
+      "observacao": "Coleção cumulativa (requisitos das missões especiais anteriores); a mesma carta exigida em mais de uma etapa foi listada uma vez só. Serebii mostra \"qualquer carta\", o grupo de 9 cartas e Lapras; Young Expeditioner e as quantidades (5 e 7) foram inferidos das missões 1-3 e do padrão do ptcgphub.",
+      "requisitos": [
+        {
+          "quantidade": 5,
+          "cartas": [
+            "c2-001",
+            "c2-002",
+            "c2-003",
+            "c2-004",
+            "c2-005",
+            "c2-006",
+            "c2-007",
+            "c2-008",
+            "c2-009",
+            "c2-010",
+            "c2-011",
+            "c2-012",
+            "c2-013",
+            "c2-014",
+            "c2-015",
+            "c2-016",
+            "c2-017",
+            "c2-018",
+            "c2-019",
+            "c2-020",
+            "c2-021",
+            "c2-022",
+            "c2-023",
+            "c2-024",
+            "c2-025",
+            "c2-026",
+            "c2-027",
+            "c2-028",
+            "c2-029",
+            "c2-030",
+            "c2-031",
+            "c2-032",
+            "c2-033",
+            "c2-034",
+            "c2-035",
+            "c2-036",
+            "c2-037",
+            "c2-038",
+            "c2-039",
+            "c2-040",
+            "c2-041",
+            "c2-042",
+            "c2-043",
+            "c2-044",
+            "c2-045",
+            "c2-046",
+            "c2-047",
+            "c2-048",
+            "c2-049",
+            "c2-050",
+            "c2-051",
+            "c2-052",
+            "c2-053",
+            "c2-054",
+            "c2-055",
+            "c2-056",
+            "c2-057",
+            "c2-058",
+            "c2-059",
+            "c2-060",
+            "c2-061",
+            "c2-062",
+            "c2-063",
+            "c2-064",
+            "c2-065",
+            "c2-066",
+            "c2-067",
+            "c2-068",
+            "c2-069",
+            "c2-070",
+            "c2-071",
+            "c2-072",
+            "c2-073",
+            "c2-074",
+            "c2-075",
+            "c2-076",
+            "c2-077",
+            "c2-078",
+            "c2-079",
+            "c2-080",
+            "c2-081",
+            "c2-082",
+            "c2-083",
+            "c2-084",
+            "c2-085",
+            "c2-086",
+            "c2-087",
+            "c2-088",
+            "c2-089",
+            "c2-090",
+            "c2-091",
+            "c2-092",
+            "c2-093",
+            "c2-094",
+            "c2-095",
+            "c2-096",
+            "c2-097",
+            "c2-098",
+            "c2-100",
+            "c2-101",
+            "c2-102",
+            "c2-103",
+            "c2-104",
+            "c2-105",
+            "c2-106",
+            "c2-107",
+            "c2-108",
+            "c2-109",
+            "c2-110",
+            "c2-111",
+            "c2-112",
+            "c2-113",
+            "c2-114",
+            "c2-115",
+            "c2-117",
+            "c2-118",
+            "c2-119",
+            "c2-120",
+            "c2-121",
+            "c2-122",
+            "c2-123",
+            "c2-124",
+            "c2-125",
+            "c2-126",
+            "c2-127",
+            "c2-128",
+            "c2-129",
+            "c2-130",
+            "c2-131",
+            "c2-132"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 7,
+          "cartas": [
+            "c2-003",
+            "c2-006",
+            "c2-007",
+            "c2-029",
+            "c2-030",
+            "c2-050",
+            "c2-058",
+            "c2-089",
+            "c2-115"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-022"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-087",
+            "c2-108"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-collect-2-liepard-cards",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Obter 2 cartas Liepard",
+      "nomeOriginal": "Collect 2 Liepard cards",
+      "descricao": "Colete: 2x Liepard",
+      "recompensa": "Ícone Liepard",
+      "requisitos": [
+        {
+          "quantidade": 2,
+          "cartas": [
+            "c2-096"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-collect-2-bellossom-cards",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Obter 2 cartas Bellossom",
+      "nomeOriginal": "Collect 2 Bellossom cards",
+      "descricao": "Colete: 2x Bellossom",
+      "recompensa": "Ícone Bellossom",
+      "requisitos": [
+        {
+          "quantidade": 2,
+          "cartas": [
+            "c2-089"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-collect-2-dragapult-cards",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Obter 2 cartas Dragapult",
+      "nomeOriginal": "Collect 2 Dragapult cards",
+      "descricao": "Colete: 2x Dragapult",
+      "recompensa": "Ícone Dragapult",
+      "requisitos": [
+        {
+          "quantidade": 2,
+          "cartas": [
+            "c2-097"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-collect-2-piplup-ex-cards",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Obter 2 cartas Piplup ex",
+      "nomeOriginal": "Collect 2 Piplup ex cards",
+      "descricao": "Colete: 2x Piplup ex",
+      "recompensa": "Ícone Piplup (ver. 2)",
+      "requisitos": [
+        {
+          "quantidade": 2,
+          "cartas": [
+            "c2-111"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-collect-2-galarian-perrserker-ex-cards",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Obter 2 cartas Perrserker de Galar ex",
+      "nomeOriginal": "Collect 2 Galarian Perrserker ex cards",
+      "descricao": "Colete: 2x Perrserker de Galar ex",
+      "recompensa": "Ícone Perrserker de Galar",
+      "requisitos": [
+        {
+          "quantidade": 2,
+          "cartas": [
+            "c2-104"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-collect-2-canari-cards",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Obter 2 cartas Canari",
+      "nomeOriginal": "Collect 2 Canari cards",
+      "descricao": "Colete: 2x Canari",
+      "recompensa": "Ícone Canari",
+      "requisitos": [
+        {
+          "quantidade": 2,
+          "cartas": [
+            "c2-106"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-collect-3-mega-delphox-ex-cards",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Obter 3 cartas Mega Delphox ex",
+      "nomeOriginal": "Collect 3 Mega Delphox ex cards",
+      "descricao": "Colete: 3x Mega Delphox ex",
+      "recompensa": "Ícone Mega Delphox",
+      "requisitos": [
+        {
+          "quantidade": 3,
+          "cartas": [
+            "c2-014",
+            "c2-100",
+            "c2-109"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-collect-3-mega-starmie-ex-cards",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Obter 3 cartas Mega Starmie ex",
+      "nomeOriginal": "Collect 3 Mega Starmie ex cards",
+      "descricao": "Colete: 3x Mega Starmie ex",
+      "recompensa": "Ícone Mega Starmie",
+      "requisitos": [
+        {
+          "quantidade": 3,
+          "cartas": [
+            "c2-021",
+            "c2-101",
+            "c2-110"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-collect-3-wailmer-cards",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Obter 3 cartas Wailmer",
+      "nomeOriginal": "Collect 3 Wailmer cards",
+      "descricao": "Colete: 3x Wailmer",
+      "recompensa": "Ícone Wailmer",
+      "requisitos": [
+        {
+          "quantidade": 3,
+          "cartas": [
+            "c2-023",
+            "c2-122"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-tematica-collect-3-lanturn-cards",
+      "expansao": "C2",
+      "tipo": "tematica",
+      "nome": "Obter 3 cartas Lanturn",
+      "nomeOriginal": "Collect 3 Lanturn cards",
+      "descricao": "Colete: 3x Lanturn",
+      "recompensa": "Ícone Lanturn",
+      "requisitos": [
+        {
+          "quantidade": 3,
+          "cartas": [
+            "c2-032"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-c2-special-mission-4-the-overgrown-jungle",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Missão Especial 4: A Selva Densa",
+      "nomeOriginal": "C2 Special Mission 4: The Overgrown Jungle",
+      "descricao": "Colete: Venonat; Oranguru; Sizzlipede; Shroodle",
+      "recompensa": "Ampulheta de Escolha Misteriosa x12, Tíquete da Loja x2",
+      "requisitos": [
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-004"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-080"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-015"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-081",
+            "c2-098"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-c2-special-mission-5-the-ruins-beyond-the-forest",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Missão Especial 5: As Ruínas Além da Floresta",
+      "nomeOriginal": "C2 Special Mission 5: The Ruins Beyond the Forest",
+      "descricao": "Colete: Natu; Togekiss; Sigilyph; Grafaiai",
+      "recompensa": "Ampulheta de Escolha Misteriosa x12, Tíquete da Loja x2",
+      "requisitos": [
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-042"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-041"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-044"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-082"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-island-s-hidden-ruins",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Ruínas Ocultas da Ilha",
+      "nomeOriginal": "Island's Hidden Ruins",
+      "descricao": "Colete: 5x qualquer carta da coleção; 7x Bellossom/Shuckle/Wimpod/Pikachu/...; Lapras; Young Expeditioner; Venonat; Oranguru; Sizzlipede; Shroodle; Natu; Togekiss; Sigilyph; Grafaiai",
+      "recompensa": "Capa Ruínas Ocultas da Ilha",
+      "observacao": "Coleção cumulativa (requisitos das missões especiais anteriores); a mesma carta exigida em mais de uma etapa foi listada uma vez só.",
+      "requisitos": [
+        {
+          "quantidade": 5,
+          "cartas": [
+            "c2-001",
+            "c2-002",
+            "c2-003",
+            "c2-004",
+            "c2-005",
+            "c2-006",
+            "c2-007",
+            "c2-008",
+            "c2-009",
+            "c2-010",
+            "c2-011",
+            "c2-012",
+            "c2-013",
+            "c2-014",
+            "c2-015",
+            "c2-016",
+            "c2-017",
+            "c2-018",
+            "c2-019",
+            "c2-020",
+            "c2-021",
+            "c2-022",
+            "c2-023",
+            "c2-024",
+            "c2-025",
+            "c2-026",
+            "c2-027",
+            "c2-028",
+            "c2-029",
+            "c2-030",
+            "c2-031",
+            "c2-032",
+            "c2-033",
+            "c2-034",
+            "c2-035",
+            "c2-036",
+            "c2-037",
+            "c2-038",
+            "c2-039",
+            "c2-040",
+            "c2-041",
+            "c2-042",
+            "c2-043",
+            "c2-044",
+            "c2-045",
+            "c2-046",
+            "c2-047",
+            "c2-048",
+            "c2-049",
+            "c2-050",
+            "c2-051",
+            "c2-052",
+            "c2-053",
+            "c2-054",
+            "c2-055",
+            "c2-056",
+            "c2-057",
+            "c2-058",
+            "c2-059",
+            "c2-060",
+            "c2-061",
+            "c2-062",
+            "c2-063",
+            "c2-064",
+            "c2-065",
+            "c2-066",
+            "c2-067",
+            "c2-068",
+            "c2-069",
+            "c2-070",
+            "c2-071",
+            "c2-072",
+            "c2-073",
+            "c2-074",
+            "c2-075",
+            "c2-076",
+            "c2-077",
+            "c2-078",
+            "c2-079",
+            "c2-080",
+            "c2-081",
+            "c2-082",
+            "c2-083",
+            "c2-084",
+            "c2-085",
+            "c2-086",
+            "c2-087",
+            "c2-088",
+            "c2-089",
+            "c2-090",
+            "c2-091",
+            "c2-092",
+            "c2-093",
+            "c2-094",
+            "c2-095",
+            "c2-096",
+            "c2-097",
+            "c2-098",
+            "c2-100",
+            "c2-101",
+            "c2-102",
+            "c2-103",
+            "c2-104",
+            "c2-105",
+            "c2-106",
+            "c2-107",
+            "c2-108",
+            "c2-109",
+            "c2-110",
+            "c2-111",
+            "c2-112",
+            "c2-113",
+            "c2-114",
+            "c2-115",
+            "c2-117",
+            "c2-118",
+            "c2-119",
+            "c2-120",
+            "c2-121",
+            "c2-122",
+            "c2-123",
+            "c2-124",
+            "c2-125",
+            "c2-126",
+            "c2-127",
+            "c2-128",
+            "c2-129",
+            "c2-130",
+            "c2-131",
+            "c2-132"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 7,
+          "cartas": [
+            "c2-003",
+            "c2-006",
+            "c2-007",
+            "c2-029",
+            "c2-030",
+            "c2-050",
+            "c2-058",
+            "c2-089",
+            "c2-115"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-022"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-087",
+            "c2-108"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-004"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-080"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-015"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-081",
+            "c2-098"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-042"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-041"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-044"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-082"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-c2-special-mission-6-pokemon-crossing-the-harsh-seas",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Missão Especial 6: Pokémon Cruzando Mares Revoltos",
+      "nomeOriginal": "C2 Special Mission 6: Pokémon Crossing the Harsh Seas",
+      "descricao": "Colete: Staryu; 2x Carvanha; 2x Sharpedo; Frillish; Tynamo; Eelektrik; Skrelp; Stunfisk; Wishiwashi",
+      "recompensa": "Ampulheta de Escolha Misteriosa x12, Tíquete da Loja x2",
+      "observacao": "Carvanha x2 e Sharpedo x2 segundo o ptcgphub; Serebii não mostra quantidade.",
+      "requisitos": [
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-020"
+          ]
+        },
+        {
+          "quantidade": 2,
+          "cartas": [
+            "c2-060"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 2,
+          "cartas": [
+            "c2-061"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-045"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-034"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-035"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-067"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-037"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-c2-special-mission-7-shadows-lurking-in-the-shipwreck",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Missão Especial 7: Sombras à Espreita no Naufrágio",
+      "nomeOriginal": "C2 Special Mission 7: Shadows Lurking in the Shipwreck",
+      "descricao": "Colete: 10x Rotom/Jellicent/Polteageist/Dragapult",
+      "recompensa": "Ampulheta de Escolha Misteriosa x12, Tíquete da Loja x2",
+      "observacao": "10 cópias somadas segundo o ptcgphub; Serebii diz só \"qualquer uma das 4\". Dragapult exigido é o c2-097 (Ilustração Rara) nas duas fontes.",
+      "requisitos": [
+        {
+          "quantidade": 10,
+          "cartas": [
+            "c2-033",
+            "c2-046",
+            "c2-049",
+            "c2-097"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-storm-s-aftermath",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Depois da Tempestade",
+      "nomeOriginal": "Storm's Aftermath",
+      "descricao": "Colete: 5x qualquer carta da coleção; 7x Bellossom/Shuckle/Wimpod/Pikachu/...; Lapras; Young Expeditioner; Venonat; Oranguru; Sizzlipede; Shroodle; Natu; Togekiss; Sigilyph; Grafaiai; Staryu; 2x Carvanha; 2x Sharpedo; Frillish; Tynamo; Eelektrik; Skrelp; Stunfisk; Wishiwashi; 10x Rotom/Jellicent/Polteageist/Dragapult",
+      "recompensa": "Capa Depois da Tempestade",
+      "observacao": "Coleção cumulativa (requisitos das missões especiais anteriores); a mesma carta exigida em mais de uma etapa foi listada uma vez só.",
+      "requisitos": [
+        {
+          "quantidade": 5,
+          "cartas": [
+            "c2-001",
+            "c2-002",
+            "c2-003",
+            "c2-004",
+            "c2-005",
+            "c2-006",
+            "c2-007",
+            "c2-008",
+            "c2-009",
+            "c2-010",
+            "c2-011",
+            "c2-012",
+            "c2-013",
+            "c2-014",
+            "c2-015",
+            "c2-016",
+            "c2-017",
+            "c2-018",
+            "c2-019",
+            "c2-020",
+            "c2-021",
+            "c2-022",
+            "c2-023",
+            "c2-024",
+            "c2-025",
+            "c2-026",
+            "c2-027",
+            "c2-028",
+            "c2-029",
+            "c2-030",
+            "c2-031",
+            "c2-032",
+            "c2-033",
+            "c2-034",
+            "c2-035",
+            "c2-036",
+            "c2-037",
+            "c2-038",
+            "c2-039",
+            "c2-040",
+            "c2-041",
+            "c2-042",
+            "c2-043",
+            "c2-044",
+            "c2-045",
+            "c2-046",
+            "c2-047",
+            "c2-048",
+            "c2-049",
+            "c2-050",
+            "c2-051",
+            "c2-052",
+            "c2-053",
+            "c2-054",
+            "c2-055",
+            "c2-056",
+            "c2-057",
+            "c2-058",
+            "c2-059",
+            "c2-060",
+            "c2-061",
+            "c2-062",
+            "c2-063",
+            "c2-064",
+            "c2-065",
+            "c2-066",
+            "c2-067",
+            "c2-068",
+            "c2-069",
+            "c2-070",
+            "c2-071",
+            "c2-072",
+            "c2-073",
+            "c2-074",
+            "c2-075",
+            "c2-076",
+            "c2-077",
+            "c2-078",
+            "c2-079",
+            "c2-080",
+            "c2-081",
+            "c2-082",
+            "c2-083",
+            "c2-084",
+            "c2-085",
+            "c2-086",
+            "c2-087",
+            "c2-088",
+            "c2-089",
+            "c2-090",
+            "c2-091",
+            "c2-092",
+            "c2-093",
+            "c2-094",
+            "c2-095",
+            "c2-096",
+            "c2-097",
+            "c2-098",
+            "c2-100",
+            "c2-101",
+            "c2-102",
+            "c2-103",
+            "c2-104",
+            "c2-105",
+            "c2-106",
+            "c2-107",
+            "c2-108",
+            "c2-109",
+            "c2-110",
+            "c2-111",
+            "c2-112",
+            "c2-113",
+            "c2-114",
+            "c2-115",
+            "c2-117",
+            "c2-118",
+            "c2-119",
+            "c2-120",
+            "c2-121",
+            "c2-122",
+            "c2-123",
+            "c2-124",
+            "c2-125",
+            "c2-126",
+            "c2-127",
+            "c2-128",
+            "c2-129",
+            "c2-130",
+            "c2-131",
+            "c2-132"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 7,
+          "cartas": [
+            "c2-003",
+            "c2-006",
+            "c2-007",
+            "c2-029",
+            "c2-030",
+            "c2-050",
+            "c2-058",
+            "c2-089",
+            "c2-115"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-022"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-087",
+            "c2-108"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-004"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-080"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-015"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-081",
+            "c2-098"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-042"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-041"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-044"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-082"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-020"
+          ]
+        },
+        {
+          "quantidade": 2,
+          "cartas": [
+            "c2-060"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 2,
+          "cartas": [
+            "c2-061"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-045"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-034"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-035"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-067"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-037"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-026"
+          ]
+        },
+        {
+          "quantidade": 10,
+          "cartas": [
+            "c2-033",
+            "c2-046",
+            "c2-049",
+            "c2-097"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-c2-special-mission-8-the-silent-sunken-temple",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Missão Especial 8: O Templo Submerso e Silencioso",
+      "nomeOriginal": "C2 Special Mission 8: The Silent, Sunken Temple",
+      "descricao": "Colete: Horsea; Seadra; Kingdra; Lanturn; Relicanth; 9x Dhelmise/Chinchou/Dragalge",
+      "recompensa": "Ampulheta de Escolha Misteriosa x12, Tíquete da Loja x2",
+      "observacao": "9 cópias somadas de Dhelmise/Chinchou/Dragalge segundo o ptcgphub; Serebii diz só \"qualquer uma das 3\".",
+      "requisitos": [
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-017"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-018"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-019"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-032"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-057"
+          ]
+        },
+        {
+          "quantidade": 9,
+          "cartas": [
+            "c2-009",
+            "c2-031",
+            "c2-068"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-c2-special-mission-9-deep-sea-diving",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Missão Especial 9: Mergulho em Águas Profundas",
+      "nomeOriginal": "C2 Special Mission 9: Deep-Sea Diving",
+      "descricao": "Colete: Wishiwashi; Wishiwashi; Relicanth",
+      "recompensa": "Ampulheta de Escolha Misteriosa x12, Tíquete da Loja x2",
+      "requisitos": [
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-026"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-092"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-057"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-c2-special-mission-10-silver-feathers-shining-in-the-sea-1",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Missão Especial 10: Penas Prateadas Brilhando no Mar 1",
+      "nomeOriginal": "C2 Special Mission 10: Silver Feathers Shining in the Sea 1",
+      "descricao": "Colete: 5x Silver Feather",
+      "recompensa": "Carta Silver Feather",
+      "observacao": "A carta de recompensa parece ser a Silver Feather Ilustração Rara (c2-099), pelo nome da imagem no ptcgphub (..._GINIRONOHANE_AR).",
+      "requisitos": [
+        {
+          "quantidade": 5,
+          "cartas": [
+            "c2-083"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-silver-feathers-shining-in-the-sea-2",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Penas Prateadas Brilhando no Mar 2",
+      "nomeOriginal": "Silver Feathers Shining in the Sea 2",
+      "descricao": "Colete: 10x Silver Feather",
+      "recompensa": "Carta Silver Feather",
+      "observacao": "Recompensa provavelmente c2-099 (Silver Feather Ilustração Rara), como na parte 1.",
+      "requisitos": [
+        {
+          "quantidade": 10,
+          "cartas": [
+            "c2-083"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-seabed-where-legends-dwell",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Fundo do Mar Onde Vivem as Lendas",
+      "nomeOriginal": "Seabed Where Legends Dwell",
+      "descricao": "Colete: 5x qualquer carta da coleção; 7x Bellossom/Shuckle/Wimpod/Pikachu/...; Lapras; Young Expeditioner; Venonat; Oranguru; Sizzlipede; Shroodle; Natu; Togekiss; Sigilyph; Grafaiai; Staryu; 2x Carvanha; 2x Sharpedo; Frillish; Tynamo; Eelektrik; Skrelp; Stunfisk; Wishiwashi; 10x Rotom/Jellicent/Polteageist/Dragapult; Horsea; Seadra; Kingdra; Lanturn; Relicanth; 9x Dhelmise/Chinchou/Dragalge; Wishiwashi; 5x Silver Feather",
+      "recompensa": "Capa Fundo do Mar Onde Vivem as Lendas, Carta Lugia ex",
+      "observacao": "Coleção cumulativa (requisitos das missões especiais anteriores); a mesma carta exigida em mais de uma etapa foi listada uma vez só. A carta Lugia ex de recompensa parece ser a Raro Imersivo (c2-116), pelo nome da imagem no ptcgphub (..._LUGIAex_IM).",
+      "requisitos": [
+        {
+          "quantidade": 5,
+          "cartas": [
+            "c2-001",
+            "c2-002",
+            "c2-003",
+            "c2-004",
+            "c2-005",
+            "c2-006",
+            "c2-007",
+            "c2-008",
+            "c2-009",
+            "c2-010",
+            "c2-011",
+            "c2-012",
+            "c2-013",
+            "c2-014",
+            "c2-015",
+            "c2-016",
+            "c2-017",
+            "c2-018",
+            "c2-019",
+            "c2-020",
+            "c2-021",
+            "c2-022",
+            "c2-023",
+            "c2-024",
+            "c2-025",
+            "c2-026",
+            "c2-027",
+            "c2-028",
+            "c2-029",
+            "c2-030",
+            "c2-031",
+            "c2-032",
+            "c2-033",
+            "c2-034",
+            "c2-035",
+            "c2-036",
+            "c2-037",
+            "c2-038",
+            "c2-039",
+            "c2-040",
+            "c2-041",
+            "c2-042",
+            "c2-043",
+            "c2-044",
+            "c2-045",
+            "c2-046",
+            "c2-047",
+            "c2-048",
+            "c2-049",
+            "c2-050",
+            "c2-051",
+            "c2-052",
+            "c2-053",
+            "c2-054",
+            "c2-055",
+            "c2-056",
+            "c2-057",
+            "c2-058",
+            "c2-059",
+            "c2-060",
+            "c2-061",
+            "c2-062",
+            "c2-063",
+            "c2-064",
+            "c2-065",
+            "c2-066",
+            "c2-067",
+            "c2-068",
+            "c2-069",
+            "c2-070",
+            "c2-071",
+            "c2-072",
+            "c2-073",
+            "c2-074",
+            "c2-075",
+            "c2-076",
+            "c2-077",
+            "c2-078",
+            "c2-079",
+            "c2-080",
+            "c2-081",
+            "c2-082",
+            "c2-083",
+            "c2-084",
+            "c2-085",
+            "c2-086",
+            "c2-087",
+            "c2-088",
+            "c2-089",
+            "c2-090",
+            "c2-091",
+            "c2-092",
+            "c2-093",
+            "c2-094",
+            "c2-095",
+            "c2-096",
+            "c2-097",
+            "c2-098",
+            "c2-100",
+            "c2-101",
+            "c2-102",
+            "c2-103",
+            "c2-104",
+            "c2-105",
+            "c2-106",
+            "c2-107",
+            "c2-108",
+            "c2-109",
+            "c2-110",
+            "c2-111",
+            "c2-112",
+            "c2-113",
+            "c2-114",
+            "c2-115",
+            "c2-117",
+            "c2-118",
+            "c2-119",
+            "c2-120",
+            "c2-121",
+            "c2-122",
+            "c2-123",
+            "c2-124",
+            "c2-125",
+            "c2-126",
+            "c2-127",
+            "c2-128",
+            "c2-129",
+            "c2-130",
+            "c2-131",
+            "c2-132"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 7,
+          "cartas": [
+            "c2-003",
+            "c2-006",
+            "c2-007",
+            "c2-029",
+            "c2-030",
+            "c2-050",
+            "c2-058",
+            "c2-089",
+            "c2-115"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-022"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-087",
+            "c2-108"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-004"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-080"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-015"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-081",
+            "c2-098"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-042"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-041"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-044"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-082"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-020"
+          ]
+        },
+        {
+          "quantidade": 2,
+          "cartas": [
+            "c2-060"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 2,
+          "cartas": [
+            "c2-061"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-045"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-034"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-035"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-067"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-037"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-026"
+          ]
+        },
+        {
+          "quantidade": 10,
+          "cartas": [
+            "c2-033",
+            "c2-046",
+            "c2-049",
+            "c2-097"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-017"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-018"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-019"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-032"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-057"
+          ]
+        },
+        {
+          "quantidade": 9,
+          "cartas": [
+            "c2-009",
+            "c2-031",
+            "c2-068"
+          ],
+          "permiteRepetidas": true
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-092"
+          ]
+        },
+        {
+          "quantidade": 5,
+          "cartas": [
+            "c2-083"
+          ],
+          "permiteRepetidas": true
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-dazzling-flames",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Chamas Deslumbrantes",
+      "nomeOriginal": "Dazzling Flames",
+      "descricao": "Colete: Fennekin; Braixen; Mega Delphox ex",
+      "recompensa": "Fundo Céu Noturno Cintilante",
+      "requisitos": [
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-090"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-091"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-109"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-legend-of-the-silver-ocean-museum-1",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Museu Lenda do Oceano Prateado 1",
+      "nomeOriginal": "Legend of the Silver Ocean Museum 1",
+      "descricao": "Colete: Bellossom; Fennekin; Braixen; Wishiwashi; Togekiss; Polteageist; Machamp; Liepard; Dragapult; Shroodle",
+      "recompensa": "Ampulheta de Escolha Misteriosa x36, Ampulheta de Pacote x12, Tíquete da Loja x10",
+      "requisitos": [
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-089"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-090"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-091"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-092"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-093"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-094"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-095"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-096"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-097"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-098"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-legend-of-the-silver-ocean-museum-2",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "Museu Lenda do Oceano Prateado 2",
+      "nomeOriginal": "Legend of the Silver Ocean Museum 2",
+      "descricao": "Colete: Mega Delphox ex; Mega Starmie ex; Piplup ex; Mega Eelektross ex; Perrserker de Galar ex; Lugia ex",
+      "recompensa": "Ampulheta de Escolha Misteriosa x36, Ampulheta de Pacote x12, Tíquete da Loja x10",
+      "requisitos": [
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-109"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-110"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-111"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-112"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-113"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-114"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-piplup-s-big-adventure",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "A Grande Aventura de Piplup",
+      "nomeOriginal": "Piplup's Big Adventure",
+      "descricao": "Colete: Piplup ex; Piplup ex; Piplup ex; Machop; Lanturn; Wailmer; Polteageist; Grafaiai",
+      "recompensa": "Emblema Piplup",
+      "requisitos": [
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-025"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-102"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-111"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-050"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-032"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-023"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-049"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-082"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2-secreta-mega-starmie-s-fierce-assault",
+      "expansao": "C2",
+      "tipo": "secreta",
+      "nome": "O Ataque Feroz de Mega Starmie!",
+      "nomeOriginal": "Mega Starmie's Fierce Assault!",
+      "descricao": "Colete: Staryu; Mega Starmie ex; Mega Starmie ex; Mega Starmie ex",
+      "recompensa": "Emblema Mega Starmie",
+      "requisitos": [
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-020"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-021"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-101"
+          ]
+        },
+        {
+          "quantidade": 1,
+          "cartas": [
+            "c2-110"
           ]
         }
       ]

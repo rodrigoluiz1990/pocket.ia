@@ -678,5 +678,737 @@
       "flibustierExtra": true,
       "pokemongohub": true
     }
+  },
+  {
+    "id": "promo-c-014",
+    "sourceId": "promo-c-014",
+    "categoria": "Pokemon",
+    "nome": "Venomoth",
+    "estagio": "1",
+    "subtipo": "",
+    "evolucao": "",
+    "tipo": "Planta",
+    "tipos": [
+      "Planta"
+    ],
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Flap",
+        "dano": "50",
+        "custoataque": [
+          "Incolor",
+          "Incolor"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "Fogo",
+    "recuo": 1,
+    "raridade": "Rara",
+    "metalizada": false,
+    "habilidade": true,
+    "promo": true,
+    "formato": "noex",
+    "mega": false,
+    "tags": [
+      "1"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "14 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-014.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_014_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/14",
+    "custoDeck": 1,
+    "deckBuilderNr": 2300,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#14",
+      "flibustierMin": true,
+      "flibustierExtra": false,
+      "pokemongohub": true
+    }
+  },
+  {
+    "id": "promo-c-015",
+    "sourceId": "promo-c-015",
+    "categoria": "Pokemon",
+    "nome": "Bellsprout",
+    "estagio": "Basico",
+    "subtipo": "",
+    "evolucao": "",
+    "tipo": "Planta",
+    "tipos": [
+      "Planta"
+    ],
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Trip Over",
+        "dano": "10 +",
+        "custoataque": [
+          "Planta"
+        ],
+        "efeito": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "fraqueza": "Fogo",
+    "recuo": 1,
+    "raridade": "Comum",
+    "metalizada": false,
+    "habilidade": false,
+    "promo": true,
+    "formato": "noex",
+    "mega": false,
+    "tags": [
+      "basic"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "15 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-015.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_015_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/15",
+    "custoDeck": 1,
+    "deckBuilderNr": 2301,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#15",
+      "flibustierMin": true,
+      "flibustierExtra": false,
+      "pokemongohub": true
+    }
+  },
+  {
+    "id": "promo-c-016",
+    "sourceId": "promo-c-016",
+    "categoria": "Pokemon",
+    "nome": "Weepinbell",
+    "estagio": "1",
+    "subtipo": "",
+    "evolucao": "",
+    "tipo": "Planta",
+    "tipos": [
+      "Planta"
+    ],
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Leech Seed",
+        "dano": "30",
+        "custoataque": [
+          "Planta",
+          "Incolor"
+        ],
+        "efeito": "Heal 10 damage from this Pokémon."
+      }
+    ],
+    "fraqueza": "Fogo",
+    "recuo": 2,
+    "raridade": "Comum",
+    "metalizada": false,
+    "habilidade": false,
+    "promo": true,
+    "formato": "noex",
+    "mega": false,
+    "tags": [
+      "1"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "16 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-016.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_016_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/16",
+    "custoDeck": 1,
+    "deckBuilderNr": 2302,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#16",
+      "flibustierMin": true,
+      "flibustierExtra": false,
+      "pokemongohub": true
+    }
+  },
+  {
+    "id": "promo-c-017",
+    "sourceId": "promo-c-017",
+    "categoria": "Pokemon",
+    "nome": "Mega Victreebel ex",
+    "estagio": "2",
+    "subtipo": "",
+    "evolucao": "",
+    "tipo": "Planta",
+    "tipos": [
+      "Planta"
+    ],
+    "hp": 230,
+    "ataque": [
+      {
+        "nomeataque": "Noxious Acid",
+        "dano": "80",
+        "custoataque": [
+          "Planta",
+          "Planta"
+        ],
+        "efeito": "Your opponent's Active Pokémon is now Poisoned. Do 30 damage to this Pokémon instead of the usual amount for this Special Condition."
+      }
+    ],
+    "fraqueza": "Fogo",
+    "recuo": 3,
+    "raridade": "Duplamente Raro",
+    "metalizada": false,
+    "habilidade": false,
+    "promo": true,
+    "formato": "mega",
+    "mega": true,
+    "tags": [
+      "2",
+      "mega"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "17 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-017.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_017_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/17",
+    "custoDeck": 1,
+    "deckBuilderNr": 2303,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#17",
+      "flibustierMin": true,
+      "flibustierExtra": false,
+      "pokemongohub": true
+    }
+  },
+  {
+    "id": "promo-c-018",
+    "sourceId": "promo-c-018",
+    "categoria": "Pokemon",
+    "nome": "Heracross",
+    "estagio": "Basico",
+    "subtipo": "",
+    "evolucao": "",
+    "tipo": "Planta",
+    "tipos": [
+      "Planta"
+    ],
+    "hp": 100,
+    "ataque": [
+      {
+        "nomeataque": "Ataque do Céu",
+        "dano": "130",
+        "custoataque": [
+          "Planta",
+          "Incolor",
+          "Incolor"
+        ],
+        "efeito": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "fraqueza": "Fogo",
+    "recuo": 2,
+    "raridade": "Comum",
+    "metalizada": false,
+    "habilidade": false,
+    "promo": true,
+    "formato": "noex",
+    "mega": false,
+    "tags": [
+      "basic"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "18 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-018.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_018_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/18",
+    "custoDeck": 1,
+    "deckBuilderNr": 2304,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#18",
+      "flibustierMin": true,
+      "flibustierExtra": false,
+      "pokemongohub": true
+    }
+  },
+  {
+    "id": "promo-c-019",
+    "sourceId": "promo-c-019",
+    "categoria": "Pokemon",
+    "nome": "Volcarona",
+    "estagio": "1",
+    "subtipo": "",
+    "evolucao": "",
+    "tipo": "Fogo",
+    "tipos": [
+      "Fogo"
+    ],
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Flare Shot",
+        "dano": "180",
+        "custoataque": [
+          "Fogo",
+          "Fogo",
+          "Incolor",
+          "Incolor"
+        ],
+        "efeito": "Discard all Energy from this Pokémon."
+      }
+    ],
+    "fraqueza": "Agua",
+    "recuo": 3,
+    "raridade": "Rara",
+    "metalizada": false,
+    "habilidade": false,
+    "promo": true,
+    "formato": "noex",
+    "mega": false,
+    "tags": [
+      "1"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "19 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-019.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_019_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/19",
+    "custoDeck": 1,
+    "deckBuilderNr": 2305,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#19",
+      "flibustierMin": true,
+      "flibustierExtra": false,
+      "pokemongohub": true
+    }
+  },
+  {
+    "id": "promo-c-020",
+    "sourceId": "promo-c-020",
+    "categoria": "Pokemon",
+    "nome": "Fennekin",
+    "estagio": "Basico",
+    "subtipo": "",
+    "evolucao": "",
+    "tipo": "Fogo",
+    "tipos": [
+      "Fogo"
+    ],
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Scratch",
+        "dano": "20",
+        "custoataque": [
+          "Fogo"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "Agua",
+    "recuo": 1,
+    "raridade": "Comum",
+    "metalizada": false,
+    "habilidade": false,
+    "promo": true,
+    "formato": "noex",
+    "mega": false,
+    "tags": [
+      "basic"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "20 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-020.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_020_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/20",
+    "custoDeck": 1,
+    "deckBuilderNr": 2306,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#20",
+      "flibustierMin": true,
+      "flibustierExtra": true,
+      "pokemongohub": true
+    }
+  },
+  {
+    "id": "promo-c-021",
+    "sourceId": "promo-c-021",
+    "categoria": "Pokemon",
+    "nome": "Bouffalant",
+    "estagio": "Basico",
+    "subtipo": "",
+    "evolucao": "",
+    "tipo": "Incolor",
+    "tipos": [
+      "Incolor"
+    ],
+    "hp": 100,
+    "ataque": [
+      {
+        "nomeataque": "Vingança",
+        "dano": "40 +",
+        "custoataque": [
+          "Incolor",
+          "Incolor"
+        ],
+        "efeito": "Flip a coin. If heads, this attack does 40 more damage."
+      }
+    ],
+    "fraqueza": "Luta",
+    "recuo": 2,
+    "raridade": "Comum",
+    "metalizada": false,
+    "habilidade": false,
+    "promo": true,
+    "formato": "noex",
+    "mega": false,
+    "tags": [
+      "basic"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "21 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-021.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_021_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/21",
+    "custoDeck": 1,
+    "deckBuilderNr": 2307,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#21",
+      "flibustierMin": true,
+      "flibustierExtra": false,
+      "pokemongohub": true
+    }
+  },
+  {
+    "id": "promo-c-022",
+    "sourceId": "promo-c-022",
+    "categoria": "Pokemon",
+    "nome": "Lechonk",
+    "estagio": "Basico",
+    "subtipo": "",
+    "evolucao": "",
+    "tipo": "Incolor",
+    "tipos": [
+      "Incolor"
+    ],
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Follow the Scent",
+        "dano": "",
+        "custoataque": [
+          "Incolor"
+        ],
+        "efeito": "Flip a coin. If heads, put a random card from your discard pile into your hand."
+      }
+    ],
+    "fraqueza": "Luta",
+    "recuo": 1,
+    "raridade": "Comum",
+    "metalizada": false,
+    "habilidade": false,
+    "promo": true,
+    "formato": "noex",
+    "mega": false,
+    "tags": [
+      "basic"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "22 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-022.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_022_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/22",
+    "custoDeck": 1,
+    "deckBuilderNr": 2308,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#22",
+      "flibustierMin": true,
+      "flibustierExtra": false,
+      "pokemongohub": true
+    }
+  },
+  {
+    "id": "promo-c-023",
+    "sourceId": "promo-c-023",
+    "categoria": "Treinador",
+    "nome": "Alder",
+    "estagio": "apoiador",
+    "subtipo": "apoiador",
+    "evolucao": "",
+    "tipo": "Neutro",
+    "tipos": [
+      "Neutro"
+    ],
+    "hp": 0,
+    "ataque": [],
+    "fraqueza": "",
+    "recuo": 0,
+    "raridade": "Incomum",
+    "metalizada": false,
+    "habilidade": false,
+    "promo": true,
+    "formato": "noex",
+    "mega": false,
+    "tags": [
+      "apoiador"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "23 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-023.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_023_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/23",
+    "custoDeck": 1,
+    "deckBuilderNr": 1000180,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#23",
+      "flibustierMin": true,
+      "flibustierExtra": false,
+      "pokemongohub": true
+    }
+  },
+  {
+    "id": "promo-c-024",
+    "sourceId": "promo-c-024",
+    "categoria": "Pokemon",
+    "nome": "Togepi",
+    "estagio": "Basico",
+    "subtipo": "",
+    "evolucao": "",
+    "tipo": "Psiquico",
+    "tipos": [
+      "Psiquico"
+    ],
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Fairy Wind",
+        "dano": "10",
+        "custoataque": [
+          "Incolor"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "Metal",
+    "recuo": 1,
+    "raridade": "Ilustração Rara",
+    "metalizada": false,
+    "habilidade": false,
+    "promo": true,
+    "formato": "noex",
+    "mega": false,
+    "tags": [
+      "basic"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "24 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-024.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_024_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/24",
+    "custoDeck": 1,
+    "deckBuilderNr": 2296,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#24",
+      "flibustierMin": true,
+      "flibustierExtra": false,
+      "pokemongohub": true
+    }
+  },
+  {
+    "id": "promo-c-025",
+    "sourceId": "promo-c-025",
+    "categoria": "Pokemon",
+    "nome": "Mareep",
+    "estagio": "Basico",
+    "subtipo": "",
+    "evolucao": "",
+    "tipo": "Raio",
+    "tipos": [
+      "Raio"
+    ],
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Chute Traseiro",
+        "dano": "10",
+        "custoataque": [
+          "Raio"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "Luta",
+    "recuo": 1,
+    "raridade": "Ilustração Rara",
+    "metalizada": false,
+    "habilidade": false,
+    "promo": true,
+    "formato": "noex",
+    "mega": false,
+    "tags": [
+      "basic"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "25 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-025.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_025_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/25",
+    "custoDeck": 1,
+    "deckBuilderNr": 1164,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#25",
+      "flibustierMin": true,
+      "flibustierExtra": true,
+      "pokemongohub": true
+    }
+  },
+  {
+    "id": "promo-c-026",
+    "sourceId": "promo-c-026",
+    "categoria": "Pokemon",
+    "nome": "Flaaffy",
+    "estagio": "1",
+    "subtipo": "",
+    "evolucao": "",
+    "tipo": "Raio",
+    "tipos": [
+      "Raio"
+    ],
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Murro Elétrico",
+        "dano": "40",
+        "custoataque": [
+          "Raio",
+          "Incolor"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "Luta",
+    "recuo": 1,
+    "raridade": "Ilustração Rara",
+    "metalizada": false,
+    "habilidade": false,
+    "promo": true,
+    "formato": "noex",
+    "mega": false,
+    "tags": [
+      "1"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "26 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-026.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_026_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/26",
+    "custoDeck": 1,
+    "deckBuilderNr": 1165,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#26",
+      "flibustierMin": true,
+      "flibustierExtra": true,
+      "pokemongohub": true
+    }
+  },
+  {
+    "id": "promo-c-027",
+    "sourceId": "promo-c-027",
+    "categoria": "Pokemon",
+    "nome": "Ampharos",
+    "estagio": "2",
+    "subtipo": "",
+    "evolucao": "",
+    "tipo": "Raio",
+    "tipos": [
+      "Raio"
+    ],
+    "hp": 140,
+    "ataque": [
+      {
+        "nomeataque": "Projétil Eletrizante",
+        "dano": "90",
+        "custoataque": [
+          "Raio",
+          "Raio",
+          "Incolor"
+        ],
+        "efeito": "1 of your opponent's Benched pokémon is chosen at random. This attack does 20 damage to it"
+      }
+    ],
+    "fraqueza": "Luta",
+    "recuo": 1,
+    "raridade": "Ilustração Rara",
+    "metalizada": false,
+    "habilidade": false,
+    "promo": true,
+    "formato": "noex",
+    "mega": false,
+    "tags": [
+      "2"
+    ],
+    "expansao": "PROMO-C (PROMO-C)",
+    "numero": "27 / 27",
+    "pacote": "PROMO-C",
+    "imageLocal": "./assets/cards/cartas_pc/pc-027.webp",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/P-C/P-C_027_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/P-C/27",
+    "custoDeck": 1,
+    "deckBuilderNr": 1166,
+    "releaseDate": "2026-10-29",
+    "sourceMeta": {
+      "setCode": "PROMO-C",
+      "series": "c",
+      "matchKey": "PROMO-C#27",
+      "flibustierMin": true,
+      "flibustierExtra": true,
+      "pokemongohub": true
+    }
   }
 ]

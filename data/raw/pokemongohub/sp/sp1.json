@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "sp1-001",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "1 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_001_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/1",
+    "nome": "Bulbasaur",
+    "tipo": "Pokemon",
+    "elemento": "Planta",
+    "elementos": [
+      "Planta"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Leech Seed",
+        "dano": "30",
+        "custoataque": [
+          "Planta",
+          "Incolor"
+        ],
+        "efeito": "Heal 10 damage from this Pokémon."
+      }
+    ],
+    "fraqueza": "Fogo",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-002",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "2 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_002_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/2",
+    "nome": "Charmander",
+    "tipo": "Pokemon",
+    "elemento": "Fogo",
+    "elementos": [
+      "Fogo"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Ember",
+        "dano": "50",
+        "custoataque": [
+          "Fogo",
+          "Incolor"
+        ],
+        "efeito": "Discard a [R] Energy from this Pokémon."
+      }
+    ],
+    "fraqueza": "Agua",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-003",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "3 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_003_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/3",
+    "nome": "Squirtle",
+    "tipo": "Pokemon",
+    "elemento": "Agua",
+    "elementos": [
+      "Agua"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Bubble",
+        "dano": "10",
+        "custoataque": [
+          "Agua"
+        ],
+        "efeito": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "fraqueza": "Raio",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-004",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "4 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_004_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/4",
+    "nome": "Chikorita",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Razor Leaf",
+        "dano": "40",
+        "custoataque": [
+          "grass",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-005",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "5 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_005_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/5",
+    "nome": "Cyndaquil",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Chama",
+        "dano": "20",
+        "custoataque": [
+          "fire"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-006",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "6 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_006_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/6",
+    "nome": "Totodile",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Bite",
+        "dano": "60",
+        "custoataque": [
+          "water",
+          "water",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-007",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "7 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_007_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/7",
+    "nome": "Treecko",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Pound",
+        "dano": "40",
+        "custoataque": [
+          "grass",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-008",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "8 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_008_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/8",
+    "nome": "Torchic",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Peck",
+        "dano": "40",
+        "custoataque": [
+          "fire",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-009",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "9 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_009_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/9",
+    "nome": "Mudkip",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Mud-Slap",
+        "dano": "40",
+        "custoataque": [
+          "water",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-010",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "10 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_010_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/10",
+    "nome": "Turtwig",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Razor Leaf",
+        "dano": "60",
+        "custoataque": [
+          "grass",
+          "grass",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-011",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "11 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_011_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/11",
+    "nome": "Chimchar",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Triple Strike",
+        "dano": "10 ×",
+        "custoataque": [
+          "fire"
+        ],
+        "efeito": "Flip 3 coins. This attack does 10 damage for each heads."
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-012",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "12 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_012_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/12",
+    "nome": "Piplup",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Jato de Bolhas",
+        "dano": "20",
+        "custoataque": [
+          "water"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-013",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "13 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_013_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/13",
+    "nome": "Snivy",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Investida",
+        "dano": "20",
+        "custoataque": [
+          "grass"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-014",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "14 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_014_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/14",
+    "nome": "Tepig",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Ember",
+        "dano": "30",
+        "custoataque": [
+          "fire"
+        ],
+        "efeito": "Discard a [R] Energy from this Pokémon."
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-015",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "15 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_015_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/15",
+    "nome": "Oshawott",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Razor Shell",
+        "dano": "20 +",
+        "custoataque": [
+          "water",
+          "colorless"
+        ],
+        "efeito": "Flip a coin. If heads, this attack does 30 more damage."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-016",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "16 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_016_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/16",
+    "nome": "Chespin",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Pin Missile",
+        "dano": "20 ×",
+        "custoataque": [
+          "grass",
+          "colorless"
+        ],
+        "efeito": "Flip 4 coins. This attack does 20 damage for each heads."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-017",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "17 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_017_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/17",
+    "nome": "Fennekin",
+    "tipo": "Pokemon",
+    "elemento": "Fogo",
+    "elementos": [
+      "Fogo"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Scratch",
+        "dano": "20",
+        "custoataque": [
+          "Fogo"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "Agua",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-018",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "18 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_018_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/18",
+    "nome": "Froakie",
+    "tipo": "Pokemon",
+    "elemento": "Agua",
+    "elementos": [
+      "Agua"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Gotejo",
+        "dano": "20",
+        "custoataque": [
+          "Agua"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "Raio",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-019",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "19 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_019_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/19",
+    "nome": "Rowlet",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Tackle",
+        "dano": "40",
+        "custoataque": [
+          "grass",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-020",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "20 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_020_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/20",
+    "nome": "Litten",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Fire Fang",
+        "dano": "40",
+        "custoataque": [
+          "fire",
+          "fire",
+          "colorless"
+        ],
+        "efeito": "Your opponent's Active Pokémon is now Burned."
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-021",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "21 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_021_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/21",
+    "nome": "Popplio",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Disarming Voice",
+        "dano": "30",
+        "custoataque": [
+          "water",
+          "colorless"
+        ],
+        "efeito": "Your opponent's Active Pokémon is now Confused."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-022",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "22 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_022_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/22",
+    "nome": "Grookey",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Branch Poke",
+        "dano": "40",
+        "custoataque": [
+          "grass",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-023",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "23 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_023_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/23",
+    "nome": "Scorbunny",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Rabbit Jumping",
+        "dano": "40 ×",
+        "custoataque": [
+          "fire",
+          "colorless"
+        ],
+        "efeito": "Flip 2 coins. This attack does 40 damage for each heads."
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-024",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "24 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_024_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/24",
+    "nome": "Sobble",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Water Gun",
+        "dano": "40",
+        "custoataque": [
+          "water",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-025",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "25 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_025_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/25",
+    "nome": "Sprigatito",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Leafage",
+        "dano": "40",
+        "custoataque": [
+          "grass",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-026",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "26 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_026_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/26",
+    "nome": "Fuecoco",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Ember",
+        "dano": "50",
+        "custoataque": [
+          "fire",
+          "colorless"
+        ],
+        "efeito": "Discard a [R] Energy from this Pokémon."
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-027",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "27 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_027_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/27",
+    "nome": "Quaxly",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Wing Attack",
+        "dano": "40",
+        "custoataque": [
+          "water",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-028",
+    "raridade": "",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "28 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_028_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/28",
+    "nome": "Mew",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Psychic",
+        "dano": "30 +",
+        "custoataque": [
+          "psychic",
+          "colorless"
+        ],
+        "efeito": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "fraqueza": "darkness",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-029",
+    "raridade": "",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "29 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_029_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/29",
+    "nome": "Mew",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Psychic",
+        "dano": "30 +",
+        "custoataque": [
+          "psychic",
+          "colorless"
+        ],
+        "efeito": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "fraqueza": "darkness",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "sp1-030",
+    "raridade": "",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "SP1",
+    "numero": "30 / 30",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/SP1/SP1_030_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/SP1/30",
+    "nome": "Mew",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Psychic",
+        "dano": "30 +",
+        "custoataque": [
+          "psychic",
+          "colorless"
+        ],
+        "efeito": "This attack does 20 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "fraqueza": "darkness",
+    "recuo": 1,
+    "temHabilidade": false
+  }
+]

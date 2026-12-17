@@ -1,0 +1,4563 @@
+[
+  {
+    "id": "c2-001",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "1 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_001_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/1",
+    "nome": "Oddish",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Aríete",
+        "dano": "20",
+        "custoataque": [
+          "grass"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-002",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "2 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_002_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/2",
+    "nome": "Gloom",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Slap",
+        "dano": "40",
+        "custoataque": [
+          "grass"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-003",
+    "raridade": "Rara",
+    "custoDeck": 3,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "3 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_003_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/3",
+    "nome": "Bellossom",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 130,
+    "ataque": [
+      {
+        "nomeataque": "Petal Blizzard",
+        "dano": "",
+        "custoataque": [
+          "grass",
+          "grass"
+        ],
+        "efeito": "This attack does 40 damage to each of your opponent's Pokémon."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-004",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "4 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_004_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/4",
+    "nome": "Venonat",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Beam",
+        "dano": "30",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-005",
+    "raridade": "Rara",
+    "custoDeck": 3,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "5 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_005_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/5",
+    "nome": "Venomoth",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Flap",
+        "dano": "50",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": true
+  },
+  {
+    "id": "c2-006",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "6 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_006_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/6",
+    "nome": "Shuckle",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Double Whip",
+        "dano": "30 ×",
+        "custoataque": [
+          "grass"
+        ],
+        "efeito": "Flip 2 coins. This attack does 30 damage for each heads."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-007",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "7 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_007_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/7",
+    "nome": "Wimpod",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Ram",
+        "dano": "40",
+        "custoataque": [
+          "grass",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-008",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "8 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_008_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/8",
+    "nome": "Golisopod",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Armor Press",
+        "dano": "60",
+        "custoataque": [
+          "grass",
+          "grass",
+          "colorless"
+        ],
+        "efeito": "During your opponent's next turn, this Pokémon takes −30 damage from attacks."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-009",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "9 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_009_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/9",
+    "nome": "Dhelmise",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 100,
+    "ataque": [
+      {
+        "nomeataque": "Push Down",
+        "dano": "50",
+        "custoataque": [
+          "grass",
+          "grass"
+        ],
+        "efeito": "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)"
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-010",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "10 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_010_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/10",
+    "nome": "Larvesta",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Ram",
+        "dano": "10",
+        "custoataque": [
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-011",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "11 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_011_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/11",
+    "nome": "Volcarona",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Onda de Calor",
+        "dano": "30",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "Your opponent's Active Pokémon is now Burned."
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-012",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "12 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_012_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/12",
+    "nome": "Fennekin",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Scratch",
+        "dano": "20",
+        "custoataque": [
+          "fire"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-013",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "13 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_013_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/13",
+    "nome": "Braixen",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Alluring Fireball",
+        "dano": "",
+        "custoataque": [
+          "fire",
+          "fire"
+        ],
+        "efeito": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon."
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-014",
+    "raridade": "Duplamente Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "14 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_014_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/14",
+    "nome": "Mega Delphox ex",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire",
+      "psychic"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 210,
+    "ataque": [
+      {
+        "nomeataque": "Mystic Flare",
+        "dano": "110",
+        "custoataque": [
+          "fire",
+          "fire",
+          "colorless"
+        ],
+        "efeito": "Your opponent's Active Pokémon is now Burned and Confused."
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-015",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "15 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_015_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/15",
+    "nome": "Sizzlipede",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Flare",
+        "dano": "40",
+        "custoataque": [
+          "fire",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-016",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "16 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_016_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/16",
+    "nome": "Centiskorch",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Heat Crawler",
+        "dano": "120",
+        "custoataque": [
+          "fire",
+          "fire",
+          "fire",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-017",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "17 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_017_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/17",
+    "nome": "Horsea",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Revólver d’Água",
+        "dano": "20",
+        "custoataque": [
+          "water"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-018",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "18 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_018_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/18",
+    "nome": "Seadra",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Sharp Fin",
+        "dano": "30",
+        "custoataque": [
+          "water"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-019",
+    "raridade": "Rara",
+    "custoDeck": 3,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "19 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_019_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/19",
+    "nome": "Kingdra",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Aqua Burst",
+        "dano": "30 ×",
+        "custoataque": [
+          "water"
+        ],
+        "efeito": "This attack does 30 damage for each [W] Energy attached to this Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-020",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "20 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_020_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/20",
+    "nome": "Staryu",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Spinning Attack",
+        "dano": "40",
+        "custoataque": [
+          "water",
+          "water"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-021",
+    "raridade": "Duplamente Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "21 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_021_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/21",
+    "nome": "Mega Starmie ex",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 190,
+    "ataque": [
+      {
+        "nomeataque": "Galaxy Knuckle",
+        "dano": "150",
+        "custoataque": [
+          "water",
+          "water",
+          "water"
+        ],
+        "efeito": "This Pokémon also does 20 damage to itself."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-022",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "22 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_022_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/22",
+    "nome": "Lapras",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 100,
+    "ataque": [
+      {
+        "nomeataque": "Tornado Shot",
+        "dano": "40",
+        "custoataque": [
+          "water",
+          "water"
+        ],
+        "efeito": "Discard a [W] Energy from this Pokémon, and this attack also does 30 damage to 1 of your opponent's Benched Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-023",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "23 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_023_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/23",
+    "nome": "Wailmer",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 100,
+    "ataque": [
+      {
+        "nomeataque": "Hold Still",
+        "dano": "",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "Heal 30 damage from this Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-024",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "24 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_024_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/24",
+    "nome": "Wailord",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 200,
+    "ataque": [
+      {
+        "nomeataque": "Heavy Impact",
+        "dano": "100",
+        "custoataque": [
+          "water",
+          "water",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 4,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-025",
+    "raridade": "Duplamente Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "25 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_025_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/25",
+    "nome": "Piplup ex",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Bratty Bubble",
+        "dano": "40",
+        "custoataque": [
+          "water"
+        ],
+        "efeito": "Take a [W] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-026",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "26 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_026_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/26",
+    "nome": "Wishiwashi",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 30,
+    "ataque": [
+      {
+        "nomeataque": "Dive",
+        "dano": "40",
+        "custoataque": [
+          "water"
+        ],
+        "efeito": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-027",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "27 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_027_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/27",
+    "nome": "Mareanie",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Peck",
+        "dano": "20",
+        "custoataque": [
+          "water"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-028",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "28 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_028_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/28",
+    "nome": "Toxapex",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 110,
+    "ataque": [
+      {
+        "nomeataque": "Pin Missile",
+        "dano": "40 ×",
+        "custoataque": [
+          "water",
+          "water"
+        ],
+        "efeito": "Flip 4 coins. This attack does 40 damage for each heads."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-029",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "29 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_029_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/29",
+    "nome": "Pikachu",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Roída",
+        "dano": "20",
+        "custoataque": [
+          "lightning"
+        ],
+        "efeito": "Switch this Pokémon with 1 of your Benched [L] Pokémon."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-030",
+    "raridade": "Rara",
+    "custoDeck": 3,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "30 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_030_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/30",
+    "nome": "Raichu de Alola",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 110,
+    "ataque": [
+      {
+        "nomeataque": "Zip-Zap Surfing",
+        "dano": "80",
+        "custoataque": [
+          "lightning",
+          "lightning",
+          "lightning"
+        ],
+        "efeito": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-031",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "31 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_031_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/31",
+    "nome": "Chinchou",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Gentle Slap",
+        "dano": "30",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-032",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "32 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_032_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/32",
+    "nome": "Lanturn",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Aqua Spark",
+        "dano": "60 +",
+        "custoataque": [
+          "lightning",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "If this Pokémon has any [W] Energy attached, this attack does 60 more damage."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-033",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "33 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_033_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/33",
+    "nome": "Rotom",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Junk Spark",
+        "dano": "10 +",
+        "custoataque": [
+          "lightning",
+          "lightning"
+        ],
+        "efeito": "This attack does 10 more damage for each Item card in your discard pile."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-034",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "34 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_034_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/34",
+    "nome": "Tynamo",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 40,
+    "ataque": [
+      {
+        "nomeataque": "Bubble",
+        "dano": "10",
+        "custoataque": [
+          "lightning"
+        ],
+        "efeito": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-035",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "35 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_035_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/35",
+    "nome": "Eelektrik",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Static Shock",
+        "dano": "30",
+        "custoataque": [
+          "lightning"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-036",
+    "raridade": "Duplamente Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "36 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_036_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/36",
+    "nome": "Mega Eelektross ex",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 220,
+    "ataque": [
+      {
+        "nomeataque": "Thunderstrike Cannon",
+        "dano": "120 +",
+        "custoataque": [
+          "lightning",
+          "lightning",
+          "lightning"
+        ],
+        "efeito": "If this Pokémon has at least 2 extra [L] Energy attached, this attack does 80 more damage."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-037",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "37 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_037_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/37",
+    "nome": "Stunfisk",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Flop",
+        "dano": "20",
+        "custoataque": [
+          "lightning"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 2,
+    "temHabilidade": true
+  },
+  {
+    "id": "c2-038",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "38 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_038_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/38",
+    "nome": "Morpeko",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Electro Ball",
+        "dano": "40",
+        "custoataque": [
+          "lightning"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-039",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "39 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_039_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/39",
+    "nome": "Togepi",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Fairy Wind",
+        "dano": "10",
+        "custoataque": [
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "metal",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-040",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "40 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_040_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/40",
+    "nome": "Togetic",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Flap",
+        "dano": "20",
+        "custoataque": [
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "metal",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-041",
+    "raridade": "Rara",
+    "custoDeck": 3,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "41 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_041_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/41",
+    "nome": "Togekiss",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 140,
+    "ataque": [
+      {
+        "nomeataque": "Speed Wing",
+        "dano": "60",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "metal",
+    "recuo": 1,
+    "temHabilidade": true
+  },
+  {
+    "id": "c2-042",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "42 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_042_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/42",
+    "nome": "Natu",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Triple Strike",
+        "dano": "10 ×",
+        "custoataque": [
+          "psychic"
+        ],
+        "efeito": "Flip 3 coins. This attack does 10 damage for each heads."
+      }
+    ],
+    "fraqueza": "darkness",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-043",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "43 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_043_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/43",
+    "nome": "Xatu",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Psychic",
+        "dano": "10 +",
+        "custoataque": [
+          "psychic",
+          "psychic"
+        ],
+        "efeito": "This attack does 40 more damage for each Energy attached to your opponent's Active Pokémon."
+      }
+    ],
+    "fraqueza": "darkness",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-044",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "44 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_044_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/44",
+    "nome": "Sigilyph",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Powerjack",
+        "dano": "10 +",
+        "custoataque": [
+          "colorless"
+        ],
+        "efeito": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+      }
+    ],
+    "fraqueza": "darkness",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-045",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "45 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_045_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/45",
+    "nome": "Frillish",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Rain Splash",
+        "dano": "30",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "darkness",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-046",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "46 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_046_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/46",
+    "nome": "Jellicent",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Wave Splash",
+        "dano": "70",
+        "custoataque": [
+          "colorless",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "darkness",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-047",
+    "raridade": "Rara",
+    "custoDeck": 3,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "47 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_047_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/47",
+    "nome": "Hoopa",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Devilish Hands",
+        "dano": "",
+        "custoataque": [
+          "psychic",
+          "psychic",
+          "psychic"
+        ],
+        "efeito": "1 of your opponent's Pokémon is chosen at random 6 times. For each time a Pokémon was chosen, do 20 damage to it."
+      }
+    ],
+    "fraqueza": "darkness",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-048",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "48 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_048_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/48",
+    "nome": "Sinistea",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 30,
+    "ataque": [
+      {
+        "nomeataque": "Dual Draw",
+        "dano": "",
+        "custoataque": [
+          "colorless"
+        ],
+        "efeito": "Each player draws a card."
+      }
+    ],
+    "fraqueza": "darkness",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-049",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "49 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_049_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/49",
+    "nome": "Polteageist",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Poltergeist",
+        "dano": "40 ×",
+        "custoataque": [
+          "psychic"
+        ],
+        "efeito": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+      }
+    ],
+    "fraqueza": "darkness",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-050",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "50 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_050_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/50",
+    "nome": "Machop",
+    "tipo": "Pokemon",
+    "elemento": "fighting",
+    "elementos": [
+      "fighting"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Training",
+        "dano": "",
+        "custoataque": [
+          "fighting"
+        ],
+        "efeito": "Take a [F] Energy from your Energy Zone and attach it to this Pokémon."
+      }
+    ],
+    "fraqueza": "psychic",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-051",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "51 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_051_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/51",
+    "nome": "Machoke",
+    "tipo": "Pokemon",
+    "elemento": "fighting",
+    "elementos": [
+      "fighting"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 100,
+    "ataque": [
+      {
+        "nomeataque": "Beatdown",
+        "dano": "70",
+        "custoataque": [
+          "fighting",
+          "fighting",
+          "fighting"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "psychic",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-052",
+    "raridade": "Rara",
+    "custoDeck": 3,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "52 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_052_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/52",
+    "nome": "Machamp",
+    "tipo": "Pokemon",
+    "elemento": "fighting",
+    "elementos": [
+      "fighting"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Goal-Saving Chop",
+        "dano": "100",
+        "custoataque": [
+          "fighting",
+          "fighting",
+          "fighting",
+          "colorless"
+        ],
+        "efeito": "During your opponent's next turn, they can't get any points."
+      }
+    ],
+    "fraqueza": "psychic",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-053",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "53 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_053_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/53",
+    "nome": "Barboach",
+    "tipo": "Pokemon",
+    "elemento": "fighting",
+    "elementos": [
+      "fighting"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Slight Intrusion",
+        "dano": "30",
+        "custoataque": [
+          "fighting"
+        ],
+        "efeito": "This Pokémon also does 10 damage to itself."
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-054",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "54 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_054_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/54",
+    "nome": "Whiscash",
+    "tipo": "Pokemon",
+    "elemento": "fighting",
+    "elementos": [
+      "fighting"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Fight Back",
+        "dano": "40 +",
+        "custoataque": [
+          "fighting",
+          "fighting"
+        ],
+        "efeito": "If this Pokémon has damage on it, this attack does 60 more damage."
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-055",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "55 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_055_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/55",
+    "nome": "Baltoy",
+    "tipo": "Pokemon",
+    "elemento": "fighting",
+    "elementos": [
+      "fighting"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Sand Spray",
+        "dano": "20",
+        "custoataque": [
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-056",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "56 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_056_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/56",
+    "nome": "Claydol",
+    "tipo": "Pokemon",
+    "elemento": "fighting",
+    "elementos": [
+      "fighting"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 100,
+    "ataque": [
+      {
+        "nomeataque": "Spinning Attack",
+        "dano": "40",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 2,
+    "temHabilidade": true
+  },
+  {
+    "id": "c2-057",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "57 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_057_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/57",
+    "nome": "Relicanth",
+    "tipo": "Pokemon",
+    "elemento": "fighting",
+    "elementos": [
+      "fighting"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Dive",
+        "dano": "50",
+        "custoataque": [
+          "colorless",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-058",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "58 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_058_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/58",
+    "nome": "Sandygast",
+    "tipo": "Pokemon",
+    "elemento": "fighting",
+    "elementos": [
+      "fighting"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Hook",
+        "dano": "50",
+        "custoataque": [
+          "fighting",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-059",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "59 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_059_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/59",
+    "nome": "Palossand",
+    "tipo": "Pokemon",
+    "elemento": "fighting",
+    "elementos": [
+      "fighting"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 140,
+    "ataque": [
+      {
+        "nomeataque": "Spooky Sand",
+        "dano": "100",
+        "custoataque": [
+          "fighting",
+          "colorless",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 4,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-060",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "60 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_060_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/60",
+    "nome": "Carvanha",
+    "tipo": "Pokemon",
+    "elemento": "darkness",
+    "elementos": [
+      "darkness"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Darkness Fang",
+        "dano": "40",
+        "custoataque": [
+          "darkness",
+          "darkness"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-061",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "61 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_061_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/61",
+    "nome": "Sharpedo",
+    "tipo": "Pokemon",
+    "elemento": "darkness",
+    "elementos": [
+      "darkness"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 100,
+    "ataque": [
+      {
+        "nomeataque": "Crunch",
+        "dano": "70",
+        "custoataque": [
+          "darkness",
+          "darkness",
+          "darkness"
+        ],
+        "efeito": "Discard a random Energy from your opponent's Active Pokémon."
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-062",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "62 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_062_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/62",
+    "nome": "Purrloin",
+    "tipo": "Pokemon",
+    "elemento": "darkness",
+    "elementos": [
+      "darkness"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 50,
+    "ataque": [
+      {
+        "nomeataque": "Cat Kick",
+        "dano": "30",
+        "custoataque": [
+          "darkness"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-063",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "63 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_063_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/63",
+    "nome": "Liepard",
+    "tipo": "Pokemon",
+    "elemento": "darkness",
+    "elementos": [
+      "darkness"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Spike Draw",
+        "dano": "30",
+        "custoataque": [
+          "darkness"
+        ],
+        "efeito": "Draw a card."
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-064",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "64 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_064_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/64",
+    "nome": "Pawniard",
+    "tipo": "Pokemon",
+    "elemento": "darkness",
+    "elementos": [
+      "darkness"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Cut",
+        "dano": "20",
+        "custoataque": [
+          "darkness"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-065",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "65 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_065_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/65",
+    "nome": "Bisharp",
+    "tipo": "Pokemon",
+    "elemento": "darkness",
+    "elementos": [
+      "darkness"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Slashing Strike",
+        "dano": "90",
+        "custoataque": [
+          "darkness",
+          "colorless"
+        ],
+        "efeito": "During your next turn, this Pokémon can't use Slashing Strike."
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-066",
+    "raridade": "Rara",
+    "custoDeck": 3,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "66 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_066_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/66",
+    "nome": "Kingambit",
+    "tipo": "Pokemon",
+    "elemento": "darkness",
+    "elementos": [
+      "darkness"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Slashing Strike",
+        "dano": "130",
+        "custoataque": [
+          "darkness",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "During your next turn, this Pokémon can't use Slashing Strike."
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-067",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "67 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_067_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/67",
+    "nome": "Skrelp",
+    "tipo": "Pokemon",
+    "elemento": "darkness",
+    "elementos": [
+      "darkness"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Gás Venenoso",
+        "dano": "",
+        "custoataque": [
+          "darkness"
+        ],
+        "efeito": "Your opponent's Active Pokémon is now Poisoned."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-068",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "68 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_068_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/68",
+    "nome": "Dragalge",
+    "tipo": "Pokemon",
+    "elemento": "darkness",
+    "elementos": [
+      "darkness"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Smokescreen",
+        "dano": "40",
+        "custoataque": [
+          "darkness"
+        ],
+        "efeito": "During your opponent's next turn, if the Defending Pokémon tries to use an attack, your opponent flips a coin. If tails, that attack doesn't happen."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-069",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "69 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_069_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/69",
+    "nome": "Meowth de Galar",
+    "tipo": "Pokemon",
+    "elemento": "metal",
+    "elementos": [
+      "metal"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Talho",
+        "dano": "20",
+        "custoataque": [
+          "metal"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-070",
+    "raridade": "Duplamente Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "70 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_070_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/70",
+    "nome": "Perrserker de Galar ex",
+    "tipo": "Pokemon",
+    "elemento": "metal",
+    "elementos": [
+      "metal"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Scritch-Scratch Nails",
+        "dano": "70",
+        "custoataque": [
+          "metal",
+          "colorless"
+        ],
+        "efeito": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-071",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "71 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_071_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/71",
+    "nome": "Mawile",
+    "tipo": "Pokemon",
+    "elemento": "metal",
+    "elementos": [
+      "metal"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Surprise Attack",
+        "dano": "60",
+        "custoataque": [
+          "metal"
+        ],
+        "efeito": "Flip a coin. If tails, this attack does nothing."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-072",
+    "raridade": "Rara",
+    "custoDeck": 3,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "72 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_072_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/72",
+    "nome": "Jirachi",
+    "tipo": "Pokemon",
+    "elemento": "metal",
+    "elementos": [
+      "metal"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Doom Desire",
+        "dano": "",
+        "custoataque": [
+          "metal",
+          "colorless"
+        ],
+        "efeito": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-073",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "73 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_073_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/73",
+    "nome": "Dreepy",
+    "tipo": "Pokemon",
+    "elemento": "dragon",
+    "elementos": [
+      "dragon"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Bite",
+        "dano": "20",
+        "custoataque": [
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-074",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "74 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_074_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/74",
+    "nome": "Drakloak",
+    "tipo": "Pokemon",
+    "elemento": "dragon",
+    "elementos": [
+      "dragon"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Dragon Headbutt",
+        "dano": "60",
+        "custoataque": [
+          "fire",
+          "psychic"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-075",
+    "raridade": "Rara",
+    "custoDeck": 3,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "75 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_075_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/75",
+    "nome": "Dragapult",
+    "tipo": "Pokemon",
+    "elemento": "dragon",
+    "elementos": [
+      "dragon"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Dragon Darts",
+        "dano": "",
+        "custoataque": [
+          "fire",
+          "psychic",
+          "colorless"
+        ],
+        "efeito": "This attack does 60 damage to 2 of your opponent's Pokémon."
+      }
+    ],
+    "fraqueza": "",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-076",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "76 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_076_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/76",
+    "nome": "Pidgey",
+    "tipo": "Pokemon",
+    "elemento": "colorless",
+    "elementos": [
+      "colorless"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 50,
+    "ataque": [
+      {
+        "nomeataque": "Quick Attack",
+        "dano": "10 +",
+        "custoataque": [
+          "colorless"
+        ],
+        "efeito": "Flip a coin. If heads, this attack does 20 more damage."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-077",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "77 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_077_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/77",
+    "nome": "Pidgeotto",
+    "tipo": "Pokemon",
+    "elemento": "colorless",
+    "elementos": [
+      "colorless"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Peck Bugs",
+        "dano": "30 +",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "If your opponent's Active Pokémon is a [G] Pokémon, this attack does 40 more damage."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-078",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "78 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_078_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/78",
+    "nome": "Pidgeot",
+    "tipo": "Pokemon",
+    "elemento": "colorless",
+    "elementos": [
+      "colorless"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 130,
+    "ataque": [
+      {
+        "nomeataque": "Ataque de Asa",
+        "dano": "70",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": true
+  },
+  {
+    "id": "c2-079",
+    "raridade": "Duplamente Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "79 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_079_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/79",
+    "nome": "Lugia ex",
+    "tipo": "Pokemon",
+    "elemento": "colorless",
+    "elementos": [
+      "colorless"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Cutting Wind",
+        "dano": "50",
+        "custoataque": [
+          "colorless",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      },
+      {
+        "nomeataque": "Sea Guardian’s Storm",
+        "dano": "200",
+        "custoataque": [
+          "colorless",
+          "colorless",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "Discard all Energy from this Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-080",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "80 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_080_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/80",
+    "nome": "Oranguru",
+    "tipo": "Pokemon",
+    "elemento": "colorless",
+    "elementos": [
+      "colorless"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 100,
+    "ataque": [
+      {
+        "nomeataque": "Whap Down",
+        "dano": "50",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-081",
+    "raridade": "Comum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "81 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_081_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/81",
+    "nome": "Shroodle",
+    "tipo": "Pokemon",
+    "elemento": "colorless",
+    "elementos": [
+      "colorless"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Arranhão",
+        "dano": "20",
+        "custoataque": [
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-082",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "82 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_082_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/82",
+    "nome": "Grafaiai",
+    "tipo": "Pokemon",
+    "elemento": "colorless",
+    "elementos": [
+      "colorless"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Tentáculos Venenosos",
+        "dano": "50",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "Your opponent's Active Pokémon is now Poisoned."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-083",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "83 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_083_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/83",
+    "nome": "Silver Feather",
+    "tipo": "Treinador",
+    "elemento": "Neutro",
+    "elementos": [
+      "Neutro"
+    ],
+    "estagio": "Basico",
+    "subtipo": "Item",
+    "hp": 0,
+    "ataque": [],
+    "fraqueza": "",
+    "recuo": 0,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-084",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "84 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_084_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/84",
+    "nome": "Giant Bomb",
+    "tipo": "Treinador",
+    "elemento": "Neutro",
+    "elementos": [
+      "Neutro"
+    ],
+    "estagio": "Basico",
+    "subtipo": "Ferramenta",
+    "hp": 0,
+    "ataque": [],
+    "fraqueza": "",
+    "recuo": 0,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-085",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "85 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_085_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/85",
+    "nome": "Canari",
+    "tipo": "Treinador",
+    "elemento": "Neutro",
+    "elementos": [
+      "Neutro"
+    ],
+    "estagio": "Basico",
+    "subtipo": "Apoiador",
+    "hp": 0,
+    "ataque": [],
+    "fraqueza": "",
+    "recuo": 0,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-086",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "86 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_086_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/86",
+    "nome": "Grimsley",
+    "tipo": "Treinador",
+    "elemento": "Neutro",
+    "elementos": [
+      "Neutro"
+    ],
+    "estagio": "Basico",
+    "subtipo": "Apoiador",
+    "hp": 0,
+    "ataque": [],
+    "fraqueza": "",
+    "recuo": 0,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-087",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "87 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_087_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/87",
+    "nome": "Young Expeditioner",
+    "tipo": "Treinador",
+    "elemento": "Neutro",
+    "elementos": [
+      "Neutro"
+    ],
+    "estagio": "Basico",
+    "subtipo": "Apoiador",
+    "hp": 0,
+    "ataque": [],
+    "fraqueza": "",
+    "recuo": 0,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-088",
+    "raridade": "Incomum",
+    "custoDeck": 1,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "88 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_088_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/88",
+    "nome": "Sunken Temple",
+    "tipo": "Treinador",
+    "elemento": "Neutro",
+    "elementos": [
+      "Neutro"
+    ],
+    "estagio": "Basico",
+    "subtipo": "Estadio",
+    "hp": 0,
+    "ataque": [],
+    "fraqueza": "",
+    "recuo": 0,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-089",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "89 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_089_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/89",
+    "nome": "Bellossom",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 130,
+    "ataque": [
+      {
+        "nomeataque": "Petal Blizzard",
+        "dano": "",
+        "custoataque": [
+          "grass",
+          "grass"
+        ],
+        "efeito": "This attack does 40 damage to each of your opponent's Pokémon."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-090",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "90 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_090_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/90",
+    "nome": "Fennekin",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Scratch",
+        "dano": "20",
+        "custoataque": [
+          "fire"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-091",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "91 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_091_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/91",
+    "nome": "Braixen",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Alluring Fireball",
+        "dano": "",
+        "custoataque": [
+          "fire",
+          "fire"
+        ],
+        "efeito": "Switch in 1 of your opponent's Benched Pokémon to the Active Spot. If you do, this attack does 40 damage to the new Active Pokémon."
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-092",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "92 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_092_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/92",
+    "nome": "Wishiwashi",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 30,
+    "ataque": [
+      {
+        "nomeataque": "Dive",
+        "dano": "40",
+        "custoataque": [
+          "water"
+        ],
+        "efeito": "Flip a coin. If heads, during your opponent's next turn, prevent all damage from—and effects of—attacks done to this Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-093",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "93 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_093_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/93",
+    "nome": "Togekiss",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 140,
+    "ataque": [
+      {
+        "nomeataque": "Speed Wing",
+        "dano": "60",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "metal",
+    "recuo": 1,
+    "temHabilidade": true
+  },
+  {
+    "id": "c2-094",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "94 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_094_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/94",
+    "nome": "Polteageist",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Poltergeist",
+        "dano": "40 ×",
+        "custoataque": [
+          "psychic"
+        ],
+        "efeito": "Look at your opponent's hand, and this attack does 40 damage for each Trainer card you find there."
+      }
+    ],
+    "fraqueza": "darkness",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-095",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "95 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_095_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/95",
+    "nome": "Machamp",
+    "tipo": "Pokemon",
+    "elemento": "fighting",
+    "elementos": [
+      "fighting"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Goal-Saving Chop",
+        "dano": "100",
+        "custoataque": [
+          "fighting",
+          "fighting",
+          "fighting",
+          "colorless"
+        ],
+        "efeito": "During your opponent's next turn, they can't get any points."
+      }
+    ],
+    "fraqueza": "psychic",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-096",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "96 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_096_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/96",
+    "nome": "Liepard",
+    "tipo": "Pokemon",
+    "elemento": "darkness",
+    "elementos": [
+      "darkness"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 90,
+    "ataque": [
+      {
+        "nomeataque": "Spike Draw",
+        "dano": "30",
+        "custoataque": [
+          "darkness"
+        ],
+        "efeito": "Draw a card."
+      }
+    ],
+    "fraqueza": "grass",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-097",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "97 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_097_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/97",
+    "nome": "Dragapult",
+    "tipo": "Pokemon",
+    "elemento": "dragon",
+    "elementos": [
+      "dragon"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Dragon Darts",
+        "dano": "",
+        "custoataque": [
+          "fire",
+          "psychic",
+          "colorless"
+        ],
+        "efeito": "This attack does 60 damage to 2 of your opponent's Pokémon."
+      }
+    ],
+    "fraqueza": "",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-098",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "98 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_098_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/98",
+    "nome": "Shroodle",
+    "tipo": "Pokemon",
+    "elemento": "colorless",
+    "elementos": [
+      "colorless"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Arranhão",
+        "dano": "20",
+        "custoataque": [
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-099",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "99 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_099_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/99",
+    "nome": "Silver Feather",
+    "tipo": "Treinador",
+    "elemento": "Neutro",
+    "elementos": [
+      "Neutro"
+    ],
+    "estagio": "Basico",
+    "subtipo": "Item",
+    "hp": 0,
+    "ataque": [],
+    "fraqueza": "",
+    "recuo": 0,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-100",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "100 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_100_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/100",
+    "nome": "Mega Delphox ex",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire",
+      "psychic"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 210,
+    "ataque": [
+      {
+        "nomeataque": "Mystic Flare",
+        "dano": "110",
+        "custoataque": [
+          "fire",
+          "fire",
+          "colorless"
+        ],
+        "efeito": "Your opponent's Active Pokémon is now Burned and Confused."
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-101",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "101 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_101_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/101",
+    "nome": "Mega Starmie ex",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 190,
+    "ataque": [
+      {
+        "nomeataque": "Galaxy Knuckle",
+        "dano": "150",
+        "custoataque": [
+          "water",
+          "water",
+          "water"
+        ],
+        "efeito": "This Pokémon also does 20 damage to itself."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-102",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "102 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_102_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/102",
+    "nome": "Piplup ex",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Bratty Bubble",
+        "dano": "40",
+        "custoataque": [
+          "water"
+        ],
+        "efeito": "Take a [W] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-103",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "103 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_103_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/103",
+    "nome": "Mega Eelektross ex",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 220,
+    "ataque": [
+      {
+        "nomeataque": "Thunderstrike Cannon",
+        "dano": "120 +",
+        "custoataque": [
+          "lightning",
+          "lightning",
+          "lightning"
+        ],
+        "efeito": "If this Pokémon has at least 2 extra [L] Energy attached, this attack does 80 more damage."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-104",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "104 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_104_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/104",
+    "nome": "Perrserker de Galar ex",
+    "tipo": "Pokemon",
+    "elemento": "metal",
+    "elementos": [
+      "metal"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Scritch-Scratch Nails",
+        "dano": "70",
+        "custoataque": [
+          "metal",
+          "colorless"
+        ],
+        "efeito": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-105",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "105 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_105_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/105",
+    "nome": "Lugia ex",
+    "tipo": "Pokemon",
+    "elemento": "colorless",
+    "elementos": [
+      "colorless"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Cutting Wind",
+        "dano": "50",
+        "custoataque": [
+          "colorless",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      },
+      {
+        "nomeataque": "Sea Guardian’s Storm",
+        "dano": "200",
+        "custoataque": [
+          "colorless",
+          "colorless",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "Discard all Energy from this Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-106",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "106 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_106_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/106",
+    "nome": "Canari",
+    "tipo": "Treinador",
+    "elemento": "Neutro",
+    "elementos": [
+      "Neutro"
+    ],
+    "estagio": "Basico",
+    "subtipo": "Apoiador",
+    "hp": 0,
+    "ataque": [],
+    "fraqueza": "",
+    "recuo": 0,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-107",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "107 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_107_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/107",
+    "nome": "Grimsley",
+    "tipo": "Treinador",
+    "elemento": "Neutro",
+    "elementos": [
+      "Neutro"
+    ],
+    "estagio": "Basico",
+    "subtipo": "Apoiador",
+    "hp": 0,
+    "ataque": [],
+    "fraqueza": "",
+    "recuo": 0,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-108",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "108 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_108_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/108",
+    "nome": "Young Expeditioner",
+    "tipo": "Treinador",
+    "elemento": "Neutro",
+    "elementos": [
+      "Neutro"
+    ],
+    "estagio": "Basico",
+    "subtipo": "Apoiador",
+    "hp": 0,
+    "ataque": [],
+    "fraqueza": "",
+    "recuo": 0,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-109",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "109 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_109_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/109",
+    "nome": "Mega Delphox ex",
+    "tipo": "Pokemon",
+    "elemento": "fire",
+    "elementos": [
+      "fire",
+      "psychic"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 210,
+    "ataque": [
+      {
+        "nomeataque": "Mystic Flare",
+        "dano": "110",
+        "custoataque": [
+          "fire",
+          "fire",
+          "colorless"
+        ],
+        "efeito": "Your opponent's Active Pokémon is now Burned and Confused."
+      }
+    ],
+    "fraqueza": "water",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-110",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "110 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_110_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/110",
+    "nome": "Mega Starmie ex",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 190,
+    "ataque": [
+      {
+        "nomeataque": "Galaxy Knuckle",
+        "dano": "150",
+        "custoataque": [
+          "water",
+          "water",
+          "water"
+        ],
+        "efeito": "This Pokémon also does 20 damage to itself."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-111",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "111 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_111_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/111",
+    "nome": "Piplup ex",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Bratty Bubble",
+        "dano": "40",
+        "custoataque": [
+          "water"
+        ],
+        "efeito": "Take a [W] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-112",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "112 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_112_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/112",
+    "nome": "Mega Eelektross ex",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 220,
+    "ataque": [
+      {
+        "nomeataque": "Thunderstrike Cannon",
+        "dano": "120 +",
+        "custoataque": [
+          "lightning",
+          "lightning",
+          "lightning"
+        ],
+        "efeito": "If this Pokémon has at least 2 extra [L] Energy attached, this attack does 80 more damage."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-113",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "113 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_113_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/113",
+    "nome": "Perrserker de Galar ex",
+    "tipo": "Pokemon",
+    "elemento": "metal",
+    "elementos": [
+      "metal"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Scritch-Scratch Nails",
+        "dano": "70",
+        "custoataque": [
+          "metal",
+          "colorless"
+        ],
+        "efeito": "Flip 2 coins. For each heads, discard a random Energy from your opponent's Active Pokémon."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-114",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "114 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_114_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/114",
+    "nome": "Lugia ex",
+    "tipo": "Pokemon",
+    "elemento": "colorless",
+    "elementos": [
+      "colorless"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Cutting Wind",
+        "dano": "50",
+        "custoataque": [
+          "colorless",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      },
+      {
+        "nomeataque": "Sea Guardian’s Storm",
+        "dano": "200",
+        "custoataque": [
+          "colorless",
+          "colorless",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "Discard all Energy from this Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-115",
+    "raridade": "Raro Imersivo",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "115 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_115_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/115",
+    "nome": "Raichu de Alola",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 110,
+    "ataque": [
+      {
+        "nomeataque": "Zip-Zap Surfing",
+        "dano": "80",
+        "custoataque": [
+          "lightning",
+          "lightning",
+          "lightning"
+        ],
+        "efeito": "During this turn, if this Pokémon moved from your Bench to the Active Spot, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-116",
+    "raridade": "Raro Imersivo",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "116 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_116_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/116",
+    "nome": "Lugia ex",
+    "tipo": "Pokemon",
+    "elemento": "colorless",
+    "elementos": [
+      "colorless"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Cutting Wind",
+        "dano": "50",
+        "custoataque": [
+          "colorless",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      },
+      {
+        "nomeataque": "Sea Guardian’s Storm",
+        "dano": "200",
+        "custoataque": [
+          "colorless",
+          "colorless",
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "Discard all Energy from this Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-117",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "117 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_117_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/117",
+    "nome": "Venonat",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Beam",
+        "dano": "30",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-118",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "118 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_118_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/118",
+    "nome": "Venomoth",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Flap",
+        "dano": "50",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": true
+  },
+  {
+    "id": "c2-119",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "119 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_119_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/119",
+    "nome": "Wimpod",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 70,
+    "ataque": [
+      {
+        "nomeataque": "Ram",
+        "dano": "40",
+        "custoataque": [
+          "grass",
+          "colorless"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-120",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "120 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_120_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/120",
+    "nome": "Golisopod",
+    "tipo": "Pokemon",
+    "elemento": "grass",
+    "elementos": [
+      "grass"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Armor Press",
+        "dano": "60",
+        "custoataque": [
+          "grass",
+          "grass",
+          "colorless"
+        ],
+        "efeito": "During your opponent's next turn, this Pokémon takes −30 damage from attacks."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 2,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-121",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "121 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_121_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/121",
+    "nome": "Kingdra",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 150,
+    "ataque": [
+      {
+        "nomeataque": "Aqua Burst",
+        "dano": "30 ×",
+        "custoataque": [
+          "water"
+        ],
+        "efeito": "This attack does 30 damage for each [W] Energy attached to this Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-122",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "122 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_122_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/122",
+    "nome": "Wailmer",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 100,
+    "ataque": [
+      {
+        "nomeataque": "Hold Still",
+        "dano": "",
+        "custoataque": [
+          "colorless",
+          "colorless"
+        ],
+        "efeito": "Heal 30 damage from this Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-123",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "123 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_123_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/123",
+    "nome": "Tynamo",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 40,
+    "ataque": [
+      {
+        "nomeataque": "Bubble",
+        "dano": "10",
+        "custoataque": [
+          "lightning"
+        ],
+        "efeito": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-124",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "124 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_124_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/124",
+    "nome": "Eelektrik",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Static Shock",
+        "dano": "30",
+        "custoataque": [
+          "lightning"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-125",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "125 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_125_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/125",
+    "nome": "Morpeko",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Electro Ball",
+        "dano": "40",
+        "custoataque": [
+          "lightning"
+        ],
+        "efeito": ""
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-126",
+    "raridade": "Ilustração Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "126 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_126_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/126",
+    "nome": "Sigilyph",
+    "tipo": "Pokemon",
+    "elemento": "psychic",
+    "elementos": [
+      "psychic"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 80,
+    "ataque": [
+      {
+        "nomeataque": "Powerjack",
+        "dano": "10 +",
+        "custoataque": [
+          "colorless"
+        ],
+        "efeito": "If your opponent's Active Pokémon has an Ability, this attack does 40 more damage."
+      }
+    ],
+    "fraqueza": "darkness",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-127",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "127 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_127_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/127",
+    "nome": "Exeggutor de Alola ex",
+    "tipo": "Pokemon",
+    "elemento": "Planta",
+    "elementos": [
+      "Planta"
+    ],
+    "estagio": "1",
+    "subtipo": "",
+    "hp": 180,
+    "ataque": [
+      {
+        "nomeataque": "Long-Neck Hammering",
+        "dano": "100",
+        "custoataque": [
+          "Planta",
+          "Planta",
+          "Planta"
+        ],
+        "efeito": "1 of your opponent's Benched Pokémon is chosen at random. This attack also does 50 damage to it."
+      }
+    ],
+    "fraqueza": "Fogo",
+    "recuo": 4,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-128",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "128 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_128_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/128",
+    "nome": "Wailord ex",
+    "tipo": "Pokemon",
+    "elemento": "Agua",
+    "elementos": [
+      "Agua"
+    ],
+    "estagio": "Estagio 1",
+    "subtipo": "",
+    "hp": 250,
+    "ataque": [
+      {
+        "nomeataque": "Ondas Encantadas",
+        "dano": "100",
+        "custoataque": [
+          "Agua",
+          "Agua",
+          "Agua",
+          "Agua"
+        ],
+        "efeito": "This Pokémon recovers from all Special Conditions"
+      }
+    ],
+    "fraqueza": "Raio",
+    "recuo": 4,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-129",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "129 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_129_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/129",
+    "nome": "Rotom ex",
+    "tipo": "Pokemon",
+    "elemento": "Raio",
+    "elementos": [
+      "Raio"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Fagulha de Tralha",
+        "dano": "30 +",
+        "custoataque": [
+          "Raio",
+          "Raio",
+          "Incolor"
+        ],
+        "efeito": "This attack does 10 more damage for each Item card in your discard pile"
+      }
+    ],
+    "fraqueza": "Luta",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-130",
+    "raridade": "Super Raro",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "130 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_130_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/130",
+    "nome": "Mega Eelektross ex",
+    "tipo": "Pokemon",
+    "elemento": "lightning",
+    "elementos": [
+      "lightning"
+    ],
+    "estagio": "Estagio 2",
+    "subtipo": "",
+    "hp": 220,
+    "ataque": [
+      {
+        "nomeataque": "Thunderstrike Cannon",
+        "dano": "120 +",
+        "custoataque": [
+          "lightning",
+          "lightning",
+          "lightning"
+        ],
+        "efeito": "If this Pokémon has at least 2 extra [L] Energy attached, this attack does 80 more damage."
+      }
+    ],
+    "fraqueza": "fighting",
+    "recuo": 3,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-131",
+    "raridade": "Coroa Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "131 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_131_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/131",
+    "nome": "Piplup ex",
+    "tipo": "Pokemon",
+    "elemento": "water",
+    "elementos": [
+      "water"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 120,
+    "ataque": [
+      {
+        "nomeataque": "Bratty Bubble",
+        "dano": "40",
+        "custoataque": [
+          "water"
+        ],
+        "efeito": "Take a [W] Energy from your Energy Zone and attach it to 1 of your Benched Pokémon."
+      }
+    ],
+    "fraqueza": "lightning",
+    "recuo": 1,
+    "temHabilidade": false
+  },
+  {
+    "id": "c2-132",
+    "raridade": "Coroa Rara",
+    "custoDeck": 8,
+    "tags": [],
+    "expansao": "C2",
+    "numero": "132 / 132",
+    "evolucao": "",
+    "pacote": "",
+    "imageUrl": "https://limitlesstcg.nyc3.cdn.digitaloceanspaces.com/pocket/C2/C2_132_EN_SM.webp",
+    "sourceUrl": "https://pocket.limitlesstcg.com/cards/C2/132",
+    "nome": "Jirachi",
+    "tipo": "Pokemon",
+    "elemento": "metal",
+    "elementos": [
+      "metal"
+    ],
+    "estagio": "Basico",
+    "subtipo": "",
+    "hp": 60,
+    "ataque": [
+      {
+        "nomeataque": "Doom Desire",
+        "dano": "",
+        "custoataque": [
+          "metal",
+          "colorless"
+        ],
+        "efeito": "Discard all Energy from this Pokémon. At the end of your opponent's next turn, Knock Out the Defending Pokémon."
+      }
+    ],
+    "fraqueza": "fire",
+    "recuo": 1,
+    "temHabilidade": false
+  }
+]

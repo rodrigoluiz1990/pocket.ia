@@ -333,6 +333,9 @@
       if (options.types.length > 1 && options.types.some((type) => !metaTypes.has(type))) return null;
       const requiredHits = required.filter((r) => names.has(r.entry.nameKey)).length;
       const expansionHits = expansion ? Math.min(expansion.min, meta.entries.filter(inExpansion).length) : 0;
+      // Com pedido de expansao, um deck meta com poucas cartas dela atrapalha mais do que ajuda:
+      // so serve de ponto de partida se ja tiver ao menos metade das cartas pedidas.
+      if (expansion && expansionHits * 2 < expansion.min) return null;
       return { meta, score: requiredHits * 20 + expansionHits * 4 - meta.index * 0.25 };
     }
 
@@ -438,7 +441,15 @@
       if (options.trainers[category] !== "sim" || categoryTotal(category) > 0) continue;
       const best = trainers.find((item) => item.entry.category === category)
         || [...catalog.entries.values()].filter((entry) => entry.category === category).map((entry) => ({ entry }))[0];
-      if (best) add(best.entry, 1, `${trainerReason(best.entry)} (você pediu ${category})`);
+      if (!best) continue;
+      // Deck ja cheio (ex.: veio inteiro de um deck meta): sai um treinador de categoria nao pedida, da que tem mais cartas.
+      if (total() >= DECK_SIZE) {
+        const out = [...picked.values()]
+          .filter((item) => item.entry.isTrainer && !item.entry.isFossil && options.trainers[item.entry.category] !== "sim")
+          .sort((a, b) => categoryTotal(b.entry.category) - categoryTotal(a.entry.category) || a.entry.metaDecks - b.entry.metaDecks)[0];
+        if (out) removeOne(out);
+      }
+      add(best.entry, 1, `${trainerReason(best.entry)} (você pediu ${category})`);
     }
     for (const { entry } of trainers) {
       if (total() >= DECK_SIZE) break;
@@ -508,7 +519,8 @@
         && (entry.isPokemon
           ? entry.stage === 0 && isAttackerCandidate(entry) && fitsDeckEnergy(entry)
           : !entry.isFossil && trainerAllowed(entry) && TRAINER_LIMITS[entry.category] !== undefined
-            && categoryTotal(entry.category) - (out?.entry.category === entry.category ? 1 : 0) < TRAINER_LIMITS[entry.category]);
+            // Trocar por outra carta da mesma categoria nao aumenta o total (decks meta podem passar do limite).
+            && (out?.entry.category === entry.category || categoryTotal(entry.category) < TRAINER_LIMITS[entry.category]));
       const expansionCandidates = [...catalog.entries.values()]
         .filter(inExpansion)
         .map((entry) => ({ entry, score: picked.has(entry.nr) ? 100 : entry.isPokemon ? attackerScore(entry) : trainerScore(entry) }))
